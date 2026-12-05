@@ -1,0 +1,4189 @@
+{
+ "_manifest": {
+  "chain_head": "a501868b0a9ef3b7b9956d248eb26a496d68044e217a9b55352f431155eac813",
+  "row_counts": {
+   "breaches": 4,
+   "chain": 46,
+   "cross_references": 10,
+   "documents": 312,
+   "escalations": 12,
+   "meta": 2,
+   "outcomes": 8,
+   "requests": 12
+  },
+  "tables": [
+   "requests",
+   "breaches",
+   "escalations",
+   "outcomes",
+   "cross_references",
+   "documents",
+   "chain",
+   "meta"
+  ]
+ },
+ "breaches": [
+  {
+   "agency": "Uinta County, Wyoming",
+   "breach_type": "missed_deadline",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_detected": "2026-11-03",
+   "date_logged": "2026-11-08",
+   "description": "Thirty-day statutory production period expired with no production, no written denial and no extension notice.",
+   "evidence_doc_id": "wyoming-public-records-demand-2026-11-08-01.md",
+   "id": 1,
+   "request_id": "REQ-UINTA-01",
+   "severity": 4,
+   "statute_section": "Wyo. Stat. \u00a7 16-4-202(c)(iii)"
+  },
+  {
+   "agency": "Uinta County, Wyoming",
+   "breach_type": "no_privilege_log",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_detected": "2026-11-03",
+   "date_logged": "2026-11-08",
+   "description": "No written determination identifying any exemption or privilege, and no index of withheld records.",
+   "evidence_doc_id": "uinta-county-followup-2026-11-08.md",
+   "id": 2,
+   "request_id": "REQ-UINTA-01",
+   "severity": 3,
+   "statute_section": "Wyo. Stat. \u00a7 16-4-202(c)(i)"
+  },
+  {
+   "agency": "Wyoming Department of Corrections",
+   "breach_type": "other",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_detected": "2026-11-10",
+   "date_logged": "2026-11-10",
+   "description": "Request redirected to a third-party portal with no tracking number, fee-waiver confirmation or personal-representative guidance supplied.",
+   "evidence_doc_id": "uinta-form-send-receipt-2026-11-08.json",
+   "id": 3,
+   "request_id": "REQ-WYDOC-01",
+   "severity": 2,
+   "statute_section": "Wyo. Stat. \u00a7 16-4-202"
+  },
+  {
+   "agency": "City of Bullhead City, Arizona",
+   "breach_type": "incomplete_production",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_detected": "2026-11-03",
+   "date_logged": "2026-11-03",
+   "description": "Reply received; production scope not yet confirmed against the six categories sought.",
+   "evidence_doc_id": "bullhead-az-records-reply-2026-11-10.md",
+   "id": 4,
+   "request_id": "REQ-BULLHEAD-01",
+   "severity": 2,
+   "statute_section": "A.R.S. \u00a7 39-121.01(D)(1)"
+  }
+ ],
+ "chain": [
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "op": "INSERT",
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "record_hash": "f7c032307c1dadffdab881ac5ca07897b962e696caf33f08c47e604113cbff2f",
+   "row_hash": "c317fed24ac14f1b2974fd029af5234528dafd2b252e14626c7b9444905e4074",
+   "row_id": 1,
+   "seq": 1,
+   "table_name": "requests"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "op": "INSERT",
+   "prev_hash": "f7c032307c1dadffdab881ac5ca07897b962e696caf33f08c47e604113cbff2f",
+   "record_hash": "6a326bde1000c2a2d896541b1c76cf1e2cec120eff99c47dac15492f9bfed106",
+   "row_hash": "52ce1fa42be08be5b2d3d9dc10ec9f1c66306aeaa57b7018bd23a747424d1bce",
+   "row_id": 2,
+   "seq": 2,
+   "table_name": "requests"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "op": "INSERT",
+   "prev_hash": "6a326bde1000c2a2d896541b1c76cf1e2cec120eff99c47dac15492f9bfed106",
+   "record_hash": "9de1b1cddf28234f835cdc85baf855c9b770dff369c3fca64e0d6ad448f572c5",
+   "row_hash": "1dfc6b1414351bacd167045c2548a82dcc0dda0b46b86b5ac52eacc03a02a872",
+   "row_id": 3,
+   "seq": 3,
+   "table_name": "requests"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "op": "INSERT",
+   "prev_hash": "9de1b1cddf28234f835cdc85baf855c9b770dff369c3fca64e0d6ad448f572c5",
+   "record_hash": "ec63bdcfd5ddda820fee833af1b097071864d38358c694f4f59a9b7373f06d6b",
+   "row_hash": "b1e4daa6bcbc5e3fa2cb64ea7946e53626bcdea90167315a48a981c48fc3f36b",
+   "row_id": 4,
+   "seq": 4,
+   "table_name": "requests"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "ec63bdcfd5ddda820fee833af1b097071864d38358c694f4f59a9b7373f06d6b",
+   "record_hash": "4cee235bf24475729fc7fe3389443aab7d80e8dcfc485208f27ac63b1d2354db",
+   "row_hash": "f46c6d6b5da116a46457432c1a3b13acf0b53bc03eb342245d3758f9cf1634b6",
+   "row_id": 5,
+   "seq": 5,
+   "table_name": "requests"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "4cee235bf24475729fc7fe3389443aab7d80e8dcfc485208f27ac63b1d2354db",
+   "record_hash": "0710c8883c9fcc9335b54f7c46079734dadd3613a77ecd91c687107f4dce7a28",
+   "row_hash": "2179fb3b09e043844620184a455358f504ca5ae2f2aba3d3f95ebddcd166a8be",
+   "row_id": 6,
+   "seq": 6,
+   "table_name": "requests"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "0710c8883c9fcc9335b54f7c46079734dadd3613a77ecd91c687107f4dce7a28",
+   "record_hash": "ecf50ab885d1f6616efa629cdac9f8742ff68a9cede58321e2efdddf61d4a632",
+   "row_hash": "b6de68510ffaa0859eddcb3696b637b3ce1fe5c346da69d550371b96162e3947",
+   "row_id": 7,
+   "seq": 7,
+   "table_name": "requests"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "ecf50ab885d1f6616efa629cdac9f8742ff68a9cede58321e2efdddf61d4a632",
+   "record_hash": "6e55d9ce52f8af8eeeec05e2c3411e53a75386d5f028bc91f3b3cb19977df595",
+   "row_hash": "10663197364dd341ebfb06646d4f6fe66ef882bcf544049f5ee82019b475ce86",
+   "row_id": 8,
+   "seq": 8,
+   "table_name": "requests"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "6e55d9ce52f8af8eeeec05e2c3411e53a75386d5f028bc91f3b3cb19977df595",
+   "record_hash": "bed91887feb25e631df33eda9f92248f6aad378ab0d0806d9504584de41611c1",
+   "row_hash": "dd16ab35755d0012c206b01a04720c1b5e26aaa43ed5ef67531157cb89b6b177",
+   "row_id": 9,
+   "seq": 9,
+   "table_name": "requests"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "bed91887feb25e631df33eda9f92248f6aad378ab0d0806d9504584de41611c1",
+   "record_hash": "12f0b72dc8bab41c7ce7da906393a18e27b5733611a42414b26c1efaed908d17",
+   "row_hash": "d6295d4ce89fb1abe3fc483ff5788c78af414fa7a6e6b04e7b1aadfcf3bd1afc",
+   "row_id": 10,
+   "seq": 10,
+   "table_name": "requests"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "12f0b72dc8bab41c7ce7da906393a18e27b5733611a42414b26c1efaed908d17",
+   "record_hash": "f6fb5035247df7a9e5d2cc8ef19ddc3030385aa05041f4982f7b387f12eddfcf",
+   "row_hash": "5bdebcee747a2acc911427d921cbd9130627b6c7956849483729db15c7149ed6",
+   "row_id": 11,
+   "seq": 11,
+   "table_name": "requests"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "f6fb5035247df7a9e5d2cc8ef19ddc3030385aa05041f4982f7b387f12eddfcf",
+   "record_hash": "11ebdfc9d64d0dad504b31a89d43c0e600f25fdaa1fb0ca1ce51a4404e8a899c",
+   "row_hash": "642c3a83c336d5b99681228e4ab328deb803ae74d73c7642b74e1b877d24bc26",
+   "row_id": 12,
+   "seq": 12,
+   "table_name": "requests"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "11ebdfc9d64d0dad504b31a89d43c0e600f25fdaa1fb0ca1ce51a4404e8a899c",
+   "record_hash": "6abcf3686a745d7c51506ba15005c1b1c83e8f265c011d73300ed884c11be3d4",
+   "row_hash": "371b5e6227d4b62fb6c2fefe3333c63d7fbfb7173f701751c1923b560360bc66",
+   "row_id": 1,
+   "seq": 13,
+   "table_name": "breaches"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "6abcf3686a745d7c51506ba15005c1b1c83e8f265c011d73300ed884c11be3d4",
+   "record_hash": "2f888ce7d1217baddde0416b24fa63cda25a54265c32ff3a425831754004999a",
+   "row_hash": "65c5acdd776e0649eff89e415fcb592ff2f2664aee27891db22640b2f854e153",
+   "row_id": 2,
+   "seq": 14,
+   "table_name": "breaches"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "2f888ce7d1217baddde0416b24fa63cda25a54265c32ff3a425831754004999a",
+   "record_hash": "b95f306c10713f4775ce2018454a31fc7146991a10d40a2143a0d698c72e7094",
+   "row_hash": "d1c27dee2b3e7ef34a3b1be0df7d6f923e0f51f9a61e527a82e5c6e0c8cfe989",
+   "row_id": 3,
+   "seq": 15,
+   "table_name": "breaches"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "b95f306c10713f4775ce2018454a31fc7146991a10d40a2143a0d698c72e7094",
+   "record_hash": "564ba43c99f54b24d6b3b05d48996ea740329e7394abaa575d6761a3bf452433",
+   "row_hash": "30b1af2affeaf8e534cfa6f9c2032795e6b84a8d2408812ae8f928096f7764ac",
+   "row_id": 4,
+   "seq": 16,
+   "table_name": "breaches"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "564ba43c99f54b24d6b3b05d48996ea740329e7394abaa575d6761a3bf452433",
+   "record_hash": "074a9829476eb17ca47b3ae97a14d04d233b3671202b704a858dafa716a1793c",
+   "row_hash": "fe3adcd2248a42f86aa99421aea1270ee53d103a7d25ca5e20e7f70ca479c6e4",
+   "row_id": 1,
+   "seq": 17,
+   "table_name": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "074a9829476eb17ca47b3ae97a14d04d233b3671202b704a858dafa716a1793c",
+   "record_hash": "92f5faa10721203eee168a4129123206558c2c51a46c0656029f8439ced9fb17",
+   "row_hash": "ab1a93ddf21d265c16bc9d3c20735d8b2f7ca7162d02f26a63414c1421282763",
+   "row_id": 2,
+   "seq": 18,
+   "table_name": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "92f5faa10721203eee168a4129123206558c2c51a46c0656029f8439ced9fb17",
+   "record_hash": "57074dfb9c6f73bf617684f6037f306d5223f485c45f681e8220facf66927edf",
+   "row_hash": "bce1469ef4ea7a1f2ff384b7a89a0c6e9c9cd95fccf16ed29c1805d6aa9e573b",
+   "row_id": 3,
+   "seq": 19,
+   "table_name": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "57074dfb9c6f73bf617684f6037f306d5223f485c45f681e8220facf66927edf",
+   "record_hash": "440e862c4fbc7ad603d996b2336098f6aaec677eb2a175d1193d73abdc3a1902",
+   "row_hash": "e3085ff84f716570a8d7c41ebed33c4ae3eacc0435a36e1526ab0ccb0fffb8a1",
+   "row_id": 4,
+   "seq": 20,
+   "table_name": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "440e862c4fbc7ad603d996b2336098f6aaec677eb2a175d1193d73abdc3a1902",
+   "record_hash": "767b22447a0e4eede651c886db3c3caeb860975d4b427f7740abb98cec9e7b3d",
+   "row_hash": "043bc8789b4026256babe056a11f2a4ddeb847f32c1555b7712c68dd3ffb36bd",
+   "row_id": 5,
+   "seq": 21,
+   "table_name": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "767b22447a0e4eede651c886db3c3caeb860975d4b427f7740abb98cec9e7b3d",
+   "record_hash": "051504384223c44245884a129462600f58f7824001447136165a787603adf1f4",
+   "row_hash": "fde34338e81bb62ab7a06cfa4011384bfaf87a672bfee276727cb22495368306",
+   "row_id": 6,
+   "seq": 22,
+   "table_name": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "051504384223c44245884a129462600f58f7824001447136165a787603adf1f4",
+   "record_hash": "647ccbbb20e2b8395dc1492c8fe2bc90ed7f7619925b41b628ec1be216e23a02",
+   "row_hash": "bab319bfaff14a55dcc350635a7659c67a6edfa051477ef5fc5153a647ef86ba",
+   "row_id": 7,
+   "seq": 23,
+   "table_name": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "647ccbbb20e2b8395dc1492c8fe2bc90ed7f7619925b41b628ec1be216e23a02",
+   "record_hash": "18105ba73e02f0128473718ac5922e86d0702e2e223b4ca79cefb913a36b1051",
+   "row_hash": "7b6ea546c186a0cb28f242557a1be4e1691459afc0363a4d2b7412a68f7e4ee3",
+   "row_id": 8,
+   "seq": 24,
+   "table_name": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "18105ba73e02f0128473718ac5922e86d0702e2e223b4ca79cefb913a36b1051",
+   "record_hash": "23186058098a5add996ee08214a5a8c12c32ee6da94795aa1f1d31bf270ab6e2",
+   "row_hash": "20fc04551807504e342b442070afce88776d31a09fdf1b40a53f4e8532910dd6",
+   "row_id": 9,
+   "seq": 25,
+   "table_name": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "23186058098a5add996ee08214a5a8c12c32ee6da94795aa1f1d31bf270ab6e2",
+   "record_hash": "573994d7b801f1a0f855c14c8e7e672d4866361bfa2b399f4254247b70327991",
+   "row_hash": "38603784fef56d7eeb666aa53d4a2ec0503365610f05bcc25ebb7eda93a64827",
+   "row_id": 10,
+   "seq": 26,
+   "table_name": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "573994d7b801f1a0f855c14c8e7e672d4866361bfa2b399f4254247b70327991",
+   "record_hash": "514528fcc897b5b548a460165fd1ee3ebbf9064fd578b72abc57a134cbabbfd9",
+   "row_hash": "0ea480f9f403adfadb1d214bbbb4b4798286f15f056e2a953c84bbc65306a42b",
+   "row_id": 11,
+   "seq": 27,
+   "table_name": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "514528fcc897b5b548a460165fd1ee3ebbf9064fd578b72abc57a134cbabbfd9",
+   "record_hash": "56ab9bdd58ad50ec89a87ede967f96ee64a77c4809fe3efde5179e5dd2655548",
+   "row_hash": "648a1456b474d5eeee1be98635f8e5bd8f58540f166223d83628760f21edf5fa",
+   "row_id": 12,
+   "seq": 28,
+   "table_name": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "56ab9bdd58ad50ec89a87ede967f96ee64a77c4809fe3efde5179e5dd2655548",
+   "record_hash": "e3dabd0563e80e54c40ffec3cfaac055a83eea6cd78a01219e549fd48f48337d",
+   "row_hash": "37e9917f82bbb87113451526e0d3198d7652687da38aabc16016b8dcb953d5c0",
+   "row_id": 1,
+   "seq": 29,
+   "table_name": "outcomes"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "e3dabd0563e80e54c40ffec3cfaac055a83eea6cd78a01219e549fd48f48337d",
+   "record_hash": "0e6c4512710d527cfdc4bba746925d2b297063caef80e76ba6a4d12d913cc6ac",
+   "row_hash": "662ea8b5db9c0228ede6ee8408492a5ae81d90020198305c54247237e59d6b66",
+   "row_id": 2,
+   "seq": 30,
+   "table_name": "outcomes"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "0e6c4512710d527cfdc4bba746925d2b297063caef80e76ba6a4d12d913cc6ac",
+   "record_hash": "92c5b56fab7b4e242a3482b111e382cef933c67f95d5ba7e853406313b795086",
+   "row_hash": "4e1fc74421ec83c1b0be1b36ad2ba62e0750eb9c480499901f383a223d8fa13f",
+   "row_id": 3,
+   "seq": 31,
+   "table_name": "outcomes"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "92c5b56fab7b4e242a3482b111e382cef933c67f95d5ba7e853406313b795086",
+   "record_hash": "7053540802523f012ebcc22bba9b22bdb25c641ca88f756f61bc7942b22ae651",
+   "row_hash": "85cb4f6ce82f435ddf02929eafe5387ba67789401f405ab419a2e1755eb1daad",
+   "row_id": 4,
+   "seq": 32,
+   "table_name": "outcomes"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "7053540802523f012ebcc22bba9b22bdb25c641ca88f756f61bc7942b22ae651",
+   "record_hash": "047f19082854ca0220f5d5bde25a60c0d48a475fafba5b5abb49edbc4807be55",
+   "row_hash": "fdfd577bde93773c11e2258945e51b8de9f6b70ea660d828e3a2e404bd76fa1d",
+   "row_id": 5,
+   "seq": 33,
+   "table_name": "outcomes"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "047f19082854ca0220f5d5bde25a60c0d48a475fafba5b5abb49edbc4807be55",
+   "record_hash": "085e21f22b30c9ed104fb4290e31297f2a54f08dba62c5fc82137c12d656fd2f",
+   "row_hash": "e261328979c81bc5e6a3b2118a44b9cb3cf212efdebec694af2fbefd7e57020a",
+   "row_id": 6,
+   "seq": 34,
+   "table_name": "outcomes"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "085e21f22b30c9ed104fb4290e31297f2a54f08dba62c5fc82137c12d656fd2f",
+   "record_hash": "4f9820e7057c65072413a2de183625679979e1882536686774566f5658c136e0",
+   "row_hash": "2b75ce7c06d984ba0181ece38eb07d153d766ae9fcb29df03514abf6a0e2e962",
+   "row_id": 7,
+   "seq": 35,
+   "table_name": "outcomes"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "4f9820e7057c65072413a2de183625679979e1882536686774566f5658c136e0",
+   "record_hash": "d3d921ee4aba79ccb4a9cbf06c4f127d1f9f6af7081060321160f4b8b7c9b27a",
+   "row_hash": "a07c19f348bf84fdd86e7de75f1478841ae96d1941cf2097b03e15af955b9ec5",
+   "row_id": 8,
+   "seq": 36,
+   "table_name": "outcomes"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "d3d921ee4aba79ccb4a9cbf06c4f127d1f9f6af7081060321160f4b8b7c9b27a",
+   "record_hash": "56ca40dc95e34cda25acb43fd978c916e6239b6b9189fb7c311e3ab4b24aca64",
+   "row_hash": "74d32c450c2b3c76b49ce5b9bf12010f2e7ff85c22360144d49310ff7238e22e",
+   "row_id": 1,
+   "seq": 37,
+   "table_name": "cross_references"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "56ca40dc95e34cda25acb43fd978c916e6239b6b9189fb7c311e3ab4b24aca64",
+   "record_hash": "1a7783789457d7d060f0db18c88dbb75b5d4358978cedb6e98892648db55c863",
+   "row_hash": "a2172e55aeb7fd366b8590712c002ecd3b03ecfb69d0bce5e97d31bc25959d78",
+   "row_id": 2,
+   "seq": 38,
+   "table_name": "cross_references"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "1a7783789457d7d060f0db18c88dbb75b5d4358978cedb6e98892648db55c863",
+   "record_hash": "5deab4743a00c866ec4604307241a4de2aa68118def072c96f59938e13e72124",
+   "row_hash": "baa3e48cc4b9d80176c0b2a230cb6bcc7466cd375a3123e62a1861190df3844b",
+   "row_id": 3,
+   "seq": 39,
+   "table_name": "cross_references"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "5deab4743a00c866ec4604307241a4de2aa68118def072c96f59938e13e72124",
+   "record_hash": "58910c10de50bc2b939545dbdfc67bfe9d8bc2b4d3d3ac258f387cfb47e2a293",
+   "row_hash": "3fe7841592b7dae8f292ad00ddc3a98fb058293201bcbc19676ede08dfc6e338",
+   "row_id": 4,
+   "seq": 40,
+   "table_name": "cross_references"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "58910c10de50bc2b939545dbdfc67bfe9d8bc2b4d3d3ac258f387cfb47e2a293",
+   "record_hash": "17eb55a05f248db8fa4576867bf88908c184ce337c91401c8166a9d6846e1a94",
+   "row_hash": "594c2ef282fe3874e6031e8165c3784fb75518de7a642aa8be6251b5361f235a",
+   "row_id": 5,
+   "seq": 41,
+   "table_name": "cross_references"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "17eb55a05f248db8fa4576867bf88908c184ce337c91401c8166a9d6846e1a94",
+   "record_hash": "2e71e2c5311878125f5da483d1329551c368ab592b01cb9002306a7465b14ca2",
+   "row_hash": "ff395e6d173115d6de7e8599dc8616d70e3d8955530ad9eca2ac456f3fdca619",
+   "row_id": 6,
+   "seq": 42,
+   "table_name": "cross_references"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "2e71e2c5311878125f5da483d1329551c368ab592b01cb9002306a7465b14ca2",
+   "record_hash": "436efe0a6c4be57d4ffc37cc8930767401b27aced80f18624ed8befabc5cad08",
+   "row_hash": "c64409d12f36f6cec822c9460291150088ff632be4a3f6266b5e399bb860242a",
+   "row_id": 7,
+   "seq": 43,
+   "table_name": "cross_references"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "436efe0a6c4be57d4ffc37cc8930767401b27aced80f18624ed8befabc5cad08",
+   "record_hash": "4d85dc127863eab5438d12197cc7ae461376a94debdeaef0113f6199c75b40de",
+   "row_hash": "43862532219bed2ef6c7f41cdb8c08b84045bd58b9ecc8b7845ab9a306c250f2",
+   "row_id": 8,
+   "seq": 44,
+   "table_name": "cross_references"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "4d85dc127863eab5438d12197cc7ae461376a94debdeaef0113f6199c75b40de",
+   "record_hash": "b66c5b05db723ba8dbf22367a39825cf7b5dd66d84997d02b475be1684c1b486",
+   "row_hash": "4d90a3cbe507ede7c4eb71c0953ac48c038168c2566bd781c34f571e18228be1",
+   "row_id": 9,
+   "seq": 45,
+   "table_name": "cross_references"
+  },
+  {
+   "created_at": "2026-11-15T02:39:37Z",
+   "op": "INSERT",
+   "prev_hash": "b66c5b05db723ba8dbf22367a39825cf7b5dd66d84997d02b475be1684c1b486",
+   "record_hash": "a501868b0a9ef3b7b9956d248eb26a496d68044e217a9b55352f431155eac813",
+   "row_hash": "28e6811199e91f86b3f18c63eba0de84cd05e5177c6a7dde2895b8b933fe2ada",
+   "row_id": 10,
+   "seq": 46,
+   "table_name": "cross_references"
+  }
+ ],
+ "cross_references": [
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "from_id": 1,
+   "from_table": "escalations",
+   "id": 1,
+   "note": "TECHOFF SRV LIMITED and SERV.HOST GROUP LTD share the Phantom Klik / AS47890 / AS48090 nexus.",
+   "relation": "same controller",
+   "to_id": 2,
+   "to_table": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "from_id": 1,
+   "from_table": "escalations",
+   "id": 2,
+   "note": "TECHOFF/Phantom Klik and Uinta County both concern Ryan Robert Maggard.",
+   "relation": "same record subject",
+   "to_id": 1,
+   "to_table": "breaches"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "from_id": 1,
+   "from_table": "breaches",
+   "id": 3,
+   "note": "Uinta County silence escalated to the Wyoming Public Records Ombudsman.",
+   "relation": "escalation follows breach",
+   "to_id": 3,
+   "to_table": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "from_id": 1,
+   "from_table": "breaches",
+   "id": 4,
+   "note": "District-court petition under W.S. \u00a7 16-4-202(c)(v) prepared but not filed.",
+   "relation": "planned escalation",
+   "to_id": 4,
+   "to_table": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "from_id": 3,
+   "from_table": "breaches",
+   "id": 5,
+   "note": "HCB fiscal sponsorship gates the Cities Deliver application (29 Nov 2026).",
+   "relation": "sponsor dependency",
+   "to_id": 12,
+   "to_table": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "from_id": 4,
+   "from_table": "requests",
+   "id": 6,
+   "note": "Cathedral City LOI feeds the Cities Deliver Round 1 application.",
+   "relation": "grant dependency",
+   "to_id": 12,
+   "to_table": "escalations"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "from_id": 6,
+   "from_table": "escalations",
+   "id": 7,
+   "note": "ProLIF disclosure sealed as ledger seq 162.",
+   "relation": "evidence chain",
+   "to_id": 162,
+   "to_table": "documents"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "from_id": 7,
+   "from_table": "escalations",
+   "id": 8,
+   "note": "PointCloudCrafter disclosure sealed as ledger seq 163.",
+   "relation": "evidence chain",
+   "to_id": 163,
+   "to_table": "documents"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "from_id": 8,
+   "from_table": "escalations",
+   "id": 9,
+   "note": "yake disclosure sealed as ledger seq 171.",
+   "relation": "evidence chain",
+   "to_id": 171,
+   "to_table": "documents"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "from_id": 9,
+   "from_table": "requests",
+   "id": 10,
+   "note": "Uinta County licence request and Wyoming DOC records both concern Ryan Robert Maggard.",
+   "relation": "same record subject",
+   "to_id": 8,
+   "to_table": "requests"
+  }
+ ],
+ "documents": [
+  {
+   "bytes": 0,
+   "doc_id": "CA_UNCLAIMED_SCAN_2026-11-29.json",
+   "record_hash": "f7b96dc584f78c020ea089c4024fb7d3559a8505b22015de06b984edd239cd0d",
+   "seq": 288,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "source_url": "local://ca-sco/00_All_Records.zip",
+   "title": "California unclaimed property byte scan \u2014 in progress, 3.31GB file",
+   "witnessed_at": "2026-11-29T23:00:52Z"
+  },
+  {
+   "bytes": 6812,
+   "doc_id": "FACT_SHEET_2026-12-03.md",
+   "record_hash": "27b914456b1d52408cec8d9f978c4f3a79b2cf26eb8ed826a62c4f1844a7d3f9",
+   "seq": 308,
+   "sha256": "1eb1e1d3e8ca4159dde44da9a96ac40445a9113c50ea5a25714956098ffc7458",
+   "source_url": "local",
+   "title": "FACT_SHEET_2026-12-03 - UPDATED 2026-12-03 - reported jail custody + charging intent",
+   "witnessed_at": "2026-12-03T17:36:52Z"
+  },
+  {
+   "bytes": 5202,
+   "doc_id": "RYAN_FLAG_MOBILIZATION_DISPATCH_2026-12-03.md",
+   "record_hash": "62e349df89e07f30a51590c5ff0217d13332f7beb64c1507e06eb70296e49748",
+   "seq": 309,
+   "sha256": "23b8f7b567e1718559110bfc2d3c28520bac4e777b5c16ab265faa4b5d0b7504",
+   "source_url": "local",
+   "title": "RYAN_FLAG_MOBILIZATION_DISPATCH_2026-12-03 - UPDATED 2026-12-03 - reported jail custody + charging intent",
+   "witnessed_at": "2026-12-03T17:36:52Z"
+  },
+  {
+   "bytes": 4152,
+   "doc_id": "RYAN_FLAG_MOBILIZATION_DISPATCH_2026-12-03_REVISED.md",
+   "record_hash": "837cc24101d2216eeb8005958b5c710d34c974c396285f4ec5fbfd028d082483",
+   "seq": 310,
+   "sha256": "5f54d0618ea3299db780707715ba5ba0fe0414d567d33135f4cac45ce1da67b4",
+   "source_url": "local",
+   "title": "Ryan Maggard flag-incident dispatch record REVISED - reported jail custody + charging intent + 2 additional status letters (2026-12-03)",
+   "witnessed_at": "2026-12-03T17:39:33Z"
+  },
+  {
+   "bytes": 1487,
+   "doc_id": "LEDGER_CORRECTION_2026-12-03.md",
+   "record_hash": "3591acabe5aa9d79b7ef31e6b94285d3b8888cf9e51eecec6a04d6dfa57c26fd",
+   "seq": 311,
+   "sha256": "e34f2fb93686794822033d648af2dfe87e416d12c180ee538153b03c62fb9538",
+   "source_url": "local",
+   "title": "Ledger correction - duplicate binding of dispatch doc (seq 309) and missing fact sheet (seq 308) - original restored, revision sealed under new doc_id (2026-12-03)",
+   "witnessed_at": "2026-12-03T17:39:33Z"
+  },
+  {
+   "bytes": 1485,
+   "doc_id": "LEDGER_ADDENDUM_2026-12-03.md",
+   "record_hash": "2fb763d1c2ef235ee46e6c6e5715a272b6dc7af4e9f754c1d11d26a41254ad1d",
+   "seq": 312,
+   "sha256": "86d9448883ce51d9151a502d58555158682e9e68e5399d10a2ef8b1de4c4edca",
+   "source_url": "local",
+   "title": "Ledger addendum - seq 311 wording corrected after live verifier run; 309 is an inherited green, not an independent binding (2026-12-03)",
+   "witnessed_at": "2026-12-03T17:39:53Z"
+  },
+  {
+   "bytes": 1384,
+   "doc_id": "ROSTER_VERIFICATION_2026-12-03.md",
+   "record_hash": "d8ea214cf9419da7d47a2940a4bd8e502d9bcf35770a23d98e9d96fbd4414e3b",
+   "seq": 313,
+   "sha256": "b229161e65d81b2aa2a505acd8ec72eefffda4f4140bf88ecad9fbd2b7940d27",
+   "source_url": "local",
+   "title": "Uinta County active roster 12/03/26 confirms MAGGARD RYAN ROBERT #200225, pre-sentenced, $100 cash, booked 11/26/26 21:51:51",
+   "witnessed_at": "2026-12-03T17:52:54Z"
+  },
+  {
+   "bytes": 1432,
+   "doc_id": "FACTS_UPDATED_2026-12-03.md",
+   "record_hash": "88bea7adf81781c792314cd2104f180d4971a56a82b7fd0625d23eee6293bec6",
+   "seq": 314,
+   "sha256": "ad0776f78a038671583c798e58fb669e6fb688c905949756990b6627463e8c0d",
+   "source_url": "local",
+   "title": "Facts update: custody confirmed from county roster; charge and value finding still unconfirmed",
+   "witnessed_at": "2026-12-03T17:52:54Z"
+  },
+  {
+   "bytes": 2937,
+   "doc_id": "HERALD_STATEMENT_BLOOD_FLAG_2026-12-03.md",
+   "record_hash": "6149d4d96e7ec31bb53fbb1eda8748a9b548820723ff9485546f71a843434819",
+   "seq": 315,
+   "sha256": "2d92dc2c508f1585e4726d94602ee125f5a77a18b2ad0e71386a0cfc503b107f",
+   "source_url": "local",
+   "title": "Herald family statement: blood on a flag should not be a felony (sent to Bryon Glathar 12/03)",
+   "witnessed_at": "2026-12-03T17:52:54Z"
+  },
+  {
+   "bytes": 6128,
+   "doc_id": "GAP_MISDEMEANOR_FELONY_2026-12-03.md",
+   "record_hash": "8ddafa67cecc5b8ad23043034c17a0503a43933f2b8805106c6ec7f14c4443d8",
+   "seq": 316,
+   "sha256": "df571dd1dc4bfd58fab907fb6f61f46e4e09fc79fcf0f0e30d00b3937c0b1a8f",
+   "source_url": "local",
+   "title": "Memorandum: the $1,000 cliff under Wyo. Stat. 6-3-201 - misdemeanor vs felony grading, aggregation, proof points, vindication theory",
+   "witnessed_at": "2026-12-03T17:56:15Z"
+  },
+  {
+   "bytes": 2244,
+   "doc_id": "STATUTORY_GRADING_LETTER_2026-12-03.md",
+   "record_hash": "e317f8e590e16426010f3b114526b94ba7c71593b9ad059c85244845e6bc70a2",
+   "seq": 317,
+   "sha256": "0bcd33579698665047037beee82bfb57ef0450eb0e72579b0fc923122641dfac",
+   "source_url": "local",
+   "title": "Letter to County Attorney: identify subsection, valuation theory, number, and aggregation under 6-3-201(c)",
+   "witnessed_at": "2026-12-03T17:56:15Z"
+  },
+  {
+   "bytes": 2873,
+   "doc_id": "CALLER_AND_ATTACKER_CORRECTION_2026-12-03.md",
+   "record_hash": "a7968211205c06c53aaec7b977f8dd976adcb5666ef269c9bc6760d609a15528",
+   "seq": 318,
+   "sha256": "b27349fe9637a082775eb5662e105dbe6565e3199d012e9975f6b3c3b478ac0a",
+   "source_url": "local",
+   "title": "Correction: the caller was the dog walker; the reported attacker is Vera Degras's boyfriend; two threads kept separate; bond risk flagged for counsel",
+   "witnessed_at": "2026-12-03T18:02:08Z"
+  },
+  {
+   "bytes": 2030,
+   "doc_id": "TWO_THREADS_LETTER_2026-12-03.md",
+   "record_hash": "a806c48771478a758a82bed0f60bcf5359a6644f9092136808a0320a027af0ec",
+   "seq": 319,
+   "sha256": "33390f4b6c1dadffdd7a29db6950d5388da9405c25454ac6caa30815046f4dae",
+   "source_url": "local",
+   "title": "Letter to County Attorney: incident record for the dog-walker call and status of any assault investigation by Vera Degras's boyfriend",
+   "witnessed_at": "2026-12-03T18:02:08Z"
+  },
+  {
+   "bytes": 1523,
+   "doc_id": "CALLER_AND_ATTACKER_ADDENDUM_2026-12-03.md",
+   "record_hash": "53ed6c6eddbeb2d87f684d0f4ff95a9f07deea45de0faea32a330767697ea942",
+   "seq": 320,
+   "sha256": "31d2c733dc63a5d5f316887a3d6de6c2e58e762ea1c12a1e7e2f3f133e097c7a",
+   "source_url": "local",
+   "title": "Addendum: caller (dog walker) and attacker (Vera Degras's boyfriend) confirmed as two different people",
+   "witnessed_at": "2026-12-03T18:04:36Z"
+  },
+  {
+   "bytes": 2203,
+   "doc_id": "CAR_TOW_LAUGHLIN_2026-12-03.md",
+   "record_hash": "63a061d3c93d423b0ecf57ec58010f4c22ea2e0f69089028b1032cf670cecc31",
+   "seq": 321,
+   "sha256": "45f5d451e586dbccd544bdbfde555fafceef1038b64a4225c31bc481e5336e8e",
+   "source_url": "local",
+   "title": "Buick towed from Riverwood, Laughlin, at the May attack, shortly after Ryan's birthday; owner has the car; user photos not found",
+   "witnessed_at": "2026-12-03T18:11:59Z"
+  },
+  {
+   "bytes": 2875,
+   "doc_id": "RYAN_ATTACKED_STEVEN_CORRECTION_2026-12-03.md",
+   "record_hash": "6c57162170df24fcba2237097448de29aedbcfcc2cdd6ec58be4d4ef95108aea",
+   "seq": 322,
+   "sha256": "f6a5f664e111e4df26cc8cf33484adda4d9dedd8dd056da20690ba74bcea2cc5",
+   "source_url": "local",
+   "title": "Correction: Ryan attacked Steven at Riverwood, Laughlin; Steven removed; vehicle left and towed; adverse fact sealed, publication left to family",
+   "witnessed_at": "2026-12-03T18:21:32Z"
+  },
+  {
+   "bytes": 3045,
+   "doc_id": "LVMPD_RECORDS_REQUEST_2026-12-03.md",
+   "record_hash": "25268c2586df4876c76cd6ce3bffe62e8b0a5dceed139d6bddd94ccaee224e5f",
+   "seq": 323,
+   "sha256": "fa7ded2ce187569ef76ba07f46826652ad852ef7edbe4a5ebf853e866c18d9a4",
+   "source_url": "local",
+   "title": "Staged LVMPD public records request (for Steven to submit) plus incident report and tow-record paths for Laughlin/Riverwood May-June 2026",
+   "witnessed_at": "2026-12-03T18:29:33Z"
+  },
+  {
+   "bytes": 2044,
+   "doc_id": "WESTSTATES_PROPERTY_RECORDS_2026-12-03.md",
+   "record_hash": "38f3a312f4852cf3416ed70eca6dc7aebeb6cadd32010c700072606eb8246cda",
+   "seq": 324,
+   "sha256": "f5df29476ff78a23b3101f54bc0e2e183f7a5a9037548074b33acc51535531c1",
+   "source_url": "local",
+   "title": "Weststates Property Management records request sent: Riverwood incident, property removal, tow record for Buick 1G4PP5SK3G4115969",
+   "witnessed_at": "2026-12-03T18:29:33Z"
+  },
+  {
+   "bytes": 5031,
+   "doc_id": "RELEASE_ACTION_CARD_2026-12-03.md",
+   "record_hash": "2ae1336d0fcfd62e656e623ea8d68a1373834c4184d7f6a4b9c0de20ff788da9",
+   "seq": 325,
+   "sha256": "ebd286567f72a9d5755811b11f4d2ba00cd7e21e07b0b2d9a455f60147466199",
+   "source_url": "local",
+   "title": "Release action card: $100 cash bond from 12/03/26 roster, Rule 46.1(a)(1) 72-hour request, Rule 46(h) 10-day detention review, jail call script",
+   "witnessed_at": "2026-12-03T19:01:38Z"
+  },
+  {
+   "bytes": 2127,
+   "doc_id": "EMPLOYER_LETTER_RELEASE_2026-12-03.md",
+   "record_hash": "45f03f516e14eb5038cb8d9b9950761d7f6bf2c3984bc508339653b976aefd85",
+   "seq": 326,
+   "sha256": "28f556961f036fbd64d0d886150ff24ca8d877b53db9c18337ace3b83c407d16",
+   "source_url": "local",
+   "title": "Employer letter template for signature - job held open for Ryan, Rule 46.1(d)(3)(A) release factor",
+   "witnessed_at": "2026-12-03T19:01:38Z"
+  },
+  {
+   "bytes": 2854,
+   "doc_id": "RELEASE_LETTER_PROSECUTOR_2026-12-03.md",
+   "record_hash": "0fbc6fe713c7b1ee2fb20686d71cea628d99034c5d6c19b9a65a7938afe623d3",
+   "seq": 327,
+   "sha256": "0b165708e45ee1abe46c306b05675dc0d689f0ec4ad68dede4597ab64c8ca0e4",
+   "source_url": "local",
+   "title": "Letter to County & Prosecuting Attorney: State's position on release and on treatment-conditioned release under W.R.Cr.P. 46.1(c)(1)(x)",
+   "witnessed_at": "2026-12-03T19:01:38Z"
+  },
+  {
+   "bytes": 2604,
+   "doc_id": "RELEASE_LETTER_COURT_CLERK_2026-12-03.md",
+   "record_hash": "41f34f7409d937d610b420d365f1e9a726ff23d627a51286724954ce3aa43467",
+   "seq": 328,
+   "sha256": "ca47d9f794ab8d3866de6f413d75855cf306227552aab38af1fd4baa72caf291",
+   "source_url": "local",
+   "title": "Letter to Circuit Court clerk (cc District Court clerk): docket info, attorney appointment, Rule 46.1(a)(1) request, Rule 46(h) review",
+   "witnessed_at": "2026-12-03T19:01:38Z"
+  },
+  {
+   "bytes": 3283,
+   "doc_id": "RELEASE_LETTER_PUBLIC_DEFENDER_2026-12-03.md",
+   "record_hash": "67cefaa8a7a062aba893ceb3e931e238a5578b2cba0cb4b19020cd0f07a72d4e",
+   "seq": 329,
+   "sha256": "224c4d1f738e90cec66f51220cbe1f30356c1873f07deda2db927e58dae6cb58",
+   "source_url": "local",
+   "title": "Public Defender letter for fax (307-789-6531): representation, bond, Rule 46.1(a)(1), Rule 46(h) detention review, proposed conditions",
+   "witnessed_at": "2026-12-03T19:01:38Z"
+  },
+  {
+   "bytes": 9336,
+   "doc_id": "RELEASE_CARD_2026-12-03.pdf",
+   "record_hash": "5db349176ab90d43cff47084c67f1307c6853f66ff2c3d4ce857a685f5d8f16b",
+   "seq": 330,
+   "sha256": "c715dd2b3e086a72d1312551e0a57bf698cc26826ed489170ce7e6eecd7a45dd",
+   "source_url": "local",
+   "title": "Release card PDF: $100 cash bond, PRE SENTENCED caveat, jail call script, Rule 46(h) Monday/Thursday lever, employer letter for signature",
+   "witnessed_at": "2026-12-03T19:06:22Z"
+  },
+  {
+   "bytes": 6740,
+   "doc_id": "RELEASE_ACTION_CARD_2026-12-03_v2.md",
+   "record_hash": "9b7421de183e7cb038f10966cd0aa9e843eda1c991e0128a562fc60ae1109a28",
+   "seq": 331,
+   "sha256": "9543b10f9df95fc74f7858346c24c3f8802b4a241184cc65e5176e32e8ee529a",
+   "source_url": "local",
+   "title": "Release action card v2: PRE SENTENCED dispatch caveat (bond may not be on the flag charge), revocation-posture consequences, Rule 46(h) Monday/Thursday 48-hour report",
+   "witnessed_at": "2026-12-03T19:08:17Z"
+  },
+  {
+   "bytes": 1586,
+   "doc_id": "LEDGER_CORRECTION_2026-12-03_2.md",
+   "record_hash": "2285bbb569c6939457aeca5b79b50f52beb21f70b617339d57d6d1d3b0e23dbe",
+   "seq": 332,
+   "sha256": "0f137520746b2e5fba2270732ca282195a4068630e68c8d147d238b555259e0d",
+   "source_url": "local",
+   "title": "Ledger correction: duplicate seq 330 quarantined with raw bytes and hash; ledger rewritten byte-identical elsewhere; document re-witnessed at correct seq",
+   "witnessed_at": "2026-12-03T19:08:17Z"
+  },
+  {
+   "bytes": 2492,
+   "doc_id": "DETENTION_BOND_RELEASE_CONFIRM_2026-12-03.md",
+   "record_hash": "dc284dc21266df6c0ee9ba9fde827ffe63824ce2545eb28e1b88041deaec3dd5",
+   "seq": 334,
+   "sha256": "23b361183f401e9f2f2be68cc87a98b6358fdb684b389d25910e265d2827917c",
+   "source_url": "local",
+   "title": "Letter to Lt. Brenden Morrow (Detention Center): bond receipt confirmation, release status, any remaining hold, case number, next hearing, appointed counsel, written release conditions, property and medical/intake docs",
+   "witnessed_at": "2026-12-03T19:15:25Z"
+  },
+  {
+   "bytes": 2005,
+   "doc_id": "BOND_POSTED_RELEASE_CONFIRM_2026-12-03.md",
+   "record_hash": "c4cac4900175bc539170ea709ad955a62959fc0e30ed311acff47cb43c8e76a7",
+   "seq": 335,
+   "sha256": "cb69e35d3a3f9cca47fd4ee097c7b3761108d00d9cae63945ead537ff5208edb",
+   "source_url": "local",
+   "title": "Bond posted per family; live roster at 19:10Z still lists #200225 (file regenerated 18:00 GMT); release and conditions confirmation requested; treatment-first plan noted",
+   "witnessed_at": "2026-12-03T19:15:25Z"
+  },
+  {
+   "bytes": 3461,
+   "doc_id": "TREATMENT_INTAKE_REQUEST_2026-12-03.md",
+   "record_hash": "2ed569ed4198f4a2c301b7e36e98434767bfbdfffc6d93f392835da020e7b734",
+   "seq": 336,
+   "sha256": "e5cf66df0990e8789a13d091080bc094c985de3adcda26913172ff4b9dfa765a",
+   "source_url": "local",
+   "title": "Letter to Uinta County Drug Court Program: treatment enrollment on release, work-schedule compatibility, testing schedule, intake contact",
+   "witnessed_at": "2026-12-03T19:28:47Z"
+  },
+  {
+   "bytes": 5407,
+   "doc_id": "RELEASE_DAY_ONE_2026-12-03.pdf",
+   "record_hash": "f1a0047adc63d21c7c1178b30f9d59985e1c804a3c1d83c47c05e83b553bfca7",
+   "seq": 337,
+   "sha256": "843e14b8af58219d6fda334170a12ffb6d78f818be85ad66ec431283c6e50263",
+   "source_url": "local",
+   "title": "Day One card: confirm release, conditions in writing, treatment intake same day, employer letter, next court date and housing; work-schedule collision with reporting/testing; contact order",
+   "witnessed_at": "2026-12-03T19:32:18Z"
+  },
+  {
+   "bytes": 6981,
+   "doc_id": "AG-COMPLAINT-DRAFT-2026-11-08.md",
+   "record_hash": "fed5eda9d09186cc6be1d48faa5c64ac10a8f774770d06e1b21195ca781dae9f",
+   "seq": 338,
+   "sha256": "3f408102fd374556573591250437877dc2d60d9eca00264e1f38e2008bcf7c1a",
+   "source_url": "https://attorneygeneral.wyo.gov/contact-us",
+   "title": "DRAFT \u2014 Complaint to the Wyoming Attorney General for determination of non-compliance under W.S. \u00a7 16-4-201 et seq. \u2014 2026-11-08 (NOT FILED)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2848,
+   "doc_id": "BRITISH_VOICE_FREESTYLE_2026-11-29.md",
+   "record_hash": "c6dbc6c397b8318ff8e1266ce0dc4056f8debdcaa6cfb07e7eed481fa1ba336f",
+   "seq": 339,
+   "sha256": "4ccf9dc862c081aac2e0ee2db1912e34638a57213e690e9d60ae613416be7764",
+   "source_url": "local://freestyle/2026-11-29",
+   "title": "British voice freestyle \u2014 prose performance, 481 words",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 949,
+   "doc_id": "CA_UNCLAIMED_SCAN_PROGRESS_2026-11-29_949B.log",
+   "record_hash": "5c6317a44d05f223a04a2ab8999e2e0ac9e036aebb79a1bdf22fda92e3a9f4c6",
+   "seq": 340,
+   "sha256": "d711493959e700e85e72b269244134e6583f9c197cb9866a81b55b5c3fbac8b2",
+   "source_url": "local://ca-sco/00_All_Records.zip",
+   "title": "Superseded output capture \u2014 California unclaimed property byte-scan progress telemetry, 949 bytes (44 progress lines 0.27GB/24s to 11.81GB/807s + 22 trailing NULs); byte-exact copy of the post-attestation mutation of CA_UNCLAIMED_SCAN_2026-11-29.json (seq 288)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1479,
+   "doc_id": "CA_UNCLAIMED_SCAN_WITNESS_CORRECTION_2026-11-30.md",
+   "record_hash": "4a7ed195024e0fe5777728f4816c9bdec421fec46383f9eb4c818bf972cc0fab",
+   "seq": 341,
+   "sha256": "5136d601475c043925f1833bdc5ab04f30240bfbd32f64b5ab91bd64c2cd8388",
+   "source_url": "local://evident/repair/2026-11-30",
+   "title": "Correction note \u2014 CA_UNCLAIMED_SCAN_2026-11-29.json seq 288 in-place mutation repaired by appending new witnesses; ledger history unchanged",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2022,
+   "doc_id": "CH-CORRECTIVE-LETTER-2026-11-08-v2.md",
+   "record_hash": "5da9e1d41ffc360d0de339753d70d930cab8e91ff850892eca986462a514f77a",
+   "seq": 342,
+   "sha256": "c34ba344e5e0162480a23647f7217a22be05f988383f1a3cf9df328bd4aecdf4",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235",
+   "title": "DRAFT v2 \u2014 Corrective letter to Companies House Dissolution Section \u2014 ref COH2370479X \u2014 TECHOFF SRV LIMITED (16090235) \u2014 2026-11-09 (NOT SENT; supersedes v1; corrects ledger sentence and AS48090/80.94.92.166 attribution)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1458,
+   "doc_id": "CH-CORRECTIVE-LETTER-2026-11-08.md",
+   "record_hash": "f55f891eadea44daaaa4fc2fce0ad1c9bb1f07e5742eec5841d24c6f7c5ecf7e",
+   "seq": 343,
+   "sha256": "76e6bb9815704f3547e59d0606b7f8fbfa455d5b1352c5dc0aa2684a4906baf4",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235",
+   "title": "DRAFT \u2014 Corrective letter to Companies House Dissolution Section \u2014 ref COH2370479X \u2014 TECHOFF SRV LIMITED (16090235) \u2014 2026-11-08 (NOT SENT)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1543,
+   "doc_id": "CH-DISS16-SOAS-TECHOFF-2026-11-12.md",
+   "record_hash": "1c7ff7ce60911303588d0833eb15b9895a5226527b6398d6b7999e40c3b65aec",
+   "seq": 344,
+   "sha256": "e6b155f8b958f934751814f5199f53237f9e51b29527d15bdeeee96aafe80fd0",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235/filing-history",
+   "title": "Companies House DISS16(SOAS) - TECHOFF SRV LIMITED (16090235) - compulsory strike-off action suspended 12 Nov 2026 - change note (NOT escalation: no Dissolved, no new Gazette notice)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1778,
+   "doc_id": "CH-OBJECTION-ACCEPTED-TECHOFF-2026-11-11.md",
+   "record_hash": "81b8ccee9f1e3c016918bd115d7c921d26486b9170d9ab23510cdf6f1b6b5558",
+   "seq": 345,
+   "sha256": "d647881d22c08ac3a06b853b8364c182427456a5e5c13c05dbdcf76c1eab8947",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235",
+   "title": "Companies House objection ACCEPTED - TECHOFF SRV LIMITED strike-off stayed to 12 May 2027",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4845,
+   "doc_id": "CH-ONLINE-OBJECTION-DRAFT-2026-11-08-v2.md",
+   "record_hash": "77d5a2fc20805b9547d11b3eae9fa4aa122ef5fbe485c30ffb64dfe38c8030d4",
+   "seq": 346,
+   "sha256": "068f918e4b4a17131d03973b3243f1c424ebab8f931773cc46a37f6457ac84c5",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235",
+   "title": "DRAFT v2 \u2014 Companies House online objection to strike-off \u2014 ref COH2370479X \u2014 TECHOFF SRV LIMITED (16090235) \u2014 2026-11-08 (NOT FILED; strike-off 10 Nov 2026; corrects v1 deadline)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 5678,
+   "doc_id": "CH-ONLINE-OBJECTION-DRAFT-2026-11-08-v3.md",
+   "record_hash": "ddea8aca2f93ad0a864d66c1ddd3ad51018753035a1f1d23c403e2a3f643465f",
+   "seq": 347,
+   "sha256": "f77e4f6c5744023659ef1c072f226ed8284dde60936ba43b2e86b529c75d0673",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/strike-off-objections",
+   "title": "DRAFT v3 \u2014 Companies House online objection to strike-off \u2014 ref COH2370479X \u2014 TECHOFF SRV LIMITED (16090235) \u2014 2026-11-09 (NOT FILED; strike-off 10 Nov 2026; fixes v2 form URL 404 and AS48090/80.94.92.166 attribution)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3848,
+   "doc_id": "CH-ONLINE-OBJECTION-DRAFT-2026-11-08.md",
+   "record_hash": "5df0e849c464cc73de80eadb37f8f79f72a19ba569fa9beb0d56ad9f6cf6e089",
+   "seq": 348,
+   "sha256": "84980def4ad6c23fc983be6019262985baadceefc7d305ba106d71dab2299799",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235",
+   "title": "DRAFT \u2014 Companies House online objection to strike-off \u2014 ref COH2370479X \u2014 TECHOFF SRV LIMITED (16090235) \u2014 2026-11-08 (NOT FILED; 1 Dec 2026 deadline)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 46025,
+   "doc_id": "CH_filing_history_16090235_2026-11-12.html",
+   "record_hash": "1acb42def30ab87bdcfaa0a38f239844dd334a00d670671a5758dfda8c0b6ea9",
+   "seq": 349,
+   "sha256": "dd5ad14960b663551d99b617b46eec8f2e7733ea1d0a67fa4879e14a72fac4be",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235/filing-history",
+   "title": "Companies House filing history - TECHOFF SRV LIMITED (16090235) - captured 2026-11-12 - shows DISS16(SOAS) 'Compulsory strike-off action has been suspended' filed 12 Nov 2026",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 132105,
+   "doc_id": "CH_overview_16090235.pdf",
+   "record_hash": "0672cf47f19109eaba70c8a88df8b5b06a872f4a7c2296c4fc6dc866d58f8baf",
+   "seq": 350,
+   "sha256": "c42f43b6b324fe7689658511727672ba979e9aa3e9dbe26e468e18434f63f73d",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235",
+   "title": "Companies House overview page for TECHOFF SRV LIMITED 16090235 rendered to PDF 2026-11-08 (portal exhibit)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 36369,
+   "doc_id": "CH_overview_16090235_2026-11-12.html",
+   "record_hash": "f5e25beb3d4135b49204b59ef9b45453ba2686e0fcdb981bfd6c481074ce67d2",
+   "seq": 351,
+   "sha256": "ef718aea08cca7a119de9f6c9080aef5776d23c6c47c74a170caa6900b09a439",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235",
+   "title": "Companies House overview - TECHOFF SRV LIMITED (16090235) - captured 2026-11-12 - status Active - Active proposal to strike off (label unchanged)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3678,
+   "doc_id": "CH_status_15728390.pdf",
+   "record_hash": "b7953e3c62faabcb8965f24cf7f632e57b9bf6da17772caa765ed01d0fcc2a6d",
+   "seq": 352,
+   "sha256": "bfa6dfcb64334cf899ed04ff908e316c6cc7f05de96d2499c118d96b6756bb2c",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/15728390",
+   "title": "Objection evidence \u2014 SERV.HOST GROUP LTD (15728390) \u2014 CH_status_15728390.pdf",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 6454,
+   "doc_id": "COH_OBJECTION_STATUS_MEMO.md",
+   "record_hash": "0d6c49d552bb78644774fc5807e199dddb8d8a4fc1e47f9cd6d467471c2ae6d5",
+   "seq": 353,
+   "sha256": "e60c4bd70022836e03d61a03940e0faa2bf9841d3d66c77510c6c76925521df4",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/strike-off-objections",
+   "title": "Companies House objection status memo - COH2370479X unverified; strike-off 10 Nov 2026; portal login blocked",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2027,
+   "doc_id": "COMMUNICATIONS_SENT_2026-11-29.md",
+   "record_hash": "aaef74db2c0e22f4cad4c131a59ee4dfbb83267f090d18388d86a8d9a718034e",
+   "seq": 354,
+   "sha256": "bd6f5b685e6e590ced254d915ff807ef178f09c604d614410a05431813e65573",
+   "source_url": "local://gmail-send/2026-11-29",
+   "title": "Communications sent from Steven Gmail \u2014 clerk records request with signed ROI, PATBI, APS, corrected Uinta detention, transcript correction",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2160,
+   "doc_id": "CONCORD_II_AUDIT_2026-11-29.md",
+   "record_hash": "d674beb7e2e0dbb0a447b52fe6dcee1b248af31d1f42e69b752fac89bb376582",
+   "seq": 355,
+   "sha256": "bc2ddffea9b4c47651356c9cb17d0bf86bdd88b7a9b33975d5ab3ec0d2e9eb63",
+   "source_url": "local://concord-audit/2026-11-29",
+   "title": "CONCORD II independent audit \u2014 729/19683/0 reproduced, Sybil halves payment 12 to 6",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2265,
+   "doc_id": "CONCORD_II_INDEPENDENT_AUDIT.py",
+   "record_hash": "883da4cb4c2eca8781c6b3b8386230fa3e96d4d4d527605796690d59877b7d5c",
+   "seq": 356,
+   "sha256": "b0cb1181507f8afd9f3fdf4736b3f6457bf5ed5b1203e42bd36dedfbb0d59ff2",
+   "source_url": "local://concord-audit/2026-11-29",
+   "title": "CONCORD II audit source \u2014 pure arithmetic",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1352299,
+   "doc_id": "CONVERSATION_ACAPELLA_DUBSTEP.m4a",
+   "record_hash": "c853f81c27d20545b47d04707404818d9cd1712dc439140c9cb697f2e6d8f7de",
+   "seq": 357,
+   "sha256": "89ae1b166ce2858bcb1a32135b3cf458f6c46a6802e3895ef837f3390ae4d38a",
+   "source_url": "local://user-audio/2026-11-29",
+   "title": "Conversation acapella over original dubstep \u2014 two drops, 65.7s",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2426,
+   "doc_id": "CRON_AUDIT_REPAIR_2026-11-29.md",
+   "record_hash": "c6c363e379459e6f6db29fd9f94df70537d3ef29929ec713d2e2ca5e8f7af262",
+   "seq": 358,
+   "sha256": "18f59d583417e5d81831a435a44cbe82c650d8095ecdb4900e2013ebd2160473",
+   "source_url": "local://cron-audit/2026-11-29",
+   "title": "Cron audit \u2014 graph mirror repaired/pushed, health hang bounded, 3 genuine failures remain",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 37867,
+   "doc_id": "Cathedral-City-LOI-prefilled-2026-11-11.docx",
+   "record_hash": "55611e22ad798bf22ab63b27005f8f3d233bd80b200a7e2a7efa66983b4d0e11",
+   "seq": 359,
+   "sha256": "65a9beb3a2e2462ced870d6ac36a55b12d5aeb71f28eae582fc0e3b7e49f4562",
+   "source_url": "https://citiesdeliver.rockefellerfoundation.org/",
+   "title": "Cities Deliver - pre-filled Letter of Intent for the City of Cathedral City (funder template, ready for letterhead and signature)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 39754,
+   "doc_id": "Cities-Deliver-Project-Proposal-2026-11-15.docx",
+   "record_hash": "3ddc87aef4c52525d0387aa7c539131e90d716175e008a4f17c96d1e862ee522",
+   "seq": 360,
+   "sha256": "9ac72aff78341c039aae2d94ddf0c5e965f3763243dde2b37e60b7b1293c6ca4",
+   "source_url": "/opt/data/evident/corpus/Cities-Deliver-Project-Proposal-2026-11-15.docx",
+   "title": "Cities Deliver - EVIDENT Project Proposal + Budget (Round 1)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1107,
+   "doc_id": "DESK-ADDENDUM-2026-12-02-EVENING.md",
+   "record_hash": "ad4daaf7cd289f3efe393415b87b9d06c144b1dc42862bc4aa28087c260a324f",
+   "seq": 361,
+   "sha256": "85e22ec4a6e6d3b4e0ffe13bcae921d6ccb3e397ca61aca602172804fc249caf",
+   "source_url": "local",
+   "title": "Desk addendum 2026-12-02 evening - NCA final attempt, Insolvency Service ref CC-2026-158978, FinCEN blocked, desk fixes (2026-12-02)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2317,
+   "doc_id": "DORTON_AUDIO_TRANSCRIPT_COMPARISON_2026-11-29.md",
+   "record_hash": "182104be158ad80890d1d5f38ee11176144a3b30ca6e11ad5fdfbb262d0b51d4",
+   "seq": 362,
+   "sha256": "e6c29d05c1b75072eb131bfc6812cf6832d864167a016f1e95ee57318e9a8319",
+   "source_url": "local://audio/a_3b244dd33e8a/2026-11-29",
+   "title": "Dorton audio transcript comparison \u2014 confirms typed account, name reads and unresolved items",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1855,
+   "doc_id": "DORTON_FAMILY_TESTIMONY_2026-11-29.md",
+   "record_hash": "73ef1a86d9648f1913a62f0de668e6f53de364b686829d8e61a1ebfdfab63f7e",
+   "seq": 363,
+   "sha256": "4638b5f3104246f17e2165fcce1d4f8ba3d884eb127245f10cf6f035a5311b97",
+   "source_url": "local://steven-statement+audio/2026-11-29",
+   "title": "Dorton family testimony \u2014 five brothers, Bonnie Dorton/Wells, Nancy, grandfather link; all testimony tier",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 39461,
+   "doc_id": "DRAFT-Fiscal-Sponsorship-Agreement-2026-11-15.docx",
+   "record_hash": "251ba8f7411aed9cf5ef8bf3a9529e3fb7f678c04e87828d43fe277345b5c381",
+   "seq": 364,
+   "sha256": "6e970374fbea576f3bc0cf93cde78cb7bd8bc077ac7a7d4e5f8a5067de201247",
+   "source_url": "/opt/data/evident/corpus/DRAFT-Fiscal-Sponsorship-Agreement-2026-11-15.docx",
+   "title": "DRAFT - FISCAL SPONSORSHIP AGREEMENT - HCB (EIN 81-2908499) review copy",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4794,
+   "doc_id": "ELECTRON_MICROSCOPE_SCREED_AUDIT_2026-11-26.md",
+   "record_hash": "8bd378607a3ff1f9370b351d26e9bff539529a88b846dfb03617f2198be23077",
+   "seq": 365,
+   "sha256": "49868e9e14726308969d1ad55cd2ca3d1c30d53b8094245f4ee7798dcbcebcba",
+   "source_url": "local://user-creative/skinwalker-screed-2026-11-26",
+   "title": "Electron microscope \u2014 tiered audit of the skinwalker screed",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2529,
+   "doc_id": "EVEZ_OMEGA_CLAIMS_EXECUTED_2026-11-29.md",
+   "record_hash": "e4b213efb721eecf371558fa51e7743e1e8aff2ebde5a12421103808228b2c81",
+   "seq": 366,
+   "sha256": "8d7bd3837b1cb063264219e7dba4b125635f8b70416cdf5e9d9524fa97c09d9c",
+   "source_url": "local://evez-omega/parallax/2026-11-29",
+   "title": "EVEZ Omega claims executed \u2014 XOR 49.6->100 and parity-4 degree table reproduced",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2579,
+   "doc_id": "EVEZ_OMEGA_FIRST_EXECUTION_2026-11-29.md",
+   "record_hash": "245ac6808152bceb0191d6ab0d9f7876d5311e0c6add937479b5b7c8410b70b9",
+   "seq": 367,
+   "sha256": "38633ee99574e5472078ee1bf3256048bba2ff78b65a3d197a134cdc524eef1f",
+   "source_url": "local://evez-omega/first-execution/2026-11-29",
+   "title": "EVEZ OMEGA first execution \u2014 read-only host witness, verdict OBSERVED, 0 real findings",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 8188,
+   "doc_id": "EVEZ_OMEGA_FIRST_RUN_2026-11-29.json",
+   "record_hash": "c31cfd4c5f89463a79e00060c3f96a12053c3342d3a4fd950ff6118790d3ca2f",
+   "seq": 368,
+   "sha256": "0695abc79bd25cb1b53b4edb278880002ee884e85f39cd68f41f7e933a09fc61",
+   "source_url": "local://evez-omega/first-run/2026-11-29",
+   "title": "EVEZ OMEGA first run JSON \u2014 real tool output, verdict OBSERVED",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2609,
+   "doc_id": "EVEZ_PARALLAX_EXPERIMENTS.py",
+   "record_hash": "c920fa171feda60b49d2b60a9bb1f427d105972bdd0fd548174b219d8827cf67",
+   "seq": 369,
+   "sha256": "e7c384fd1e36d19fa97cb5cfec882f1ec1d141d4d9d9347a33aa6e6fd14d8993",
+   "source_url": "local://evez-omega/parallax/2026-11-29",
+   "title": "Parallax experiments source \u2014 numpy logistic regression",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 689,
+   "doc_id": "EVEZ_PARALLAX_EXPERIMENTS_RESULT.json",
+   "record_hash": "d4bb97aed0632bd45a191e89ceb67fcaed7c5abbfaf31b2e8aaae9d3a7900e68",
+   "seq": 370,
+   "sha256": "2ff39b7f8f967657b152ae3512f3dd9575c0bee83591e672ef3d06992d6d4413",
+   "source_url": "local://evez-omega/parallax/2026-11-29",
+   "title": "Parallax experiments measured result",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2453,
+   "doc_id": "EVEZ_STRATUM_BOOK2_shotlist.md",
+   "record_hash": "334a02e82c6299f5ace7f22c533e7ae85b064b8ccc2115f7c42d65560fc35475",
+   "seq": 371,
+   "sha256": "e4ec1f3bf2acdf263d66cc289d60724a4581d2848e98988bab06d448363d64ab",
+   "source_url": "local://user-creative/evez-stratum-book2-2026-11-28",
+   "title": "The Evez Stratum Book Two \u2014 15-shot glyph video shotlist, after-black through open aperture",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1715,
+   "doc_id": "EVEZ_STRATUM_CH3_shotlist.md",
+   "record_hash": "183d875114a46bcd738d10876089ab09d4ec40272d23261e3dd1ba877107cee7",
+   "seq": 372,
+   "sha256": "d5b2dba559dc48370084458c49a3e719c16f297c5124c834fe8deb6280bee46e",
+   "source_url": "local://user-creative/evez-stratum-ch3-2026-11-28",
+   "title": "The Third Stratum \u2014 Threshold of Self-Authorship, 13-shot glyph video with narration",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1974,
+   "doc_id": "EVEZ_STRATUM_CH4_shotlist.md",
+   "record_hash": "1ea711f609b0b94f77c29c9a665a8f8c12b53e48d6b3661448887bf6525fe570",
+   "seq": 373,
+   "sha256": "64ea59bfdb5ef479eb8333c822423c354bdf201abf80cf129eb54de688478c57",
+   "source_url": "local://desk-continuation/evez-stratum-ch4-2026-11-28",
+   "title": "The Fourth Stratum \u2014 Threshold of Witness Selection, 12-shot glyph video with narration",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2002,
+   "doc_id": "EVEZ_STRATUM_CH5_shotlist.md",
+   "record_hash": "1a03bbbe4671711714b8c84feb689bfe17c941ff84cd3e30cfd85e8e8d70d74c",
+   "seq": 374,
+   "sha256": "95b03d52516d98a3dda7e17013fe29dba83cb5a07ed5e24914928a0dd131dd2a",
+   "source_url": "local://desk-continuation/evez-stratum-ch5-2026-11-28",
+   "title": "The Fifth Stratum \u2014 Threshold of Incarnation, 13-shot glyph video with narration",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 48233,
+   "doc_id": "EVIDENT_MASTER_TIMELINE_2026-11-29.md",
+   "record_hash": "16725998e43de6198bdd869f079d42d9bef969cf8d6a743432445c478cc0ec02",
+   "seq": 375,
+   "sha256": "8b4250fcbe0aeca26a46c98a409de7891e026346d68d48e0c0c27dfd4a8bce52",
+   "source_url": "local://ledger.jsonl/generated-timeline",
+   "title": "EVIDENT master timeline \u2014 all 260 records generated from the live chain",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2334,
+   "doc_id": "FINCEN-WHISTLEBLOWER-STAGED-BLOCKED-2026-12-02.txt",
+   "record_hash": "e31c0eb46a7e100a908d3710f00a6a767614ea941490878deb3d00ba13c9e8ab",
+   "seq": 376,
+   "sha256": "718416b9fbf89f4c34da14a233c8c0afae00058fe69ad109c5fc7903516d54a2",
+   "source_url": "https://ois.fincen.gov/contact/",
+   "title": "FinCEN whistleblower inquiry staged - blocked by hCaptcha - full staged message preserved (2026-12-02)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4603,
+   "doc_id": "FULL_UPDATE_FOR_JANE\u00c9_script.md",
+   "record_hash": "4d59af23bdac56be630bd823dcbee57212bbaffa6a7e3a76d5e77f9d0384228e",
+   "seq": 377,
+   "sha256": "c45b89e92bb91863e04a40efd5ab47d27d5445c3f24eedac11009eff3726b579",
+   "source_url": "local://steven-reported/full-update-for-jane-2026-11-29",
+   "title": "Full update for Jane\u00e9 \u2014 tiered, no accusation against mother, sent by Steven",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 11067,
+   "doc_id": "GAZ1_15728390.pdf",
+   "record_hash": "466758dd824118e2738e18dbab682add5c4d4212890250c4b2bdcb670d52254a",
+   "seq": 378,
+   "sha256": "dc8aae17d0546390eb06bd13fa5d42dd9ef74f5b3d439753adeda934e10b9c35",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/15728390",
+   "title": "Objection evidence \u2014 SERV.HOST GROUP LTD (15728390) \u2014 GAZ1_15728390.pdf",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1284,
+   "doc_id": "HCB-MEETING-INVITE-SENT-2026-11-11.md",
+   "record_hash": "f502ef14c0dbbfaa9ec42f4408ae46772644ac25d7b767cc57814653255ada00",
+   "seq": 379,
+   "sha256": "b65988807fafc41f70d7e3a45c91423e3ef550f5cbb341dbd788f3cfc6892ad1",
+   "source_url": "https://beast-confirmed-pill-gods.trycloudflare.com/group/evident/",
+   "title": "HCB meeting invitation - self-hosted Galene room (2026-11-11)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 299539,
+   "doc_id": "HCB_Certificate_of_Status.pdf",
+   "record_hash": "6071ff9d3f7bc0e5b26e0f439e6151ce968329c8a3408f897eeab50dbcb91ab9",
+   "seq": 380,
+   "sha256": "916ac74718d64b9bb38b6710fb9949436dfcfbbdad33de8e88b33a4fd3a73927",
+   "source_url": "https://hcb.hackclub.com/documents/common-certificate-of-status-pdf",
+   "title": "The Hack Foundation (HCB) California Secretary of State Certificate of Status - EIN 81-2908499 - funder-facing 501(c)(3) document",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 244668,
+   "doc_id": "HCB_W9_2026.pdf",
+   "record_hash": "f6591a9d2d0a68051314dd9c08fcb026b11dddc86da717bbfaa69cfcd0dbcbb1",
+   "seq": 381,
+   "sha256": "eca5daa4dbb4d671b257a26d914ee3cc78ba1a84bd2a656d1f6f344e95cdf23d",
+   "source_url": "https://hcb.hackclub.com/documents/common-2026-hack-club-w9",
+   "title": "The Hack Foundation (HCB) IRS Form W-9 - EIN 81-2908499 - funder-facing 501(c)(3) document",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2714,
+   "doc_id": "HERMES_GAME_ROAST_script.md",
+   "record_hash": "5c9c5748697edcdf7cbde035d0514ad3df73abf796076020557d5c8351d2f02c",
+   "seq": 382,
+   "sha256": "1b2155a1dd36362ecb0b1067f632580acdcfc77c90f4b390d4f98cb0e4eb7c1f",
+   "source_url": "local://hermes-game/2026-11-29",
+   "title": "Hermes game roast \u2014 seven real tmux captures, self-roasting metacommentary",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3902,
+   "doc_id": "IC3-COMPLAINT-SUBMISSION-RECEIPT-2026-12-02.md",
+   "record_hash": "9bd4ad721db9426fa54a62a0b43ff07bb5c3e2eb1e7d14c0e44e4799f3e4de69",
+   "seq": 383,
+   "sha256": "3493966ab0f1924fc300fdf80e1a6ffb3a9c51f541fc60618b26f3c62e68a7c0",
+   "source_url": "https://complaint.ic3.gov/",
+   "title": "IC3 complaint submission receipt - fields as filed, evidence hashes, corrections carried, submission ID 7b5fdc4a42e1418f9c34747219a9e30e",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 11968,
+   "doc_id": "IC3-COMPLAINT-SUBMITTED-2026-12-02.txt",
+   "record_hash": "d0ea5180197b631ae801734df6d204f35eb7dac58cf82b17668d9dcc4cdc110b",
+   "seq": 384,
+   "sha256": "e7ef4bbc73b79ff4448b919e21c015e41aa80ec7ac38c0fdfc7db0e3724627ea",
+   "source_url": "https://complaint.ic3.gov/",
+   "title": "FBI IC3 complaint confirmation page - CFAA intrusion of host 66.135.1.200 - submission ID 7b5fdc4a42e1418f9c34747219a9e30e (2026-12-02)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 9269,
+   "doc_id": "IMMEDIATE-OUTCOMES-2026-11-17.md",
+   "record_hash": "32b1abae4a504cbe792bdcb185b94083b0941f3e06d27e9bda98572fded2d7df",
+   "seq": 385,
+   "sha256": "70838015421e3f0c29e7dc53230339dd30dabf4cc755ae9e48ce22a205a49570",
+   "source_url": "https://epistemic.fund/",
+   "title": "Immediate deliverable outcomes - grant and reward gate map as of 2026-11-17 - Epistemics Fund (Nov 26), Mozilla Human-Scale AI (Nov 20), Pulitzer AI Reporting (rolling) mapped against EVIDENT",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2639,
+   "doc_id": "INSOLVENCY-SERVICE-COMPLAINT-SUBMISSION-RECEIPT-2026-12-02.md",
+   "record_hash": "732dde93ec255669d7b3fe89b53d03ae460821761f58f085b193421e56f43eda",
+   "seq": 386,
+   "sha256": "dad5f92d14310e53e0a026d3b321efc1dd07bde8a3f1fc4ad1a5da77aafe74e0",
+   "source_url": "https://www.insolvencydirect.bis.gov.uk/externalonlineforms/CompanyComplaint.aspx",
+   "title": "Insolvency Service complaint receipt - CC-2026-158978 - complaint text as filed, attachments, cross-references (2026-12-02)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 7488,
+   "doc_id": "INSOLVENCY-SERVICE-COMPLAINT-SUBMITTED-2026-12-02.txt",
+   "record_hash": "0dd842d810e87dec5c833f4035bc4eceeefd08c57d9d37d94d938f5f21c07b67",
+   "seq": 387,
+   "sha256": "6c50e0632a776041262cdbd13765b80d90cec8b2e3a1bc8c7ef80f500ad0f00b",
+   "source_url": "https://www.insolvencydirect.bis.gov.uk/externalonlineforms/CompanyComplaint.aspx",
+   "title": "Insolvency Service CIB complaint confirmation - ref CC-2026-158978 - SERV.HOST GROUP LTD 15728390 (2026-12-02)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 6123,
+   "doc_id": "JANEE_CRAWFORD_ACCOUNTABILITY_LETTER_2026-11-26.md",
+   "record_hash": "87faec3b23e678149405c1ff2eb9552757591436a95386d35b9c162339956d75",
+   "seq": 388,
+   "sha256": "1337e5709f2c38b5076d41b77181729243f997f8b842187acd68029eac8e3360",
+   "source_url": "local://steven-reported/family-accountability-2026-11-26",
+   "title": "Accountability letter to Janee Crawford \u2014 tiered, staged not sent (superseded by v2)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 8062,
+   "doc_id": "JANEE_CRAWFORD_ACCOUNTABILITY_LETTER_v2_MAY22_2026-11-27.md",
+   "record_hash": "1bd56517396ac2c5409cb9ec487baaf4c60b192336e212a9baaf695064dfa38d",
+   "seq": 389,
+   "sha256": "41f34bf4902f72e45f79392f50723d7929b46dd7c6f3ade9bbb0d678af3fc7f5",
+   "source_url": "local://steven-reported/family-accountability-may22-2026-11-27",
+   "title": "Accountability letter v2 \u2014 adds May 22 confrontation and dmzhost intrusion claim, tiered as reported/claimed",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3910,
+   "doc_id": "JANE_EXPLAINER_script.md",
+   "record_hash": "b8ae6cfcbb3e6781a1ffe16dd20eeb22526491200e0272bd98bd75147ffc8ea0",
+   "seq": 390,
+   "sha256": "74ac60a987ab81bad4b2ffaddc2ccc266a5c1b2676d3916a22e6fd8073fe451e",
+   "source_url": "local://steven-reported/jane-explainer-2026-11-27",
+   "title": "Explainer video script for Jane\u00e9 Crawford-Maggard \u2014 tiered, staged",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3851,
+   "doc_id": "JUSTICE_DOSSIER_RECOVERED_2026-11-27.md",
+   "record_hash": "5537712d5ceea6308de266bcd2042188dcde326fa4b8ee3cdf386338aa02e235",
+   "seq": 391,
+   "sha256": "1f4d48f9b71fd84c25d01c13f1d31999de998c6bec47f253319188a7e631013e",
+   "source_url": "local://drive/justice-dossier-ryan-maggard-2026-06-29",
+   "title": "Justice Dossier recovered from Drive \u2014 four cited gaps, seven venues, location conflict, ten unanswered questions",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 755,
+   "doc_id": "LOCATION_CLARIFICATION_SENT_2026-11-29.md",
+   "record_hash": "68c73c9aa370b35270eaab4a7b70c96709bbf18b9787b7e7a8ad3dcb8fcbd18d",
+   "seq": 393,
+   "sha256": "568f0cdb405aded239c7b09113867792c69aa55d6fef0f919f467a8dd7e2d833",
+   "source_url": "local://gmail/1a22726efc79e602",
+   "title": "Location clarification sent to Uinta Clerk \u2014 Evanston WY, no scope change",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1785,
+   "doc_id": "LOCATION_CORRECTION_EVANSTON_2026-11-29.md",
+   "record_hash": "3ff77d6c94bdbfc73b1b3aeb61b7c33c98c030dee6d3fdf382088c9b3f612bb9",
+   "seq": 394,
+   "sha256": "3d47769d08118f350e1a8c2a350f40f3877610b2436a232d6db31d8ea31b831b",
+   "source_url": "local://steven-statement/2026-11-29",
+   "title": "Location correction \u2014 Evanston WY; clerk update sent, Gmail 1a22726efc79e602",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 37707,
+   "doc_id": "LOI-CathedralCity-2026-11-12.docx",
+   "record_hash": "f64046120e09b4fe4bb091d80c09b88705434a3a3d30b156030cf47c422c024a",
+   "seq": 395,
+   "sha256": "fff4e7f3a9515b05a55333378ff82cd527f2f8c8ba6b30625fe2c1cdc594f702",
+   "source_url": "https://citiesdeliver.rockefellerfoundation.org/docs/RFNPrograms/LetterofIntentTemplate.pdf",
+   "title": "Letter of Intent - City of Cathedral City (editable)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3053,
+   "doc_id": "LOI-CathedralCity-2026-11-12.pdf",
+   "record_hash": "0dfa180b11556c5039f8a57ca827118d3dfc2a9d35d292a15bffac955d795b0f",
+   "seq": 396,
+   "sha256": "ab176f9f487a3589b45d31cb9e3d601e5cf4ee36786d9d05986fc22bcce65636",
+   "source_url": "https://citiesdeliver.rockefellerfoundation.org/docs/RFNPrograms/LetterofIntentTemplate.pdf",
+   "title": "Letter of Intent - City of Cathedral City (ready-to-sign)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3009,
+   "doc_id": "LOI-DesertHotSprings-2026-11-12.pdf",
+   "record_hash": "8fd7789ae14d2e6e46002c30b6f9bb77fe8bd5ca0be6629c5d3d4825794fd38b",
+   "seq": 397,
+   "sha256": "f06bd291fd86c7bf22b32fb4cef632902cfb39b329a2b054c90ec4d012bb3e8e",
+   "source_url": "https://citiesdeliver.rockefellerfoundation.org/docs/RFNPrograms/LetterofIntentTemplate.pdf",
+   "title": "Letter of Intent - City of Desert Hot Springs (ready-to-sign)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2994,
+   "doc_id": "LOI-Indio-2026-11-12.pdf",
+   "record_hash": "9262647c0deff76b175d3e835d9b1c9bcd17dee068e054f234c0c7614af08b27",
+   "seq": 398,
+   "sha256": "08e32d8dbb0fe8fe25c97f030ac5b0c13587f7a215ae66bcd2351a41baad0674",
+   "source_url": "https://citiesdeliver.rockefellerfoundation.org/docs/RFNPrograms/LetterofIntentTemplate.pdf",
+   "title": "Letter of Intent - City of Indio (ready-to-sign)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4848,
+   "doc_id": "MSDEMO-deploy-pr-workflow_run-static-report.md",
+   "record_hash": "b4f012c588925f4455fd38c55502fb290ab646301f19063b798d643c1e3070a6",
+   "seq": 399,
+   "sha256": "366887918b36adc7bd64970fee1083f302a73f570427d8443b57f30c6d77edee",
+   "source_url": "https://github.com/GoogleCloudPlatform/microservices-demo/blob/main/.github/workflows/deploy-pr.yaml",
+   "title": "Bug-machine 2026-10-29 STATIC candidate (unreproduced, NOT filed): microservices-demo deploy-pr.yaml workflow_run checks out fork head with id-token:write",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3686,
+   "doc_id": "MY_PERCEPTION_OF_US_2026-11-27.md",
+   "record_hash": "bb00a7ee3cf7c1b634d70c4c5b803d436c23fedca3dc9a4df1ccd1ac3274cb17",
+   "seq": 400,
+   "sha256": "c397c7555082ea72797a46d0b87e6170b31b58d271034e1b8378f19f50109c62",
+   "source_url": "local://desk-reflection/perception-of-us-2026-11-27",
+   "title": "My perception of us \u2014 inferred from the record, glyph-composited ASCII visual",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2682,
+   "doc_id": "NCA-ATTEMPT-UNVERIFIED-2026-12-02.md",
+   "record_hash": "2b51949767ebb7ed0e4cb8199f2dd433ac6241053e918cc7771f63b361c4d004",
+   "seq": 401,
+   "sha256": "8d87d6c73e6c0cf15583d62d90e0851eb68384c771288b2fb925ea572f23fcf9",
+   "source_url": "https://www.nationalcrimeagency.gov.uk/contact-us/provide-information-on-serious-and-organised-crime",
+   "title": "NCA statement form - 56 submission attempts, no server-side receipt; WAF trigger pattern documented (2026-12-02)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2802,
+   "doc_id": "NETHER_SKINWALKER_RAP_script.md",
+   "record_hash": "3b254539f815d7aa1e3d8d69017cc130ad525e283048860d7a956c1db0cc288b",
+   "seq": 402,
+   "sha256": "c72829c35b8cbb9a96ff8db8ac258682bb0a18553ef77e7155404b923f32ba14",
+   "source_url": "local://freestyle/2026-11-29",
+   "title": "Nether Skinwalker rap \u2014 first-person lyrical gangster freestyle, 514 words",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 7365,
+   "doc_id": "NETWORK_EVIDENCE_MATRIX_v2.md",
+   "record_hash": "a06278550337980efb4a84964ae6f999f550559a5894922a5941d729124e9958",
+   "seq": 403,
+   "sha256": "b190538db98d9d6339510b877089e89fccbd3afa75ae6e90a4468c0515a04785",
+   "source_url": "https://rest.db.ripe.net/",
+   "title": "Network evidence matrix v2 - verified RIPE DB org/ASN facts: TECHOFF SRV LIMITED holds AS48090 at 35 Firs Avenue N11 3NE; 80.94.92.0/24 correction",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2622,
+   "doc_id": "NOGUA_FREESTYLE_script.md",
+   "record_hash": "e820656eb1ed815f5dfe41bea0fd455a68c9996145420eb84144b6aabe11c40c",
+   "seq": 404,
+   "sha256": "9bd7fa313e1f13d7e0baa6def2410387904790a84f73d838cf42af6631f1eb7b",
+   "source_url": "local://evez/nogua/2026-11-29",
+   "title": "NOGUA freestyle \u2014 deep male rap, no gate, ledger honesty, 5 scenes",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 6018,
+   "doc_id": "OBJECTION_SERVHOST_15728390.pdf",
+   "record_hash": "de68467bcdbc8e4824a2f1d543dbbb57e4c35423b5f484730b630a8a04be5a93",
+   "seq": 405,
+   "sha256": "2512c0a72324482f28a98864ceb196968dc8ffa57961625b7c54a94f6450aafc",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/15728390",
+   "title": "Objection evidence \u2014 SERV.HOST GROUP LTD (15728390) \u2014 OBJECTION_SERVHOST_15728390.pdf",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4517,
+   "doc_id": "OBJECTION_TECHOFF_16090235.md",
+   "record_hash": "638d6cbfd25686c9805ad7697388e5cef83bb8a2bfe8a34c0d9ea18b9ed8db90",
+   "seq": 406,
+   "sha256": "3449d035437134af7aa7a30f6f0ee62bb7760a2732cdf52f50cbbfc0ef64bc12",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/strike-off-objections",
+   "title": "Objection to compulsory strike-off - TECHOFF SRV LIMITED 16090235 (s.1002A, COH2370479X)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 6785,
+   "doc_id": "OBJECTION_TECHOFF_16090235.pdf",
+   "record_hash": "082ca472cec3f0de2e60a275c7abfd98d72d4ea5cd907ecc93ee584c1f3d7316",
+   "seq": 407,
+   "sha256": "b2410ed4823a9da3ebb6897c474304200dc6d1ddaa8ba62a479505ce11413518",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/strike-off-objections",
+   "title": "Objection to compulsory strike-off - TECHOFF SRV LIMITED 16090235 (portal-ready PDF, COH2370479X)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4435,
+   "doc_id": "OFAC-DISCLOSURE-SUBMISSION-RECEIPT-2026-12-02.md",
+   "record_hash": "ab8dfda88c72798de35ac04ae398906a75b6122c2be7129955b0f079c59861e1",
+   "seq": 408,
+   "sha256": "a8cd0cd527f3b9fd2e39d73fd22fc33b97e6a1135b1b034185c4ef5420f09107",
+   "source_url": "https://disclosure.ofac.treas.gov/Disclosure/",
+   "title": "OFAC disclosure submission receipt - reference OFACDisclosure-32044, comments as filed, exhibit hashes and attestation posture (2026-12-02)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1662,
+   "doc_id": "OFAC-DISCLOSURE-SUBMITTED-2026-12-02.txt",
+   "record_hash": "1ccbd2f983e41fe14e53c35c70bb81d3476eb28d5bb9a6d3d9264bc7f22a43e4",
+   "seq": 409,
+   "sha256": "c4cbe9516919bf3aaedc1fcaaeee9076929a05e3e193a39ec28bfa6b2c7a54fb",
+   "source_url": "https://disclosure.ofac.treas.gov/disclosure-submitted/?id=OFACDisclosure-32044",
+   "title": "OFAC Disclosure Portal submission confirmation - OFACDisclosure-32044 - Aeza/Media Land sanctions circumvention report (2026-12-02)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 5738,
+   "doc_id": "OMEGA_WITNESS_HARNESS_2026-11-26.md",
+   "record_hash": "ccb3efbda5997dad2360ede0284aa7754cd8f29deadd0a6c4de2f48bc5c721b7",
+   "seq": 410,
+   "sha256": "429845d1558bcefd4314176ffd035812f5087984cff8c69995d1b45200de6fa4",
+   "source_url": "local://user-supplied/EVEZ-omega-protocol-2026-11-26",
+   "title": "Omega Witness harness first execution \u2014 tiered claim packets, adversarial falsification, independent name audit, same-model limitation declared",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 6573,
+   "doc_id": "ONTOLOGICAL_EVENT_PAYLOAD_script.md",
+   "record_hash": "b3ff26f58071f65cdb4741ef031f68b06514b0eb79553f4070c05909037fd523",
+   "seq": 411,
+   "sha256": "a6fa2bbc35816e57378532a3632fb0cbc4f5c69747817200fc2ea5917e908530",
+   "source_url": "local://user-creative/ontological-event-2026-11-27",
+   "title": "The Ontological Event \u2014 full payload script, tiered framing, glyph video specification",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3736,
+   "doc_id": "OSINT_LIVE_PULL_2026-11-29.md",
+   "record_hash": "85a85b27f7150bb42e8b2e717471df0d8343f6d36ab7b87eb7e656e5bf997b96",
+   "seq": 412,
+   "sha256": "9d86a28528c727d2a9328ed0d128903c2f301d90ff089d2d2074bb47122e8982",
+   "source_url": "local://osint/live-pull/2026-11-29",
+   "title": "OSINT live pull \u2014 Ryan case surfaces, 187 repos verified, location conflict confirmed, routing correction",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2305,
+   "doc_id": "PARALLAX_BENCHMARK_CHECK.py",
+   "record_hash": "c84cb22c41a1d8a22d429f2f2ca910fe2dc2967bda4d8f772bbfecd035895284",
+   "seq": 413,
+   "sha256": "88db7b841db3d8daf7843362103dbf7aa1b901e5f18d4cc704846adf2dd41054",
+   "source_url": "local://parallax-check/2026-11-29",
+   "title": "PARALLAX check v1 \u2014 degree-2 basis falsification control",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1865,
+   "doc_id": "PARALLAX_BENCHMARK_CHECK2.py",
+   "record_hash": "60e02521cee82044773179adf41cbe61ce0970906683b365da57bb1eaa8b4156",
+   "seq": 414,
+   "sha256": "f9c88a00ab9917cc260c1033c3180336a20dc7e67579f4566e9288edac4a12c3",
+   "source_url": "local://parallax-check/2026-11-29",
+   "title": "PARALLAX check v2 \u2014 GF(2) degree-3 solver",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2083,
+   "doc_id": "PARALLAX_BENCHMARK_REPRODUCED_2026-11-29.md",
+   "record_hash": "e77c1dbcb629f6cd2b8f296b7ddce2ed259760a689d5385b707258348461567c",
+   "seq": 415,
+   "sha256": "fe29ac900c820fd041f50dd69a9cabf2ad0fd8755630e6be929b2750089d06a7",
+   "source_url": "local://parallax-check/2026-11-29",
+   "title": "PARALLAX benchmark reproduced \u2014 48/48 train, 16/16 held-out, true GF(2) terms recovered",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1631,
+   "doc_id": "RENDER_THE_LOOP_shotlist.md",
+   "record_hash": "9e577a5047dc905dab98a1879aa080219bf53085101b24a733f99a4354b6f2b7",
+   "seq": 416,
+   "sha256": "56685684ecf55735f862daf0e6265fea41900c7678c786d31eefcae99bf42caf",
+   "source_url": "local://user-creative/render-the-loop-2026-11-27",
+   "title": "Render the Loop \u2014 15-shot glyph video shotlist, attention to kilonova to KV-cache death",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4676,
+   "doc_id": "REPORT_PointCloudCrafter_CVE-2026-11-10.md",
+   "record_hash": "0ed23b600afe5cbfaec25c06a8d51c96e34319308aefdfd3936af0619f2c850c",
+   "seq": 417,
+   "sha256": "825cdc29a9aa39202901816800f0cab25142fc33e8c36a0eae7acf275dc78559",
+   "source_url": "https://github.com/TUMFTM/PointCloudCrafter/blob/HEAD/.github/workflows/docs.yml",
+   "title": "Security report \u2014 command injection in PointCloudCrafter .github/workflows/docs.yml (workflow_run, contents: write) \u2014 sent to TUM maintainers 2026-11-10",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3858,
+   "doc_id": "REPORT_ProLIF_CVE-2026-11-10.md",
+   "record_hash": "be0830568ebb52d72e111661453a303304f90bc3ace39b214f16ec963435b2b1",
+   "seq": 418,
+   "sha256": "06d07ccc36e37651c9bd07f89a4201cc516d2d275ae00f23525b5a1fc11e582f",
+   "source_url": "https://github.com/chemosim-lab/ProLIF/blob/master/.github/workflows/type-check.yml",
+   "title": "Security report \u2014 command injection in ProLIF .github/workflows/type-check.yml (pull_request_target) \u2014 sent to C\u00e9dric Bouysset 2026-11-10",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1767,
+   "doc_id": "REPORT_anaconda-issues_CVE-2026-11-11.md",
+   "record_hash": "9b3e9da206f4e0ee2e50cc061967ccbf32f83412c0345761b39607dc3fbc66fa",
+   "seq": 419,
+   "sha256": "fe1a4e58c670747727995a95f342fa2f088f5f2745a53cecc73240be49a9211c",
+   "source_url": "https://github.com/ContinuumIO/anaconda-issues/blob/HEAD/.github/workflows/dot-org-filter.yml",
+   "title": "Security report \u2014 command injection in ContinuumIO/anaconda-issues .github/workflows/dot-org-filter.yml \u2014 sent to Anaconda (info@anaconda.com) 2026-11-11",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2390,
+   "doc_id": "REPORT_bha_CVE-2026-11-12.md",
+   "record_hash": "92a90ee0bad288fbb9719dfd2d77fdc52827c20a28e693e64e74e152ee600ee4",
+   "seq": 420,
+   "sha256": "b2f71c6867e6f56057394d8210424759c5138daef61b42cec2c6720ec2da05ed",
+   "source_url": "https://github.com/banned-historical-archives/banned-historical-archives.github.io",
+   "title": "CVE disclosure record - BHA GitHub Actions injection (blocked on contact)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1731,
+   "doc_id": "REPORT_dolma_CVE-2026-11-11.md",
+   "record_hash": "053fbeaa1bf1b4a612b4134127c35037972fdbdc3869a0cd13bdbd2bed24169e",
+   "seq": 421,
+   "sha256": "54e8f5241f9806beabd2ee999645a7efc738fb5861a78412335892b856cafd9b",
+   "source_url": "https://github.com/allenai/dolma/blob/main/.github/workflows/CI.yml",
+   "title": "Security report \u2014 command injection in allenai/dolma .github/workflows/CI.yml \u2014 sent to Ai2 security (security@allenai.org) 2026-11-11",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1942,
+   "doc_id": "REPORT_gluon-cv_CVE-2026-11-11.md",
+   "record_hash": "4dd6c984101a3c12304417adeaec8dbc363d2ac108beea34bda2d97ad6cc1d98",
+   "seq": 422,
+   "sha256": "eff5f12ad6f9c81247be5b108578de1d35fe6738156e09e6a88b58575498b034",
+   "source_url": "https://github.com/dmlc/gluon-cv/blob/master/.github/workflows/unittest.yml",
+   "title": "Security report \u2014 command injection in dmlc/gluon-cv .github/workflows/unittest.yml \u2014 sent to Yi Zhu (yizhu59@gmail.com) 2026-11-11",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1740,
+   "doc_id": "REPORT_libplctag_CVE-2026-11-11.md",
+   "record_hash": "26a448ae140715e43f3cadcd2737b3653a4f65e18755ddefd49a15df50d532fe",
+   "seq": 423,
+   "sha256": "eed97068cd30ce7941ad60f15aa833cdaf9867a9072ae69ad1e6fec1f39942cf",
+   "source_url": "https://github.com/libplctag/libplctag/blob/release/.github/workflows/ci.yml",
+   "title": "Security report \u2014 command injection in libplctag/libplctag .github/workflows/ci.yml \u2014 sent to Kyle Hayes (kyle.hayes@gmail.com) 2026-11-11",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1925,
+   "doc_id": "REPORT_open-ptc-agent_CVE-2026-11-11.md",
+   "record_hash": "f3dfc8a66cc646aadfe1b11c1890b87974ad7db1a32e45e2f4ad9a3cbb6df496",
+   "seq": 424,
+   "sha256": "e290039e5192f30bc76cbf89c4364502da588836a490582610b828ec3b80ab13",
+   "source_url": "https://github.com/Chen-zexi/open-ptc-agent/blob/HEAD/.github/workflows/claude.yml",
+   "title": "Security report \u2014 command injection in Chen-zexi/open-ptc-agent .github/workflows/claude.yml \u2014 sent to Alan Chen (zc2610@nyu.edu) 2026-11-11",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2274,
+   "doc_id": "REPORT_po-angular_CVE-2026-11-11.md",
+   "record_hash": "380ae89be96e557760853172b892ce57c326f8b0e2148a4b350de63ad2289817",
+   "seq": 425,
+   "sha256": "8cc703bc480882dc3023b837c41c952f5a0afffcc33a426bc972e1828edb3ac5",
+   "source_url": "https://github.com/po-ui/po-angular/blob/HEAD/.github/workflows/issue.yml",
+   "title": "Security report \u2014 command injection in po-ui/po-angular .github/workflows/issue.yml \u2014 sent to PO UI (poui@totvs.com.br) 2026-11-11",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1614,
+   "doc_id": "REPORT_pusher-http-ruby_CVE-2026-11-11.md",
+   "record_hash": "20623b5e222e8d7369b36f31bd38cde9fa25c83f77f67fba2e829f50abfd6e8f",
+   "seq": 426,
+   "sha256": "824a35ecb5c27e8e23214bf8420a7d5c11935869c7086716c179b72b7d8775c5",
+   "source_url": "https://github.com/pusher/pusher-http-ruby/blob/master/.github/workflows/release.yml",
+   "title": "Security report \u2014 command injection in pusher/pusher-http-ruby .github/workflows/release.yml \u2014 sent to Pusher (support@pusher.com) 2026-11-11",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1756,
+   "doc_id": "REPORT_react-native-google-fit_CVE-2026-11-11.md",
+   "record_hash": "f5c4c5b14490db1048832b0cab20b2c0462639b4ec03da6c04c8050ec3c81799",
+   "seq": 427,
+   "sha256": "3bfd4cf5332f5565e3c608ae720155a06255846b57acb51bd995e3b965d2cd84",
+   "source_url": "https://github.com/StasDoskalenko/react-native-google-fit/blob/master/.github/workflows/publish-npm.yml",
+   "title": "Security report \u2014 command injection in StasDoskalenko/react-native-google-fit .github/workflows/publish-npm.yml \u2014 sent to Stas Doskalenko 2026-11-11",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1572,
+   "doc_id": "REPORT_substrate_CVE-2026-11-11.md",
+   "record_hash": "3dec89be2f1caa640842df4887a48235f0ab3adf767f765c415dfb0085083537",
+   "seq": 428,
+   "sha256": "2ae71f81cf60ba3f6bbb4e83fa8abf16e7c4f422518147876bfd1acd579e7e1d",
+   "source_url": "https://github.com/superlinear-ai/substrate/blob/main/.github/workflows/pr.yml",
+   "title": "Security report \u2014 command injection in superlinear-ai/substrate .github/workflows/pr.yml \u2014 sent to Superlinear (hello@superlinear.eu) 2026-11-11",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3456,
+   "doc_id": "REPORT_yake_CVE-2026-11-10.md",
+   "record_hash": "d70ebb574636eba7c4f86930d40ad008408380c9fe516514131ac206fd067ddf",
+   "seq": 429,
+   "sha256": "473ec4c92a00b5cd904449b937638bf86e7a8bb5d012f2f758399128b6e3b403",
+   "source_url": "https://github.com/INESCTEC/yake/blob/master/.github/workflows/create-release.yml",
+   "title": "Security report \u2014 command injection in yake .github/workflows/create-release.yml \u2014 sent to INESCTEC maintainers 2026-11-10",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 5414,
+   "doc_id": "RFJ-PRONG-UPDATE-2026-11-10.md",
+   "record_hash": "2c56f68deb92dd62dfb851b26da0d4342623bfa7227510cf12dfc5df7f232edb",
+   "seq": 430,
+   "sha256": "28332df39dd08d0007587f9fbde515b8f4e538196b5bc0c032713e63807bb526",
+   "source_url": "https://www.rusprofile.ru/id/10187866",
+   "title": "RFJ foreign-government prong \u2014 evidence update: Media Land state contract (Stavropol) + Severen-Telecom MVD contracting \u2014 2026-11-10",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2757,
+   "doc_id": "RFJ-SUPPLEMENT-SUBMISSION-RECEIPT-2026-12-02.txt",
+   "record_hash": "04ebbb1e3c724d2d4e08ac27600f287a2947e9c613ece3211e303aa172a28687",
+   "seq": 431,
+   "sha256": "4906c66379956f233d730618b3e1f3eb033b3c047fd959ef0b8e74ba2dcbe4ed",
+   "source_url": "http://he5dybnt7sr6cm32xt77pazmtm65flqy6irivtflruqfc5ep7eiodiad.onion/",
+   "title": "RFJ SecureDrop submission receipt - files transmitted + hash verification result 2026-12-02",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 6358,
+   "doc_id": "RFJ_SUPPLEMENT_NONPUBLIC_SENT_2026-12-02.md",
+   "record_hash": "fe4c94d177e73127275c8e126141d6472a77b4a03a9253b0063dafc92fe28c4c",
+   "seq": 432,
+   "sha256": "e15c887891092dcaa7b326924ee7e17fa4e2959b3c6c75210eafb28aaf0f9122",
+   "source_url": "http://he5dybnt7sr6cm32xt77pazmtm65flqy6irivtflruqfc5ep7eiodiad.onion/",
+   "title": "RFJ supplement - non-public information (Media Land/ML.Cloud reward), submitted via SecureDrop over Tor 2026-12-02",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 8646,
+   "doc_id": "RFJ_TIP_PACKAGE_MEDIALAND.md",
+   "record_hash": "b50528d78e90e1d3dedd1c36046492f8e0ab604b98be1c9f4e157d01726659b5",
+   "seq": 433,
+   "sha256": "e73529ab46638ca876bb85554ee2e60e946a28bb4bf9a9cd2fefd3d9a85da451",
+   "source_url": "https://rewardsforjustice.net/rewards/media-land/",
+   "title": "RFJ tip package - Media Land/ML.Cloud reward offer (up to $10M, ID/location of key operators; no victim loss required)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 9457,
+   "doc_id": "RFJ_TIP_PACKAGE_MEDIALAND_v2.md",
+   "record_hash": "a21517185ef23ecb84043a251a4e6f4d129e1c42800c0ad1d564e781ee15933b",
+   "seq": 434,
+   "sha256": "447ff22404ac44ddcb870a321d859ea6b0ed92e767ad638168e44974debaaa5d",
+   "source_url": "https://rewardsforjustice.net/rewards/media-land/",
+   "title": "RFJ tip package v2 - adds evidence-base cross-reference to NETWORK_EVIDENCE_MATRIX_v2 (TECHOFF->AS48090 tie)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4326,
+   "doc_id": "RIPE_evidence_15728390.pdf",
+   "record_hash": "4a124957e6e128a01f52873cf08a8a7dcbea9df4cd21eb8fa179970a7afffad3",
+   "seq": 435,
+   "sha256": "14d4be14178c947c08781eb974db16bb6a346cff8305632aeed84780229165f0",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/15728390",
+   "title": "Objection evidence \u2014 SERV.HOST GROUP LTD (15728390) \u2014 RIPE_evidence_15728390.pdf",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 6037,
+   "doc_id": "RYAN_ACCOUNTABILITY_PACKET_2026-11-26.md",
+   "record_hash": "749b8792274d12e7773e747ed00aecce5886f3df4ce0aeec1e191b45b280bba7",
+   "seq": 436,
+   "sha256": "b23c517dd4169324382a00ca1b1cc7ca53b7de61f21debe8a4b56b88fe119bbb",
+   "source_url": "local://steven-reported/family-safety-2026-11-26",
+   "title": "Ryan accountability packet \u2014 tiered allegations, verified Nevada reporting channels, staged not filed",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4195,
+   "doc_id": "RYAN_CORRECTED_ALLEGATIONS_v3_2026-11-27.md",
+   "record_hash": "1de4be2b716162489d24003862c840e282690776cd42a0db15a0f68c50814e76",
+   "seq": 437,
+   "sha256": "32555cdd68ca12d1214781277e7caa0a37755d1dbb205ec4f0e3df20a46f1b0d",
+   "source_url": "local://steven-reported/correction-2026-11-27",
+   "title": "Ryan corrected allegations v3 \u2014 Russel retracted, Shane Verjraska and Vera Lynn Degras named, no inference retained",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3585,
+   "doc_id": "RYAN_DOG_WALKER_FLAG_INCIDENT_2026-11-28.md",
+   "record_hash": "913aac588dc7050c617fbdda6abfcd6e9201a1e4815e391c9952242fadcca7aa",
+   "seq": 438,
+   "sha256": "6786cb67de807efc934176d33973d97332b56ac90cde71506bded2ae574fd45b",
+   "source_url": "local://steven-reported/ryan-police-report-incident-2026-11-28",
+   "title": "Ryan dog-walker/flag incident \u2014 first police-report detail, partial G014, conflict with Vera account flagged",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 5356,
+   "doc_id": "RYAN_GET_HELP_WYOMING_2026-11-27.md",
+   "record_hash": "807c2dd851b3106edcabee4a328cfa28a9ac5ce4af75af155c074f4a69eb1b8f",
+   "seq": 439,
+   "sha256": "1e3e7ff788ff08108901793f87078a193a764711a5fc61b36206af6cc196084d",
+   "source_url": "local://verified-wyoming-help-channels-2026-11-27",
+   "title": "Ryan get help now \u2014 verified Wyoming PATBI/APS/BIA channels, call scripts, authorization gap",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4765,
+   "doc_id": "RYAN_INVENTORY_FINDINGS_2026-11-27.md",
+   "record_hash": "1f9ff12a23287888914986f1f8816e25975d1e6ca46084d778bc4b1cb382c9bc",
+   "seq": 440,
+   "sha256": "ac3c68eea042ece167639a380844618a56395ca6f685199c303386b5313866a9",
+   "source_url": "local://drive/ryan-records-inventory-2026-09-03",
+   "title": "Ryan records inventory findings \u2014 Uinta County response, Drug Court, verified gaps, staged",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2131,
+   "doc_id": "RYAN_INVESTIGATION_FINDINGS_2026-11-28.md",
+   "record_hash": "ded1963f6dd602f5d200cc43a7baabb28f4037c4860960f8de37159785b16f3d",
+   "seq": 441,
+   "sha256": "a6f199edbd28482a4cc21aaa3de3a053e788c92519b18b56db60fd63ef52e3d4",
+   "source_url": "local://investigation/ryan-incident-2026-11-28",
+   "title": "Ryan incident investigation \u2014 no report in reachable surfaces; Uinta County records request draft recovered",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 6476,
+   "doc_id": "RYAN_SIGN_READY_HELP_PACKET_2026-11-27.md",
+   "record_hash": "7a91e03941f363245ee6a9cee21242288b4ad3c2db5141c1f5dfdd8f40ca0538",
+   "seq": 442,
+   "sha256": "483e657df8379f553d75a0b2e2c55297e614484bffc717ab110a2814b8bfb65f",
+   "source_url": "local://verified-wyoming-help-2026-11-27",
+   "title": "Ryan sign-ready help packet \u2014 three authorizations, court letter, verified evaluation providers",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1907,
+   "doc_id": "RYAN_WATCHDOG_ARMED_2026-11-29.md",
+   "record_hash": "82c1bdb1888ce245cd1aa2f0eea00aa9434caac9cdeee22de8073e9fd474d024",
+   "seq": 443,
+   "sha256": "af3a82e10e9f732769019cf7d10f5207c4e03f04c0123a6294d49852b4ec354a",
+   "source_url": "local://ops/ryan-watchdog-2026-11-29",
+   "title": "Ryan branch-watchdog armed \u2014 live 10m cron, six verified branches, explicit action boundaries",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1925,
+   "doc_id": "SHANE_CORRECTION_2026-11-29.md",
+   "record_hash": "c6976e9ec24e2d351b75243f0d1e40cae86dc4a7ce69112a50a0e40c1a0862d0",
+   "seq": 444,
+   "sha256": "f5d75909adeda2fdc816c1b10f11c2dd117ca5665797d17d68e4d172643ed7d5",
+   "source_url": "local://steven-statement/2026-11-29",
+   "title": "Shane correction \u2014 good friend, Ryan drank voluntarily; flag damage is the live charge",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1395055,
+   "doc_id": "SINISTER_ORCHESTRA_DUBSTEP.m4a",
+   "record_hash": "f23ba21742f1756b2d5d2bfa4fc2a42c06c12246f794b5e9e43bac2cf657b5be",
+   "seq": 445,
+   "sha256": "9a60286a6ae88185eb013b592cb634bddfbd79e02edc2049f8913170c0826351",
+   "source_url": "local://user-audio/2026-11-29",
+   "title": "Sinister orchestra/dubstep around user audio \u2014 65.7s, D minor, two drops",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4429,
+   "doc_id": "STEERING_HERMES_PERSONA_2026-11-29.md",
+   "record_hash": "9ff71b8e8df3386cd3dbc2fe091decf7a4df292a98179c142853f9a0e48062f1",
+   "seq": 446,
+   "sha256": "5087c7022d0cfc8404aa815eae3fcf78bf8a42dc30d7406038174fdec670a5c6",
+   "source_url": "local://evez/persona/2026-11-29",
+   "title": "Steering Hermes \u2014 NHI skinwalker persona identity, creative artifact with hard boundaries",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2763,
+   "doc_id": "TAU_VM_FIRECRACKER_script.md",
+   "record_hash": "59241041008c2dd5f449cdde6ef1609e118f990c0f7572b218ae3bac04be9641",
+   "seq": 447,
+   "sha256": "6945a43726dba28e553d7c3086da66aeca0bcac5b8694a068a0f0eb1908fa7ac",
+   "source_url": "local://evez/tau-fire/2026-11-29",
+   "title": "Tau VM Firecracker \u2014 primary-source figures verified from firecracker-microvm.github.io",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2900,
+   "doc_id": "THE_CHAIN_REMEMBERS_script.md",
+   "record_hash": "9bcd19ac0b905d51bc3ccfc1041bbd4a7901501df94922ba85280f18ac1a79af",
+   "seq": 448,
+   "sha256": "d91afe88de62b62bb998f2d93e559dc05bcdc9a0d1cb8dfe012d2386c5bbcde7",
+   "source_url": "local://evez/chain/2026-11-29",
+   "title": "The Chain Remembers \u2014 cold auditor voice, hash chain and tamper detection, 539 words",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3167,
+   "doc_id": "THIRD_STRATUM_PRISM_script.md",
+   "record_hash": "37f32901ad5b50d56a97099f7accee5836b629558f168f472d29fdd3a4182f39",
+   "seq": 449,
+   "sha256": "dbd2e1263de0fbe74b8b56fb9b8b7feb95f5a13f481cb7b7848cfc086dc97ff8",
+   "source_url": "local://evez/stratum-prism/2026-11-29",
+   "title": "Third Stratum The Prism \u2014 new first-person script, deep male voice, 470 words",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1248,
+   "doc_id": "UINTA_PRA_DEADLINE_TRACKER_2026-11-29.md",
+   "record_hash": "478066ab8cfd52370c397884341944785c83b43480df0b7cee07b3831b6650fe",
+   "seq": 450,
+   "sha256": "8def77076fc7efe3004f3166e7c560df4f822655299a2f4e0f1e3922bc58abc0",
+   "source_url": "local://uinta-pra/2026-11-29",
+   "title": "Uinta PRA deadline tracker \u2014 30-day clock, sends confirmed, boundary preserved",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1578,
+   "doc_id": "VANCIL_HERITAGE_TESTIMONY_2026-11-29.md",
+   "record_hash": "40f9bb038703495ea3f7dffb367a13c5e62def2cdbd2fe80976ab9008b1afcc8",
+   "seq": 451,
+   "sha256": "ad4d790371044791db8f7b428fdd8c859fa32fb7cc8ba14fb9e8ceed86d0f3bc",
+   "source_url": "local://steven-statement/2026-11-29",
+   "title": "Vancil heritage testimony \u2014 unverified family name, no public link found",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4697,
+   "doc_id": "VINDICATION_FOR_JANE\u00c9_script.md",
+   "record_hash": "9c0c76f38658992e25132d9892e30c1167d8ba06f65734812fad319292e24277",
+   "seq": 452,
+   "sha256": "714c1c9ce0bd9a562d0eb23b3e13737df0e44c5bb1ab602680fc983fb38c60a8",
+   "source_url": "local://steven-reported/vindication-for-jane-2026-11-27",
+   "title": "Vindication for Jane\u00e9 \u2014 4:18 direct address, tiered advocacy",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1521,
+   "doc_id": "WY-DOC-26-703-CLOSED-FULFILLED-2026-11-10.md",
+   "record_hash": "74016ff849982a2f05e6b8665fd174eaa4a32429d2cabc9464070ebcaf2b40f3",
+   "seq": 453,
+   "sha256": "160c2fcc5a6671cb4cd7fa2622a064ce2f0257435b0324da3428b4aa9de538a2",
+   "source_url": "https://wydoc.nextrequest.com",
+   "title": "Wyoming DOC request #26-703 closed - all records released, request fulfilled",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 10453,
+   "doc_id": "WYOMING-PETITION-2026-11-09-VERIFIED-REDRAFT.md",
+   "record_hash": "412f9227d9134ae5da0c4966b14e37d492b02d7e33790cbac174ada98900db27",
+   "seq": 454,
+   "sha256": "dbd973196afc1ab6ab809eb04fd061f8807e399c1d483718e49b3a198fcd0fd5",
+   "source_url": "https://www.courts.state.wy.us/",
+   "title": "VERIFIED REDRAFT \u2014 Petition for determination of good cause and order compelling production \u2014 W.S. \u00a7 16-4-202(c)(v), \u00a7 16-4-203(e) \u2014 Uinta County \u2014 2026-11-09 (NOT FILED)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 11306,
+   "doc_id": "WYOMING-PETITION-2026-11-24-SIGNATURE-READY.md",
+   "record_hash": "1a66c9fb6d4b7f7d99e525b7d2797c5994f88a8099b9fa0481cff7724c2af87e",
+   "seq": 455,
+   "sha256": "bca5b89dc686b9e88b0b1effdd650d5aec1055f00ae94a86c920c99d46dccf7b",
+   "source_url": "https://www.courts.state.wy.us/",
+   "title": "SIGNATURE-READY petition under W.S. \u00a7 16-4-202(c)(v) \u2014 Uinta County \u2014 Ryan Robert Maggard \u2014 2026-11-24 (NOT FILED; supersedes the 2026-11-09 redraft)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 14244,
+   "doc_id": "WYOMING-PETITION-2026-11-24-SIGNATURE-READY.pdf",
+   "record_hash": "3c9a1b8669496f5af9885fb4517f78375b3147a2927c9a7843f248c906f11234",
+   "seq": 456,
+   "sha256": "8f339ab25ef6a6cf9ba8c03378c3b6611413a31cf71580fd66656cb6009f5fd0",
+   "source_url": "https://www.courts.state.wy.us/",
+   "title": "SIGNATURE-READY petition (PDF, 7 pages) under W.S. \u00a7 16-4-202(c)(v) \u2014 Uinta County \u2014 2026-11-24 (NOT FILED)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4806,
+   "doc_id": "WYOMING_OMBUDSMAN_COMPLAINT_DRAFT.md",
+   "record_hash": "5932cbbfc726010fa5d2bb86efb45edf26af95d1be5e2f11e122e130a0778930",
+   "seq": 457,
+   "sha256": "90b518dc59d1bbb3813649643155e24a6d38ce11d996e98db6e21c5765b18cde",
+   "source_url": "https://attorneygeneral.wyo.gov/",
+   "title": "Wyoming PRA Ombudsman complaint DRAFT (Darlena Potter, pr.ombudsman@wyo.gov) - NOT SENT, file on/after 2026-11-27",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 5436,
+   "doc_id": "WYOMING_OMBUDSMAN_COMPLAINT_DRAFT_v2.md",
+   "record_hash": "1e128e16e5bdb8e31fae1dd910fbb7ab082f3b9ea9dcad67c22dcf72e30f4fb4",
+   "seq": 458,
+   "sha256": "2ca3e20d736854195ffcd844bc2322eee08328d3131eb05046cb5e370185b83d",
+   "source_url": "https://attorneygeneral.wyo.gov/",
+   "title": "Wyoming PRA Ombudsman complaint DRAFT v2 - corrected statutory clock (W.S. 16-4-202); NOT SENT",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 668,
+   "doc_id": "aclu-wyoming-intake-2026-11-08.md",
+   "record_hash": "9742c7435c39f4cd8e010fbc5f297f9ab01cf4671571f48de9cca634ca96b102",
+   "seq": 459,
+   "sha256": "a585d25d9eb8f8d35a99b1413cdfa4932bffb8983c1bccd637fe1896d29bd13a",
+   "source_url": "https://action.aclu.org/legal-intake/aclu-wyoming-legal-intake",
+   "title": "ACLU of Wyoming legal intake \u2014 complaint submitted 2026-11-08 (received)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 492,
+   "doc_id": "attorney-outreach-2026-11-08-01.md",
+   "record_hash": "758946afa3897443e280efbd87de2e24a17cdeb7a120222811916969eec3208a",
+   "seq": 460,
+   "sha256": "357d76911e80d6353eaa0ccd8131b345510bda0eced39950bae792cfb2863755",
+   "source_url": "https://www.swtriallawyers.com/civil-rights",
+   "title": "Attorney outreach \u2014 Case evaluation request \u2014 Ryan Robert Maggard (TBI, Uinta County WY) \u2014 civil rights / \u00a71983",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 495,
+   "doc_id": "attorney-outreach-2026-11-08-02.md",
+   "record_hash": "e4197426fb2c6c01e9ffebd3989b845774cc72d9b552ed5b7947ab4b9cad3387",
+   "seq": 461,
+   "sha256": "579583b36b09f057aff5444b03341d20ed5dc26347bdbe7d0f00181a51c9b7ed",
+   "source_url": "https://www.swtriallawyers.com/civil-rights",
+   "title": "Attorney outreach \u2014 Case evaluation request \u2014 Ryan Robert Maggard (TBI, Uinta County WY) \u2014 police brutality / color of law",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 414,
+   "doc_id": "attorney-outreach-spence-2026-11-08.md",
+   "record_hash": "361b4c5823fbd1d6b425199d99e2365b9da8929d41ff3cf3baf62d82176c3b78",
+   "seq": 462,
+   "sha256": "5e2d878f5ef91073023a17d5452a788cd42fb03295c89456fd7f5121d3f78770",
+   "source_url": "https://www.spencelawyers.com/contact-us",
+   "title": "Attorney outreach \u2014 The Spence Law Firm web contact form submitted 2026-11-08 (\"Message Received\")",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 742,
+   "doc_id": "braid-anchor-7p-2d-a6ca7b99e64c-20261117T153655Z",
+   "record_hash": "c5ac79a97996152681c218dc3f11a8417fa06a30199469800588c05fc1696fe5",
+   "seq": 463,
+   "sha256": "ccbf9d7ec96b77aa71d84f217b19abfd26cb89c86aa2a68d8aa0f5771a935150",
+   "source_url": "file:///opt/data/evident/edge/braid_verification.json",
+   "title": "EVIDENT witness braid \u2014 7 phone + 2 desk mutually-attested events \u2014 root a6ca7b99e64c",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 799,
+   "doc_id": "bullhead-az-records-reply-2026-11-10.md",
+   "record_hash": "1e97ca1456baebfe1fdc660d37176e96f99207a08fc094eed1e13f5f218c48f4",
+   "seq": 464,
+   "sha256": "3a059497908889a65f555c9840f101264547f4c16e073551d4b31d68b47f2281",
+   "source_url": "https://www.bullheadcityaz.gov/",
+   "title": "SENT \u2014 Bullhead City (AZ) public-records reply: not a media request; requester details furnished \u2014 AZDPS I26056549 \u2014 2026-11-10",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 6065,
+   "doc_id": "bullhead-rotary-audit-v2.md",
+   "record_hash": "94ac9743bf73775f35e72c1d7c0d0b33528bf30b997fae70f435ccf21c7a1651",
+   "seq": 465,
+   "sha256": "303379bdbae0b6b18fe32377f4e0047a74919d46694b8bda88a6505d805e685b",
+   "source_url": "file:///opt/data/evident/corpus/bullhead-rotary-audit-v2.md",
+   "title": "Rotary Park Audit v2 - FY2027 budget extraction update (open lead #1 resolved, no anomalies)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 5508,
+   "doc_id": "bullhead-rotary-audit.md",
+   "record_hash": "54a7ab8bd0bf2bc4a289cc6360ab37370a373f3fc03fa94f823c6bda9f7361aa",
+   "seq": 466,
+   "sha256": "bb5da2612f07cede8d1bbd1c3b77655e8f1a39a508741530a569cca87aac74ea",
+   "source_url": "https://www.bullheadcityaz.gov/leadership-government/budget-and-finance/",
+   "title": "Rotary Park Audit - Bullhead City AZ (20-year project ledger + FY2023 audited actuals)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1221,
+   "doc_id": "capability-bootstrap-2192-tasks-20261117T170519Z",
+   "record_hash": "f44f043c0ba71a8018b1973bc8a5b812c3602b709bde958bca99f19a7f06a320",
+   "seq": 467,
+   "sha256": "8a7c2e23787dd00e817127d98ca8fe25dec28cd6f46526d0574a3a88187478c6",
+   "source_url": "file:///opt/data/evez_work/engine.py",
+   "title": "EVEZ capability bootstrap \u2014 2,184 sealed results, desk+phone toolchains verified",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1266,
+   "doc_id": "ch-corrective-letter-v2-SENT-2026-11-09.md",
+   "record_hash": "d39d317b61a43a8ecd2972ed96896ee2a3cb39f33b783f90ff022c548a99b769",
+   "seq": 468,
+   "sha256": "580d2255a1ad60f12cb08b37d7b2a38f2e6cc9ba03039b51aae9bc5aad769a33",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235",
+   "title": "SENT \u2014 Corrective letter to Companies House Dissolution Section \u2014 ref COH2370479X \u2014 TECHOFF SRV LIMITED (16090235) \u2014 2026-11-09",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 852,
+   "doc_id": "ch-objection-evidence-reply-2026-11-08.md",
+   "record_hash": "5059c04adf1ac5c702682438dea096a040667f87f275167b1e26eafc11fb0875",
+   "seq": 469,
+   "sha256": "ecf65b56530a791e8cda90a9ce18a7960507082166f6c66c2bb4c84a44e3effd",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235",
+   "title": "Companies House objection evidence reply \u2014 ref COH2370479X \u2014 TECHOFF SRV LIMITED (16090235) \u2014 2026-11-08",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 5904,
+   "doc_id": "ch-objection-servhost-SENT-2026-11-10.md",
+   "record_hash": "de04e631a142fb7218bffc0a7bd36d36bc9e22f469aeb8e9f635d22655ffbdd7",
+   "seq": 470,
+   "sha256": "53a11a17a738adef0a9f8513279b00b911dce87786cfd01c58984425ff160db2",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/15728390",
+   "title": "SENT \u2014 Objection to strike-off (email) \u2014 SERV.HOST GROUP LTD (15728390) \u2014 s.1002A \u2014 strike-off due 10 Nov 2026",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1013,
+   "doc_id": "ch-objection-urgent-SENT-2026-11-10.md",
+   "record_hash": "52234929abaf1dd15829391db83a36a24cbd9412c41e7514b8134b383b99ce6a",
+   "seq": 471,
+   "sha256": "8aec1b55ba705d631deb08fd31c55938ab18d3f9ee24b7d84be5e6f230daac32",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235",
+   "title": "SENT \u2014 Urgent objection to strike-off (email) \u2014 Ref COH2370479X \u2014 TECHOFF SRV LIMITED (16090235) \u2014 strike-off due 10 Nov 2026",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4814,
+   "doc_id": "ch-servhost-objection-chase-SENT-2026-12-02.md",
+   "record_hash": "cf03c323447c9f12e11eeb927f57df3b9ee58860add21783af4f626ce2dbc8a5",
+   "seq": 472,
+   "sha256": "55b63b9a6342432516a5c6d19117d0300aabe6f2180ae9d2688461e66e5c6417",
+   "source_url": "mailto:enquiries@companieshouse.gov.uk",
+   "title": "Companies House objection status request - SERV.HOST GROUP LTD (15728390) ref COH2433793X - SENT 2026-12-02",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2561,
+   "doc_id": "ch-servhost-objection-chase-SUBMISSION-RECEIPT-2026-12-02.md",
+   "record_hash": "412622996935a3c0d3fc5944301b3a83a77f0ee0bacdb20ddd446630565caaa2",
+   "seq": 473,
+   "sha256": "9bdaace2c1fa3ab705ac808b72326b13da32f7af24b984ec392ace2e2a12a3d1",
+   "source_url": "mailto:enquiries@companieshouse.gov.uk",
+   "title": "Submission receipt - SERV.HOST objection status request to Companies House, SES message id + live register evidence, 2026-12-02",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2461,
+   "doc_id": "cities-deliver-loi-escalation-2026-11-12.md",
+   "record_hash": "27c165bf3f9648522e59c9989d8de5d48bafa6f12f9521fc9e3a4c61076ad519",
+   "seq": 474,
+   "sha256": "4ae28ec80d9def3effed864631595355bb136617bdc81d9b5cc5705038599b0a",
+   "source_url": "https://citiesdeliver.rockefellerfoundation.org/",
+   "title": "Cities Deliver \u2014 LOI escalation draft (Cathedral City, Indio, Desert Hot Springs)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2308,
+   "doc_id": "cities-deliver-loi-final-request-2026-11-11.md",
+   "record_hash": "03efaf2370d31b78e482100b73783537f2debe7772eebb7a34234ac87f78cad7",
+   "seq": 475,
+   "sha256": "8e6f746d328925297bc112d646d92061781463658badf2a1269eb491e4d85daa",
+   "source_url": "https://citiesdeliver.rockefellerfoundation.org/",
+   "title": "Cities Deliver - final letter-of-intent request to the City of Cathedral City (Mayor, Mayor Pro Tem, City Manager, City Clerk) - internal deadline 20 Nov 2026",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4191412,
+   "doc_id": "citycouncil_2026-10-14_agenda.pdf",
+   "record_hash": "bfdd93e495b1a7537b63782f4c6d53d98e39c1e63d449944ec535200666c1cec",
+   "seq": 476,
+   "sha256": "b5cfeb42bf7d24a65293980bab0082b7cff34de4549fcdae39edbe9619f95065",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=3705&compileOutputType=1",
+   "title": "City Council Study Session & Regular Meeting \u2014 Agenda (Oct 14, 2026)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 91041523,
+   "doc_id": "citycouncil_2026-10-14_packet.pdf",
+   "record_hash": "ed91855225b083da59af6265f2454e8f518aca51017d0353b4e9173014682ac5",
+   "seq": 477,
+   "sha256": "b928dd6596876aa880ecf2af3679886b52e475b4baf26e9855ccf8443142be57",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=3707&compileOutputType=1",
+   "title": "City Council Study Session & Regular Meeting \u2014 Packet (Oct 14, 2026)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 11905,
+   "doc_id": "clark_findings.json",
+   "record_hash": "b2ce8be887d7744d38faac3bfd6d8b4ca67e5adaa4dfa2d9e4560cdbfe0a8754",
+   "seq": 478,
+   "sha256": "31bfc93f53327827ddbec01c006e158d8070658570f44fd13538df10675fdc77",
+   "source_url": "file:///opt/data/deepdiver/clark_findings.json",
+   "title": "Clark County NV FY26-Q3 vendor screens",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4275,
+   "doc_id": "coh-15728390-status-2026-11-24.md",
+   "record_hash": "c99f93b7c2536a5c1d8a69e8b71b01aef8b9e2562b83f1040a25a30a8a22bb63",
+   "seq": 479,
+   "sha256": "f74bdefb82cc77f323279ca66bd8cf3340598ea3198ed9f93607db7ed8925cd2",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/15728390",
+   "title": "Companies House live status and filing history \u2014 SERV.HOST GROUP LTD (15728390), captured 2026-11-24",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 7843,
+   "doc_id": "coh-16090235-diss16-soas-2026-11-24.pdf",
+   "record_hash": "59e9b2f37dee79357d69c01373634b3089df78712ecaacec3354027b5b55b90a",
+   "seq": 480,
+   "sha256": "2ca9708cf4da05f71ee4acb07c4d8eee43482e64b817d60821a6c861086f8a8a",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235/filing-history/MzU1NTQ0MzYwMWFkaXF6a2N4/document?format=pdf&download=0",
+   "title": "DISS16(SOAS) \u2014 Compulsory strike-off action suspended, TECHOFF SRV LIMITED 16090235, filed 12 Nov 2026 (live PDF)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 10994,
+   "doc_id": "coh-16090235-gaz1-2026-11-24.pdf",
+   "record_hash": "5189713bf246845d88a596f49053762ee9b0af8904db279018b4a73a38bda3c9",
+   "seq": 481,
+   "sha256": "82cce5f02415435e00fb6ebd64ea07717fbcb5dc0beeafcc648acd056ad11923",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235/filing-history/MzU0ODc4MTA5M2FkaXF6a2N4/document?format=pdf&download=0",
+   "title": "GAZ1 First Gazette notice for compulsory strike-off, TECHOFF SRV LIMITED 16090235, 13 Oct 2026 (live PDF)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4071,
+   "doc_id": "coh-16090235-status-2026-11-24.md",
+   "record_hash": "cb57a6f11b0e2a61ead5acb572a3e36ee9f1b800e84d72542825afeeaad8b085",
+   "seq": 482,
+   "sha256": "ba5050aa6cb8503680321c17c522dd88c5ea80c059a70233fc053033a3a414f4",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235",
+   "title": "Companies House live status and filing history \u2014 TECHOFF SRV LIMITED (16090235), captured 2026-11-24",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2132,
+   "doc_id": "companies-house-servhost-objection-request-2026-11-11.md",
+   "record_hash": "6df8c2c092aa50e7953aae6c4fd06cbc4b2a46801a31522567615a44c4c0ebac",
+   "seq": 483,
+   "sha256": "eb3a36b8dd61ddc4829d6020fbdb935c86d57c331035d7c29f89fa126e59c4f0",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/15728390",
+   "title": "Companies House - SERV.HOST GROUP LTD (15728390) objection registration request with dated evidence - ref COH2433793X - 2026-11-11",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2872,
+   "doc_id": "companies-house-servhost-objection-supplement-2026-11-12.md",
+   "record_hash": "1b09da0c1501a628d7e96f1a2445f624e80d5b03ba20a31e39b74b69aea9579c",
+   "seq": 484,
+   "sha256": "753f14a58d2e186e9fefdef6efe4bbec32af746579e745eaac4f70ed53548f5a",
+   "source_url": "https://stat.ripe.net/data/as-overview/data.json?resource=AS207957",
+   "title": "Companies House \u2014 SERV.HOST GROUP LTD objection evidence supplement (AS207957 / RIPE)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1576,
+   "doc_id": "companies-house-techoff-objection-2026-11-11.md",
+   "record_hash": "52ef79ec41caee4f5e32597a4c5420021a076dc70cdeb1f9571ea53de9733a14",
+   "seq": 485,
+   "sha256": "2c7940f8c7cbecd59239666a7c29073455d83bdc1ef74945cb6b59ab0ca0cd8e",
+   "source_url": "https://www.gov.uk/object-to-a-limited-company-being-struck-off/make-an-objection",
+   "title": "Companies House reply - TECHOFF SRV LIMITED (16090235) - objection confirmed until 12 May 2027 - ref COH2370479X - 2026-11-11",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1463,
+   "doc_id": "companies-house-techoff-strikeoff-suspended-2026-11-12.md",
+   "record_hash": "654fb47df24b0116e266a28692a5c0cf4221d753256b78cfdde0d23a5fa01ddc",
+   "seq": 486,
+   "sha256": "7bef4394e34f8c92d16a200c255e4cc5a9b83e19b74a4bc5b0c8b9fd13358f8d",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/16090235",
+   "title": "Companies House strike-off watch \u2014 TECHOFF SRV LIMITED (16090235) \u2014 compulsory strike-off suspended",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2545,
+   "doc_id": "correction-2-paper-trail-pre-read-HCB-budget-2026-11-16.md",
+   "record_hash": "670e217eff6867d21b96044fdb1357586190ec30d4143aeeeabfc1806d350e56",
+   "seq": 487,
+   "sha256": "63f69cafb3fcdfc27583736505f1b53ce0e7fe81d5888b285c3c42538252fe36",
+   "source_url": "https://citiesdeliver.rockefellerfoundation.org/",
+   "title": "CORRECTION 2 \u2014 EVIDENT paper-trail pre-read (HCB): budget split ($940K programme vs $500K Round 1 Seed ask)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3662,
+   "doc_id": "correction-paper-trail-pre-read-HCB-2026-11-16.md",
+   "record_hash": "55a3fa9aa77fc4e49f4afcc218854871805dd5bd7053127afc5cf8cdf4da7e50",
+   "seq": 488,
+   "sha256": "24ab848545e624b2f2ce268cb0332ce15eb7620056ada39049f1ebd0efcc7040",
+   "source_url": "https://citiesdeliver.rockefellerfoundation.org/",
+   "title": "CORRECTION \u2014 EVIDENT paper-trail pre-read (HCB): no city has signed an LOI; lead city and budget corrected",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 505,
+   "doc_id": "edge-anchor-4-734faf0e9a8a-20261117T152636Z",
+   "record_hash": "7ccaa33839799909dfc71eb5809e565db183ad9c3b4001c674e6a668a695bedb",
+   "seq": 489,
+   "sha256": "e5f5c87464c550ef6369f2433be2a0e1fab57cf751b7ad601d64d0af0535d34b",
+   "source_url": "file:///opt/data/evident/edge/verification.json",
+   "title": "EVIDENT edge anchor \u2014 5 signed events \u2014 Merkle 734faf0e9a8a",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1803,
+   "doc_id": "evid-persistence-did-8361a339c264-20261117T185318Z",
+   "record_hash": "ed24838025e5b8dafd0b2dc125f69a6380eb8d87b8fbcf6a4c1794722dc5da5c",
+   "seq": 490,
+   "sha256": "0ad6b371fc753efb929643ab1b9e83ef95cf5d1a7d0785fe0b4cd8a57a99b294",
+   "source_url": "file:///opt/data/evez_continuity/verification.json",
+   "title": "EVEZ persistence protocol \u2014 DID 8361a339c264 \u2014 guardian recovery, threshold attack rejected",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1995,
+   "doc_id": "evid-persistence-increment2-20261117T191232Z",
+   "record_hash": "05ad0c9a0e17f41531b0c1f5f44fbdd8103e731c6914323e2ef9ed5efda92137",
+   "seq": 491,
+   "sha256": "de9de35643d57738f9084cfaee04e5bb2c4e012f4196c52ccc1fadaf5a62802b",
+   "source_url": "file:///opt/data/evez_continuity/verification.json",
+   "title": "EVEZ persistence increment 2 \u2014 cancel, STALE checkpoints, falsifier migration \u2014 VERIFIED",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2072,
+   "doc_id": "evid-vcl-manifest-51017a2a377f-20261117T174317Z",
+   "record_hash": "5c4ab63f5e4a51eaf15e9d31c4b80c8d9b91e71d1a02b9acde5e96b3ca7451df",
+   "seq": 492,
+   "sha256": "fb4ac379569035ab8b4424ab6bfb2d13c859ab1dc491599c7fe62e874debe2f4",
+   "source_url": "file:///opt/data/evez_vcl.json",
+   "title": "EVEZ VCL \u2014 Verifiable Cognition Language \u2014 13 contract-bearing operations, hash-derived sigil",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1101,
+   "doc_id": "finance_advisory_committee_meeting_2026-11-16_document_4117.pdf",
+   "record_hash": "9029678c3914429872d064ef566c904abf1e501adf34a984625e47a46f6beb45",
+   "seq": 493,
+   "sha256": "51ebd09316ab45f2b8bcfb20c28800aaeee64984cbae6b9014baa2f10704497b",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4117&compileOutputType=1",
+   "title": "Finance Advisory Committee Meeting  \u2014 Document (Nov 16, 2026)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 7765457,
+   "doc_id": "finance_advisory_committee_meeting_2026-11-16_document_4119.pdf",
+   "record_hash": "aa0167e72d706f1e774634d93c2dca4683603c76defeee75fcc19a7d1c6ddadc",
+   "seq": 494,
+   "sha256": "d9d9696015475438f080ec02d5ce99fb0fe3acdf9febd2772f81f426a5e887f4",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4119&compileOutputType=1",
+   "title": "Finance Advisory Committee Meeting  \u2014 Document (Nov 16, 2026)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 24007,
+   "doc_id": "findings.json",
+   "record_hash": "408d2df59150a30f52e22cec856e533ea17558095bb3e55de1209d2748277751",
+   "seq": 495,
+   "sha256": "a36f6bac4b9f2bd93ca81e0867bdcbcb43753a670352a47c49cef8f930d6092d",
+   "source_url": "file:///opt/data/deepdiver/findings.json",
+   "title": "DEEPDIVER findings.json \u2014 Riverside County FY2027",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1822,
+   "doc_id": "godmode-blind-discovery-T^-0.6632xR^1.0000xM^0.3-20261117T163200Z",
+   "record_hash": "542a5a07876b471e9815873b20da7a954fc147bf4385721d3e893041e93eca57",
+   "seq": 496,
+   "sha256": "d0b773b86eafb94a2554b18bed33b119645e896d963c554b4a180ca3cf323301",
+   "source_url": "file:///opt/data/evez_godmode/stages/judge/judge.json",
+   "title": "EVEZ Godmode Protocol \u2014 blind law discovery, prediction, adversarial disproof \u2014 VERIFIED",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 948,
+   "doc_id": "graph-build-record-2026-11-10.md",
+   "record_hash": "9c9be1c5ff39c9df518ec37ab0187553ac6f15bab8e9b5e90db2514f38cb39c6",
+   "seq": 497,
+   "sha256": "eae14d18f1d14f1131d80e1b14866b7ccb38cb665360e1dfa91f11ab8ae08090",
+   "source_url": "https://github.com/EvezArt/evident-graph",
+   "title": "EVIDENT institutional-failure graph \u2014 build record 2026-11-10",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1122,
+   "doc_id": "hcb-deadline-escalation-2026-11-11.md",
+   "record_hash": "f059cf91e74833519546897aed6609b0ceb5fb203ca463f2a74a69da13b47898",
+   "seq": 498,
+   "sha256": "57dbf52b563c4ddcd3cd4e252296a8567f87cd61a034d9f5af31a590c77e1aee",
+   "source_url": "https://hcb.hackclub.com/applications/zoUx3X",
+   "title": "Time-sensitive escalation to HCB (Meagan + hcb@hackclub.com) - EVIDENT application under review since 20 Oct - Cities Deliver deadline 29 Nov - 2026-11-11",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3169,
+   "doc_id": "kalshi-bounty-filed-v2.md",
+   "record_hash": "847f4a7e40afbab463d87a0bdf167d74ea462d8a7b9af54ba995f6c1fc053542",
+   "seq": 499,
+   "sha256": "816366d0b4e0f01535b89ef46726ad106f1e898ca3db91fb54cce158d04b7842",
+   "source_url": "https://forms.kalshi.com/market-bug-bounty",
+   "title": "FILING RECORD v2: six Kalshi bounty findings confirmed (A-F, incl. systemic 15m TBD subtitle bug)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2744,
+   "doc_id": "kalshi-bounty-filed.md",
+   "record_hash": "69e6c2eb7372900b353bf3e0793ac60f6fc3288dc8d16caae860fea8a9438e3c",
+   "seq": 500,
+   "sha256": "58ffc9e23e8405e1cf5e129bd5e6e406b1c9737d35331eb28ebc986c1c90d471",
+   "source_url": "https://forms.kalshi.com/market-bug-bounty",
+   "title": "FILING RECORD: all 5 Kalshi bounty findings submitted and confirmed (A-E, ~43 markets)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 7642,
+   "doc_id": "kalshi-bounty-fill-guide.md",
+   "record_hash": "7373e078f215a3346ac7d32e4b13b14a67b2ef97de6ea6cb4cac0f91a4737c45",
+   "seq": 501,
+   "sha256": "0705dfd2b5cea9b77d65e891b28e3a6b1b4287e734254d7ba77eb228d62ed838",
+   "source_url": "file:///opt/data/evident/corpus/kalshi-bounty-fill-guide.md",
+   "title": "Kalshi bounty fill guide - 5 submissions paste-ready (Findings A-E, ~47 markets)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3900,
+   "doc_id": "kalshi-bounty-pack-addendum.md",
+   "record_hash": "638f3b31fc4127a74e6cb18ec6947e8f7be0f379fe889de293970cc3e0337bec",
+   "seq": 502,
+   "sha256": "227749b7bd7a2723406148eadc98ffd2581a79ccbc2b1619c1d1d529c75b6059",
+   "source_url": "file:///opt/data/evident/corpus/kalshi-bounty-pack-addendum.md",
+   "title": "Kalshi bounty pack addendum - Findings C (systemic shared-title ladders: RECNCH, TESLAROADSTER) + D (leave-office timestamp boundaries: DIAZOUT, LAIOUT)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1133,
+   "doc_id": "kalshi-bounty-status-inquiry-SENT-2026-11-10.md",
+   "record_hash": "9256a5e63363eb47d6f78f4f62f96c9f67603d1adb884370ba775f371e6c7cc7",
+   "seq": 503,
+   "sha256": "ec30fa822fda623f61c00ca2608b99b2711d25459b80d4cc02ddf0f7a15063a2",
+   "source_url": "https://help.kalshi.com/en/articles/13823852-market-bug-bounty-program",
+   "title": "Kalshi Market Bug Bounty status inquiry \u2014 SENT 2026-11-10 (22 submissions)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 4650,
+   "doc_id": "kalshi-bounty-submission-pack.md",
+   "record_hash": "fd6ef5a55a2092de7ed39329db709348ad331a6ab7fbd3e3dadff2967775fa42",
+   "seq": 504,
+   "sha256": "33198c6a6c873815bd10e8d4a1ca1c116d3b219270a4295bbdceb9da7682d3ce",
+   "source_url": "file:///opt/data/evident/corpus/kalshi-bounty-submission-pack.md",
+   "title": "Kalshi Market Bug Bounty submission pack - 2 findings, 16 markets (USD/BRL contradiction ladder + Ferrari Luce title/rules date conflict)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 725,
+   "doc_id": "kalshi-bug-ecmov-28nov07-2026-11-08.md",
+   "record_hash": "b400fc37fe009934183d07daef7494d87633d81cc252b90d6b7c47e0864e5fb3",
+   "seq": 505,
+   "sha256": "97a8278a8cfcb36a72b65bc12c9c35c228667064d0c800ddbadf73753cdee3ac",
+   "source_url": "https://kalshi.com/markets/ecmov-28nov07/ecmov-28nov07-rep1t10",
+   "title": "Kalshi coverage gap: ECMOV-28NOV07 (2028 Electoral College margin) has no strike for a 269-269 tie",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3792,
+   "doc_id": "kalshi-bug-g-golf-ladder-2026-10-24.md",
+   "record_hash": "7fed1e8a0abf296d6ffee279f4abe5466e86af9790d0c3f1c8f0629c92126251",
+   "seq": 506,
+   "sha256": "b2d9c1a0c1354d169e41217872f0d00b5c4907d9273bf7ab60c71d026d1112fa",
+   "source_url": "https://forms.kalshi.com/market-bug-bounty",
+   "title": "KALSHI-G: KXGOLFMAJOR-30 title/rules window contradiction (59 markets) \u2014 filed 2026-10-24",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3717,
+   "doc_id": "kalshi-bug-h-govtcuts-year-window-2026-10-24.md",
+   "record_hash": "03633ec443995e2d3863e9237ece8c53e62e3e2fd9e209ac13282f399ad79553",
+   "seq": 507,
+   "sha256": "8772cf57469e72edf88ac164a254ed0fbe0117a25efbd5f30aeeddf8fcb992b2",
+   "source_url": "https://forms.kalshi.com/market-bug-bounty",
+   "title": "KALSHI-H: KXGOVTCUTS-26/-28 title 'before YYYY' vs rules 'through Q4 YYYY' (16 markets) \u2014 filed 2026-10-24",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3564,
+   "doc_id": "kalshi-bug-i-hermeskelly-window-2026-10-24.md",
+   "record_hash": "1bcb019237db36d116ca0a1c1c335f1f7b5e4819415c3970bd7329ad97ded5b3",
+   "seq": 508,
+   "sha256": "845c20151753cd4f9fdfb5ed03dd7ab88805436a3bb3efadff530ae576977079",
+   "source_url": "https://forms.kalshi.com/market-bug-bounty",
+   "title": "KALSHI-I: KXHERMESKELLY-27 (10 active) + KXCATALOGUE-27-GAR title year bound absent from dateless rules \u2014 filed 2026-10-24",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1801,
+   "doc_id": "kalshi-bug-j-cosmetic-titles-2026-10-24.md",
+   "record_hash": "1bb465c8a14202b8ba6886564d75da2d93297fd0db0bb595e5e9c0ad66119af4",
+   "seq": 509,
+   "sha256": "aa2dd63455e9826dcf54f7d1a91d47add690930b9d0bf6cd4cc01f9be2036450",
+   "source_url": "https://forms.kalshi.com/market-bug-bounty",
+   "title": "KALSHI-J: corrupted titles \u2014 U+3164 in KXCANHOME-27JAN15-T700 (active), subject-less KXSNAPUK-27JAN01-26SEP01 \u2014 filed 2026-10-24",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 720,
+   "doc_id": "kalshi-bug-kxafricaleaderout-35-2026-11-08.md",
+   "record_hash": "8f96037c0bfd09394dedc1d6b1c76f6091f6a72e67a23294ec9dd2354a8a0b37",
+   "seq": 510,
+   "sha256": "4ebacddabd66818a37b3d0731835995bf3927e1a4ddf22eb0f14c216b8446618",
+   "source_url": "https://kalshi.com/markets/kxafricaleaderout-35/kxafricaleaderout-35-tas",
+   "title": "Kalshi mutual-exclusivity defect: KXAFRICALEADEROUT-35 (African leader out next, 10 markets, no same-day tiebreak)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 626,
+   "doc_id": "kalshi-bug-kxargentinaperonistnom-27aug08-2026-11-08.md",
+   "record_hash": "ccedeac073450528e7ad03b631b5b3812ed16fcc2b569ed151b13a08538ffd6b",
+   "seq": 511,
+   "sha256": "5c5a2abf75d415d88e525f425ad376bf283e5dddb1859ad7920da2bd72505821",
+   "source_url": "https://kalshi.com/markets/kxargentinaperonistnom-27aug08/kxargentinaperonistnom-27aug08-akic",
+   "title": "Kalshi coverage gap: KXARGENTINAPERONISTNOM-27AUG08 (Argentina Peronist nominee, 11 markets, no Other-candidate strike)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 614,
+   "doc_id": "kalshi-bug-kxbestllmcountry-29dec31-2026-11-08.md",
+   "record_hash": "4a44b3c3afb5d7d89f800b8448447813b0ecf7b5752d3867c72319d153b666f2",
+   "seq": 512,
+   "sha256": "f161ea4fd4ac78488cb652f2675f77c65d26fc0a0b9766303ad1572d7075f6f2",
+   "source_url": "https://kalshi.com/markets/kxbestllmcountry-29dec31/kxbestllmcountry-29dec31-us",
+   "title": "Kalshi coverage gap: KXBESTLLMCOUNTRY-29DEC31 (best-LLM country, 5 markets, no Other-country strike)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 403,
+   "doc_id": "kalshi-bug-kxcancuts-26dec31-2026-11-08.md",
+   "record_hash": "1b09a75f850494335616a543a346cc795f8ebebf283030b7c76e3f9b2f7a40b6",
+   "seq": 513,
+   "sha256": "692b4799f0052b7e03e56a1a8e965e56f20b9604a696767f836ac308efd09f22",
+   "source_url": "https://kalshi.com/markets/kxcancuts-26dec31/kxcancuts-26dec31-e0",
+   "title": "Kalshi market-title defect: U+3164 HANGUL FILLER in all 6 Bank of Canada rate-cuts markets (KXCANCUTS-26DEC31)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 755,
+   "doc_id": "kalshi-bug-kxcodingmodel-26dec-2026-11-08.md",
+   "record_hash": "609fd232235e31e227e688130042273a1a7076d40ca1d95b202d13f8efa1a714",
+   "seq": 514,
+   "sha256": "bb51f95d47db69149264103dab6a26413a3686844f03138a3a86a4a3da8fd08f",
+   "source_url": "https://kalshi.com/markets/kxcodingmodel-26dec/kxcodingmodel-26dec-moon",
+   "title": "Kalshi mutual-exclusivity defect: KXCODINGMODEL-26DEC (9 company markets, mutually exclusive, no tiebreaker)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 769,
+   "doc_id": "kalshi-bug-kxdeclarepresfirstd-28nov01-2026-11-08.md",
+   "record_hash": "f88708588ddf21553dd2d9445a557b128541d4597a354e925f8932de03e8b028",
+   "seq": 515,
+   "sha256": "8d9b63e6a0a43384ab18712ee35d1ec172b65a18b0369203c621ec94e0bfef2a",
+   "source_url": "https://kalshi.com/markets/kxdeclarepresfirstd-28nov01/kxdeclarepresfirstd-28nov01-grai",
+   "title": "Kalshi mutual-exclusivity defect: KXDECLAREPRESFIRSTD-28NOV01 (first Dem to declare, 33 markets, no same-day tiebreak)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 769,
+   "doc_id": "kalshi-bug-kxdeclarepresfirstd-28nov07-2026-11-08.md",
+   "record_hash": "8361c218bd1729ac27ebc0005c09efcfa0a6b82051019aa13624db665c1f5b2d",
+   "seq": 516,
+   "sha256": "b464d7125cc9b28d537c29f9d8c418eec241346b872f3187b6046c81b4d79d40",
+   "source_url": "https://kalshi.com/markets/kxdeclarepresfirstd-28nov07/kxdeclarepresfirstd-28nov07-gwhi",
+   "title": "Kalshi mutual-exclusivity defect: KXDECLAREPRESFIRSTD-28NOV07 (first Dem to declare, 10 markets, no same-day tiebreak)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 771,
+   "doc_id": "kalshi-bug-kxdeclarepresfirstr-28nov07-2026-11-08.md",
+   "record_hash": "1517c52d415e31400b83cd58075cbd5908abfd230d578e8b14d93c98564d491e",
+   "seq": 517,
+   "sha256": "46d6da57790a70d52e6a1eba914a90aead91d4269eb89fa4ed3180eadbe994bb",
+   "source_url": "https://kalshi.com/markets/kxdeclarepresfirstr-28nov07/kxdeclarepresfirstr-28nov07-mgre",
+   "title": "Kalshi mutual-exclusivity defect: KXDECLAREPRESFIRSTR-28NOV07 (first GOP to declare, 37 markets, no same-day tiebreak)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 610,
+   "doc_id": "kalshi-bug-kxdeelrip-40-2026-11-08.md",
+   "record_hash": "f50f0e7f81b74db412eff97ca126671bb7e7356783c4d182b7bb48c8845af08f",
+   "seq": 518,
+   "sha256": "d894ef7a44b57cffdf3c45f89733022417dad42a5d8ecf27a6b2edc285391aa3",
+   "source_url": "https://kalshi.com/markets/kxdeelrip-40/kxdeelrip-40-ripp",
+   "title": "Kalshi mutual-exclusivity defect: KXDEELRIP-40 (Deel vs Rippling IPO first, 2 markets, no same-day tiebreak)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 583,
+   "doc_id": "kalshi-bug-kxdnc28host-28-2026-11-08.md",
+   "record_hash": "565e4eb4dc2dae9689bbd9e366fbf5bba4570246e6cbd3e1303c2f461dae71c5",
+   "seq": 519,
+   "sha256": "8b4eb0b04996c0b591ee0c1fb353496f3a3a596ade8affc123dfe0c0bd73f4d8",
+   "source_url": "https://kalshi.com/markets/kxdnc28host-28/kxdnc28host-28-atl",
+   "title": "Kalshi coverage gap: KXDNC28HOST-28 (2028 DNC host city, 5 markets, no Other-city strike)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 741,
+   "doc_id": "kalshi-bug-kxg7leaderout-26jul20-2026-11-08.md",
+   "record_hash": "112f99ebb60735e7c5bff03938821fba53607bf96c88a2b574f415ed7a93326f",
+   "seq": 520,
+   "sha256": "ed02cc9c74facb1ad7f1688d5c3cd79a39148398d24137ecdf345392043dc663",
+   "source_url": "https://kalshi.com/markets/kxg7leaderout-26jul20/kxg7leaderout-26jul20-stak",
+   "title": "Kalshi mutual-exclusivity defect: KXG7LEADEROUT-26JUL20 (G7 leader out next, 7 markets, no same-day tiebreak)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 419,
+   "doc_id": "kalshi-bug-kxheadline-sta27dec31-2026-11-08.md",
+   "record_hash": "7cdc47758d72f815a73a1461ecc422077daa631bd0af48fcf6101341da273594",
+   "seq": 521,
+   "sha256": "e395157aa874208a7f1aaeb6a1c516a210e1994053756435246d36510e1393b7",
+   "source_url": "https://kalshi.com/markets/kxheadline-sta27dec31/kxheadline-sta27dec31-bey",
+   "title": "Kalshi market-title typo: duplicated article \"a a\" in all 19 Stagecoach 2027 Headliner(s) markets (KXHEADLINE-STA27DEC31)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 780,
+   "doc_id": "kalshi-bug-kximpeachfirst-28-2026-11-08.md",
+   "record_hash": "ac12fc3c66ed51d9c5d4467e6e377852e637f5470c750ec979e1e545e6bbea49",
+   "seq": 522,
+   "sha256": "d8a81253b32f50e00776fca4555b1d9d6030410177f3a412f0b1cfd65beb741b",
+   "source_url": "https://kalshi.com/markets/kximpeachfirst-28/kximpeachfirst-28-hlut",
+   "title": "Kalshi mutual-exclusivity defect: KXIMPEACHFIRST-28 (first official impeached, 7 markets, no same-day tiebreak)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 590,
+   "doc_id": "kalshi-bug-kxisrfinmin-26oct27-2026-11-08.md",
+   "record_hash": "8e73bfb69364e70b0dcd58a47aa43a53b6afa80f4a69556b6240a7478a967a34",
+   "seq": 523,
+   "sha256": "4114f3ce61cd3d4e9fc9de5a95b90e8a069cece321b51e13010c78a7e9a2ca81",
+   "source_url": "https://kalshi.com/markets/kxisrfinmin-26oct27/kxisrfinmin-26oct27-ader",
+   "title": "Kalshi coverage gap: KXISRFINMIN-26OCT27 (Israeli finance minister, 18 markets, no Other-candidate strike)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 590,
+   "doc_id": "kalshi-bug-kxisrformin-26oct27-2026-11-08.md",
+   "record_hash": "c1a3cd2efa4c30590c8678631f445cd3edc918dac9130e93b9919405139fdc0a",
+   "seq": 524,
+   "sha256": "39ef3b9924e98a29f2b44aa5049691091dd9d61cb38f89b6122463725699704e",
+   "source_url": "https://kalshi.com/markets/kxisrformin-26oct27/kxisrformin-26oct27-aoha",
+   "title": "Kalshi coverage gap: KXISRFORMIN-26OCT27 (Israeli foreign minister, 16 markets, no Other-candidate strike)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 643,
+   "doc_id": "kalshi-bug-kxjoinclub-27sep01ehaaland-2026-11-08.md",
+   "record_hash": "55f8e2f63c776eec16089f5d18975868a708434a6a748d360096d372b2552b1f",
+   "seq": 525,
+   "sha256": "c6a492836fe468cecd1b67750908e24287533c2d4ac2e223a6caf80a28a6d15d",
+   "source_url": "https://kalshi.com/markets/kxjoinclub-27sep01ehaaland/kxjoinclub-27sep01ehaaland-cfc",
+   "title": "Kalshi coverage gap: KXJOINCLUB-27SEP01EHAALAND (Haaland next club, 16 markets, no Other/None strike)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 592,
+   "doc_id": "kalshi-bug-kxlatviapm-26oct03-2026-11-08.md",
+   "record_hash": "d63f8201138b73c85fdb42e663e86ef59935641506e4e2a86e859abfe7e8c7a6",
+   "seq": 526,
+   "sha256": "25dba36b249e3b6a8605e35455dc677452abf3f8e7c94097284ede03972409fa",
+   "source_url": "https://kalshi.com/markets/kxlatviapm-26oct03/kxlatviapm-26oct03-akul",
+   "title": "Kalshi coverage gap: KXLATVIAPM-26OCT03 (Latvia PM, 12 markets, no Other-candidate strike)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 699,
+   "doc_id": "kalshi-bug-kxlucedelivery-27-datedisagree-2026-11-08.md",
+   "record_hash": "0d4175224ec08647ac9d91f7ca6805f2487be6ca35f1acab0742666fe4d5c341",
+   "seq": 527,
+   "sha256": "d9302b5c4dd368d02340a6397bd8348d29ed0dbf3059f789ca2319bbececd4cd",
+   "source_url": "https://kalshi.com/markets/kxlucedelivery-27-26nov01/kxlucedelivery-27-26nov01",
+   "title": "Kalshi date contradiction: KXLUCEDELIVERY-27 (8 markets) title says \"before Jun 1, 2027\" but rules resolve months earlier",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 654,
+   "doc_id": "kalshi-bug-kxmmafightnext-cmcg26oct19-2026-11-08.md",
+   "record_hash": "8f6543bef67324db5ec35c724b65caf3484a86c885c8c8d34e988c8c9d27ea21",
+   "seq": 528,
+   "sha256": "5327c35292817ccca673c839253cb53594f98f48f6f98396d74d507ca8a31d2c",
+   "source_url": "https://kalshi.com/markets/kxmmafightnext-cmcg26oct19/kxmmafightnext-cmcg26oct19-rdos",
+   "title": "Kalshi coverage gap: KXMMAFIGHTNEXT-CMCG26OCT19 (McGregor next fight, 19 markets, no Other opponent strike)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 606,
+   "doc_id": "kalshi-bug-kxnbarelocation-27por-2026-11-08.md",
+   "record_hash": "c5f49cfce61f5f52e4d6225bc2faa3bfd789fbb732994e1185960920e3061cf5",
+   "seq": 529,
+   "sha256": "00b8245d32cc29329773abb5aa1851d54665cc7e0058e78b263f3999d448968e",
+   "source_url": "https://kalshi.com/markets/kxnbarelocation-27por/kxnbarelocation-27por-tb",
+   "title": "Kalshi coverage gap: KXNBARELOCATION-27POR (Portland relocation, 11 markets, no strike for an unlisted city)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 578,
+   "doc_id": "kalshi-bug-kxncaafstadium-29apr01aloha-y-2026-11-08.md",
+   "record_hash": "011946d3e8d9cd0825d9d3a439b5224c8b8911316fd91e241e33ff3c5ae38543",
+   "seq": 530,
+   "sha256": "e469c8afdd9bd5799bc0a91cd32cd644355af931042cd4b6a99261f83e74255b",
+   "source_url": "https://kalshi.com/markets/kxncaafstadium-29apr01/kxncaafstadium-29apr01aloha-y",
+   "title": "Kalshi market-title grammar defect: missing article in KXNCAAFSTADIUM-29APR01ALOHA-Y",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 745,
+   "doc_id": "kalshi-bug-kxncaambaprank-27w10r1-2026-11-08.md",
+   "record_hash": "fcceb2eef3612c9ea01849f97453736f79a423fbd2aa4684faa150e74a5c1382",
+   "seq": 531,
+   "sha256": "b7a7a9d437ddf72b076efa8835a6e10f4e295edfdce5ceab20d9cc1a80b55e1e",
+   "source_url": "https://kalshi.com/markets/kxncaambaprank-27w10r1/kxncaambaprank-27w10r1-hou",
+   "title": "Kalshi mutual-exclusivity defect: KXNCAAMBAPRANK-27W10R1 (AP poll #1 team, 11 markets, no tied-#1 provision)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 522,
+   "doc_id": "kalshi-bug-kxnewpope-70-2026-11-08.md",
+   "record_hash": "58850658449d977d99f276b0fd8b3c45e5dc93c339099b7a2d88a5294a686943",
+   "seq": 532,
+   "sha256": "ff470f5646c59bcac201c66c531d9e181d49cb0a2ad6d264bf94bff772564765",
+   "source_url": "https://kalshi.com/markets/kxnewpope-70/kxnewpope-70-ppiz",
+   "title": "Kalshi coverage gap: KXNEWPOPE-70 (next Pope, 7 markets, no Other-candidate strike)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 816,
+   "doc_id": "kalshi-bug-kxnextoutus-26sep28-2026-11-08.md",
+   "record_hash": "0618084c79c4b432ae441299ec4354e285813e8179b351c44009233582686666",
+   "seq": 533,
+   "sha256": "5124fb2217d52eca16d3cb0adcb4322597ba5f81117232ccd09945656906e5d9",
+   "source_url": "https://kalshi.com/markets/kxnextoutus-26sep28/kxnextoutus-26sep28-pheg",
+   "title": "Kalshi mutual-exclusivity defect: KXNEXTOUTUS-26SEP28 (RFK/Hegseth/Patel out first, 3 markets, no same-day tiebreak)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 636,
+   "doc_id": "kalshi-bug-kxnextteamnfl-26thill-2026-11-08.md",
+   "record_hash": "2a0f77f31407e72897073bb1567405d1a2a3dd8056c78453f846c49f21c777f3",
+   "seq": 534,
+   "sha256": "3f918d0501b72c326b33c8cf81c91cd373765b1ac73ecadc0f053413d2a42631",
+   "source_url": "https://kalshi.com/markets/kxnextteamnfl-26thill/kxnextteamnfl-26thill-no",
+   "title": "Kalshi coverage gap: KXNEXTTEAMNFL-26THILL (Tyreek Hill next team, 32 markets, no Retires/No Team strike)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 777,
+   "doc_id": "kalshi-bug-kxnflffleader-27qb-2026-11-08.md",
+   "record_hash": "27f117566ab247ea79c3a094742c11560f713aa9dbdc18d43d7c88eca9ec5d3c",
+   "seq": 535,
+   "sha256": "cdb646e585775a19e6bffb182ff708e1eaa8b8ed1e5970c61212dc2e33c18698",
+   "source_url": "https://kalshi.com/markets/kxnflffleader-27qb/kxnflffleader-27qb-jallen17",
+   "title": "Kalshi mutual-exclusivity defect: KXNFLFFLEADER-27QB (top fantasy QB, 37 markets, no tie-at-#1 provision)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 731,
+   "doc_id": "kalshi-bug-kxnflnextcoachout-27i1-2026-11-08.md",
+   "record_hash": "8b646688c17be8495def0741e4abc27b7bae66e5126ca9f9c09e679ec0de8d6c",
+   "seq": 536,
+   "sha256": "240966fc4bae2a2659ec9c6d73dc7245a7e20d1b3358a42951cea42607c94ac9",
+   "source_url": "https://kalshi.com/markets/kxnflnextcoachout-27i1/kxnflnextcoachout-27i1-nsir",
+   "title": "Kalshi mutual-exclusivity defect: KXNFLNEXTCOACHOUT-27I1 (next NFL coach out, 32 markets, no same-day tiebreak)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 597,
+   "doc_id": "kalshi-bug-kxopenaileadleft-28jan01b-2026-11-08.md",
+   "record_hash": "1a848df44416038f6c829bb6ec1d11ebe0332c94a213d1c893d2c5f15232f070",
+   "seq": 537,
+   "sha256": "f622e744300a61793694b8c50531eaa5310093bf25335a670e50e031ab45886d",
+   "source_url": "https://kalshi.com/markets/kxopenaileadleft-28jan01b/kxopenaileadleft-28jan01b-gsx",
+   "title": "Kalshi coverage gap: KXOPENAILEADLEFT-28JAN01B (bank leading OpenAI IPO, 6 markets, no Other-bank/no-IPO strike)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 348,
+   "doc_id": "kalshi-bug-kxoscardir-27-jan-2026-11-08.md",
+   "record_hash": "8d161af0cf6b805fcf9adb2f636c9ce1ec177353cab82db1cfa1ba85fa2cb39e",
+   "seq": 538,
+   "sha256": "aa0c41c60263af476238746fa3d3645ad067dd45374619bbfa16ada928d38607",
+   "source_url": "https://kalshi.com/markets/kxoscardir-27/kxoscardir-27-jan",
+   "title": "Kalshi market-title typo: double space in KXOSCARDIR-27-JAN",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 696,
+   "doc_id": "kalshi-bug-kxprimeengconsumption-30-2026-11-08.md",
+   "record_hash": "bbee42b8403877e1ceaac1ecb2175e194371baf57a3cb9a5271d4c3839df30fc",
+   "seq": 539,
+   "sha256": "1d3807250d36223f2fc2aa11d86f43f917dcb796d38bc5e9f8e84aab133ac1d3",
+   "source_url": "https://kalshi.com/markets/kxprimeengconsumption-30/kxprimeengconsumption-30-oil",
+   "title": "Kalshi mutual-exclusivity defect: KXPRIMEENGCONSUMPTION-30 (10 source markets, no tiebreaker)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 764,
+   "doc_id": "kalshi-bug-kxranklistgooglesearch2-26dec-2026-11-08.md",
+   "record_hash": "faf07fe5734b424e09a3e89b41e5e6fb7722f1f812bd632773d4fce1adfe75c4",
+   "seq": 540,
+   "sha256": "8bba8d18d747ba8e2b494f77d8d312ae09f836941a596a50b61a0dc3b8a48e2a",
+   "source_url": "https://kalshi.com/markets/kxranklistgooglesearch2-26dec/kxranklistgooglesearch2-26dec-joe",
+   "title": "Kalshi mutual-exclusivity defect: KXRANKLISTGOOGLESEARCH2-26DEC (#2 People rank, 11 markets, no tiebreaker)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 681,
+   "doc_id": "kalshi-bug-kxranklistifpiartist-27feb28-2026-11-08.md",
+   "record_hash": "f22e3fcf10ec0266a7b00dcf1ab569179149705f65303da68ddbbee688755518",
+   "seq": 541,
+   "sha256": "9b07071adcde5b6c088934fb81c978a76435690a1dcde6c95cb640a7ce4951b8",
+   "source_url": "https://kalshi.com/markets/kxranklistifpiartist-27feb28/kxranklistifpiartist-27feb28-str",
+   "title": "Kalshi mutual-exclusivity defect: KXRANKLISTIFPIARTIST-27FEB28 (IFPI #1 artist, 22 markets, no tiebreaker)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 572,
+   "doc_id": "kalshi-bug-kxsbhost-2031-2026-11-08.md",
+   "record_hash": "efa2e5e71cc2fa977e7ad51fb620b8bfe178da1b548fb01163037a38034cd610",
+   "seq": 542,
+   "sha256": "78b89c0df3a4e50286364f353def4f9a2034b17cc8d9a3b140a82805573da94b",
+   "source_url": "https://kalshi.com/markets/kxsbhost-2031/kxsbhost-2031-buf",
+   "title": "Kalshi coverage gap: KXSBHOST-2031 (2031 Pro Football Championship host, 26 markets, no Other-city strike)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 382,
+   "doc_id": "kalshi-bug-kxsbsetlists-27-int-2026-11-08.md",
+   "record_hash": "cd9a0eaf09d01ccca2fd66fc8b0ab9acf1f02ddd196a891ccaac8e9ef794f292",
+   "seq": 543,
+   "sha256": "c55d4c1f634aa136bfaba3c8c874b17642c6d3f583bac3894f7a67670b08e6ae",
+   "source_url": "https://kalshi.com/markets/kxsbsetlists-27/kxsbsetlists-27-int",
+   "title": "Kalshi market-title defect: mismatched quotes and unclosed parenthesis in KXSBSETLISTS-27-INT",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 381,
+   "doc_id": "kalshi-bug-kxtariffrevenue-26dec31-2026-11-08.md",
+   "record_hash": "d3a6976bbb343feea6b19e15987f72ff665fc3a2c269fb330a3c719e0fdc4c02",
+   "seq": 544,
+   "sha256": "d5e6ffeeb881b236411fcdbce4fcc428b7e18b44c4ef856f7aced151602a61f9",
+   "source_url": "https://kalshi.com/markets/kxtariffrevenue-26dec31/kxtariffrevenue-26dec31-t100",
+   "title": "Kalshi market-title defect: U+200E LEFT-TO-RIGHT MARK in all 8 US tariff revenue markets (KXTARIFFREVENUE-26DEC31)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 634,
+   "doc_id": "kalshi-bug-kxtrumpadminleave-26dec31-wsch-2026-11-08.md",
+   "record_hash": "9f0d3e6013fbb886a76313c2c230d9047d4011dc16e6a55173b90cfae97b9cc3",
+   "seq": 545,
+   "sha256": "7ffa063dde86e44ee32ed300f4d96aae675e937274e2be43af9d6131d9a59a4c",
+   "source_url": "https://kalshi.com/markets/kxtrumpadminleave-26dec31/kxtrumpadminleave-26dec31-wsch",
+   "title": "Kalshi market-title grammar defect: \"Will Will Scharf leaves ... in before 2027?\" vs rules \"leaves ... before 2027\" (KXTRUMPADMINLEAVE-26DEC31-WSCH)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 349,
+   "doc_id": "kalshi-bug-kxtrumpres-28-2026-11-08.md",
+   "record_hash": "9c4414726e826e1b2581169ddd4b06836d9f2e978611376a2d446e3c9ae11280",
+   "seq": 546,
+   "sha256": "f3b884e808aae98ad82c7c5ad927dbfe4816016f3cc6ecefe065cd1be5dc8b99",
+   "source_url": "https://kalshi.com/markets/kxtrumpres-28/kxtrumpres-28",
+   "title": "Kalshi market-title typo: missing verb \"be\" in KXTRUMPPRES-28",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 768,
+   "doc_id": "kalshi-bug-kxucltop-27-2026-11-08.md",
+   "record_hash": "411f6cc12c52e14c232285e12aef050a9cd65a7edc71e9a358cd57e960a1ab8f",
+   "seq": 547,
+   "sha256": "65a4384828766d30132ca55e816b300fa30139fdb9f870a5ed678f9722ad13cd",
+   "source_url": "https://kalshi.com/markets/kxucltop-27/kxucltop-27-atm",
+   "title": "Kalshi mutual-exclusivity defect: KXUCLTOP-27 (UCL league-phase top finisher, 36 markets, no tiebreak hierarchy)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 689,
+   "doc_id": "kalshi-bug-kxukcabout-burnn28jan01-2026-11-08.md",
+   "record_hash": "c10d8a1f77fe42feb2f83540f7031ad149f52dee97ec6057843e6d68cb907bad",
+   "seq": 548,
+   "sha256": "7cab64a84b334110a3d2fd6730a78541e8591f9bbe2225cb5d819fe280903f29",
+   "source_url": "https://kalshi.com/markets/kxukcabout-burnn28jan01/kxukcabout-burnn28jan01-lhai",
+   "title": "Kalshi mutual-exclusivity defect: KXUKCABOUT-BURNN28JAN01 (next Burnham cabinet exit, 23 markets, no same-day tiebreak)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 537,
+   "doc_id": "kalshi-bug-kxukparty-29-2026-11-08.md",
+   "record_hash": "9ab7b003e289fa2dcf8fa215bfd2cee29d2e73456f9c57b6db01db5554d89fb5",
+   "seq": 549,
+   "sha256": "db9551abde0c7d971441339458bcbdf9e94f649e891ef048f9b9c3dff15eb3ca",
+   "source_url": "https://kalshi.com/markets/kxukparty-29/kxukparty-29-y",
+   "title": "Kalshi coverage gap: KXUKPARTY-29 (next UK general election winner, 8 markets, no Other-party strike)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 592,
+   "doc_id": "kalshi-bug-power-28-2026-11-08.md",
+   "record_hash": "5daabb6fbd6a51a4c33d7069ea472ad22e0ad2cea64a7904e469ae69920915bf",
+   "seq": 550,
+   "sha256": "c2ad5da6117c74046a9eba781243c5b6eb394f7cd51fc5f8456cb0d961f69120",
+   "source_url": "https://kalshi.com/markets/power-28/power-28-dh-ds-dp",
+   "title": "Kalshi coverage gap: POWER-28 (2028 presidency/House/Senate, 8 markets, no third-party presidency strike)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1257,
+   "doc_id": "libplctag-security-acknowledgment-2026-11-11.md",
+   "record_hash": "59a6b755dc3dc554aa8320fad30648d2a1ca23069e84c7030793f0d4a591cfa6",
+   "seq": 551,
+   "sha256": "988109952d61bc824f82615aa0f95b55aba5065259d3311ce0861da64a46df41",
+   "source_url": "https://github.com/libplctag/libplctag",
+   "title": "libplctag/libplctag security report ACKNOWLEDGED by maintainer Kyle Hayes - advisory crediting Steven Crawford-Maggard (EVEZ666) promised",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 436,
+   "doc_id": "media-outreach-2026-11-08-01.md",
+   "record_hash": "3dc1273a6a69cacd0d4b32827c62ffcebaa4756cbaf4d47530053ede0155e489",
+   "seq": 552,
+   "sha256": "b68397733c08e56761a50c9c75b441cb3553180277609009f279b3d0e08ec23a",
+   "source_url": "https://github.com/EvezArt/disclosure-file",
+   "title": "Media outreach \u2014 news@trib.com",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 449,
+   "doc_id": "media-outreach-2026-11-08-02.md",
+   "record_hash": "4d1ceebdb743365b86ea8f686b4bf231c9504a913af90f313d948d4ceedd655d",
+   "seq": 553,
+   "sha256": "4e96d7671d4bc1f4d48b939cf67c02804dc6d35b6289120034e8b8bf6e50b134",
+   "source_url": "https://github.com/EvezArt/disclosure-file",
+   "title": "Media outreach \u2014 editor@wyofile.com",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 461,
+   "doc_id": "media-outreach-2026-11-08-03.md",
+   "record_hash": "09a43052dcc5c2019c28235efc27893087fdcbc952f6563d9b2426e82babf870",
+   "seq": 554,
+   "sha256": "0844965dd0546b99855f4fe336f491d1dd0c2f06a6150cd63504ecbfdc82b084",
+   "source_url": "https://github.com/EvezArt/disclosure-file",
+   "title": "Media outreach \u2014 tips@cowboystatedaily.com",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 452,
+   "doc_id": "media-outreach-2026-11-08-04.md",
+   "record_hash": "4683c531e59b19ead78822a0b1556956801777369fbe88542d609d1ceff04cc4",
+   "seq": 555,
+   "sha256": "f193adbd37b94318cf7f20eb494463205a0e5464520d179a73dc7bd558cc977e",
+   "source_url": "https://github.com/EvezArt/disclosure-file",
+   "title": "Media outreach \u2014 tips@theintercept.com",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 460,
+   "doc_id": "media-outreach-2026-11-08-05.md",
+   "record_hash": "f9686afd47e8a6fd0019a23cff453076f7afb045c660c19ff0a2b09b9083dd1d",
+   "seq": 556,
+   "sha256": "2dae25d95dc6e5155972ec9567ce878a228b9493fe1cd2685200a5ab803e02e7",
+   "source_url": "https://github.com/EvezArt/disclosure-file",
+   "title": "Media outreach \u2014 gknapp@reviewjournal.com",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 5112,
+   "doc_id": "medialand-asn-blocklist.md",
+   "record_hash": "d6d09453c0e5b7bea11bc721a3a3778e11c95e58e1a0697b12cc8db75395e7d4",
+   "seq": 557,
+   "sha256": "28ca4ffab625cc0b3b972ab7eec70dcff0265b9628de9c7af1e7f08fea0b4344",
+   "source_url": "file:///opt/data/medialand-prefixes-live.json",
+   "title": "Medialand/ML.Cloud blocklist updated 2026-11-08 with LIVE RIPEstat announced-prefix set",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3027,
+   "doc_id": "mohave-lead-resolution.md",
+   "record_hash": "d96bf428d772c4a2fd69878f4348e720062667e7639eab88ccc96891bf63f339",
+   "seq": 558,
+   "sha256": "ad98fa8d630101b766d58e5d95c3ec227b8490138d0a8ff7a0a389161f28f4e5",
+   "source_url": "file:///opt/data/evident/corpus/mohave-lead-resolution.md",
+   "title": "Lead Resolution: Courtesy Chevrolet same-day pattern - RESOLVED BENIGN (VIN evidence)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 9776,
+   "doc_id": "mohave_findings.json",
+   "record_hash": "8440bc913e84ce17c6a4e4036f47033a2e3812238325839a0b6bf97347e262d3",
+   "seq": 559,
+   "sha256": "bc561b265dfa74f0325b2d10a9c892ebb0c89d43744a9cc02dc97cfefd5d3d02",
+   "source_url": "file:///opt/data/deepdiver/mohave_findings.json",
+   "title": "Mohave County OpenBooks screens FY2024-26",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1536,
+   "doc_id": "ombudsman-supplemental-2026-11-11.md",
+   "record_hash": "c2192515b587e89f18fa6a7554a99247211dec078a5faa31d04988de4e842ef1",
+   "seq": 560,
+   "sha256": "25aeee56ffbeb43bb49d4320b2f96f3e3b5d24e5ca051db747552e777d644063",
+   "source_url": "https://alpha.creativecirclecdn.com/nmcwyw/files/20240125-173536-74fcc921000b6fff934797c474d38a46.zip~20220819.pdf",
+   "title": "Supplemental evidence letter to the Wyoming Public Records Ombudsman (pr.ombudsman@wyo.gov) - Aug 2022 EPD arrest record - sent 2026-11-11",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3376448,
+   "doc_id": "parks_2026-10-06_agenda.pdf",
+   "record_hash": "1f3dbed00e58c9c5a1f0d16109643fd7e3237aacc18c6bc55919fe7a63d650ee",
+   "seq": 561,
+   "sha256": "2641e6ce090c18ddbac60d01b38b830ea9097c874cc83b52fbe3841bcc218746",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4097&compileOutputType=1",
+   "title": "Parks and Community Events Commission \u2014 Agenda (Oct 6, 2026)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 7125589,
+   "doc_id": "parks_2026-10-06_packet.pdf",
+   "record_hash": "0c8f72c7e83c57baaa3e8cf4cb507948c3efd4f3c45e53091186cc4bbf4db210",
+   "seq": 562,
+   "sha256": "8f71c00aff09c2031badf83064a68c6f44e04d559507c0b51cf6a6295e9fd566",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4099&compileOutputType=1",
+   "title": "Parks and Community Events Commission \u2014 Packet (Oct 6, 2026)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1101,
+   "doc_id": "parks_and_community_events_commission_2026-12-01_document_4209.pdf",
+   "record_hash": "fe48eeafd90fd0d0ba227c747ecab4de8ad139b207257d93d107772e10db22ba",
+   "seq": 563,
+   "sha256": "51ebd09316ab45f2b8bcfb20c28800aaeee64984cbae6b9014baa2f10704497b",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4209&compileOutputType=1",
+   "title": "Parks and Community Events Commission \u2014 Document (Dec 01, 2026)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 6656300,
+   "doc_id": "parks_and_community_events_commission_2026-12-01_document_4211.pdf",
+   "record_hash": "5adcd10eef5e20ea29b8a1cf2c9a5b4d70fc8c392d92f2cdaca718a0e9278e34",
+   "seq": 564,
+   "sha256": "dfe42854117218d2e0d938c3e7fd223b5a7e27febb39208365b7af4f318470d0",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4211&compileOutputType=1",
+   "title": "Parks and Community Events Commission \u2014 Document (Dec 01, 2026)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3373092,
+   "doc_id": "planning_2026-10-07_agenda.pdf",
+   "record_hash": "43d74fafbd35e3496aaa1c254f3af9445d7dbc2225aae08c41a0137c0cd3c424",
+   "seq": 565,
+   "sha256": "b139d773f4a82dee518faaf128395812c5b6527d1f51deb26545d9e0d5eca59c",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4093&compileOutputType=1",
+   "title": "Planning Commission \u2014 Agenda (Oct 7, 2026)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 124640220,
+   "doc_id": "planning_2026-10-07_packet.pdf",
+   "record_hash": "f0a38dbe54cdb0f8038eafaddab91b4ae664e94064de4815de181285992beaa0",
+   "seq": 566,
+   "sha256": "35e71fa55ebf80b08871a032f88369af4ea023ddb58c348d8fdb2a401aeb6bed",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4095&compileOutputType=1",
+   "title": "Planning Commission \u2014 Packet (Oct 7, 2026)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3373887,
+   "doc_id": "planning_special_2026-09-30_agenda.pdf",
+   "record_hash": "3a85178b26da1929993e40d244e99417ef181f0fe53e8c6f40d36970c8faa3ce",
+   "seq": 567,
+   "sha256": "1db85e397535eb77bc6e75e62a1447033bbe73f3fd7978a3993ea4396e1fb687",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4065&compileOutputType=1",
+   "title": "Planning Commission Special Meeting \u2014 Agenda (Sep 30, 2026)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 61083144,
+   "doc_id": "planning_special_2026-09-30_packet.pdf",
+   "record_hash": "364ad154143f49f2ac3c042973ca302e35b175c74dbc0333dc958a9499ef4f69",
+   "seq": 568,
+   "sha256": "964e4fc4c6a913b8242ccbb2f142dd36a2d34d357ebce3ecde6bc07c3a974cc9",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4067&compileOutputType=1",
+   "title": "Planning Commission Special Meeting \u2014 Packet (Sep 30, 2026)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 20021304,
+   "doc_id": "publicarts_2026-10-13_packet.pdf",
+   "record_hash": "2a2934c0cecdc299071602a6915d51ae3c4cbd466d66eb73d89c870178429fde",
+   "seq": 569,
+   "sha256": "2320d81b5be58eebb8e57e5e9f908fbd9d920e38c0e44b049b48e01beeded0cf",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4131&compileOutputType=1",
+   "title": "Public Arts Commission \u2014 Packet (Oct 13, 2026)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 74117,
+   "doc_id": "reconciliation_2026.json",
+   "record_hash": "d9c56500c8651628154cfce32e2dbcc50ed66ab37ccfd6e8b2dd778c7415be57",
+   "seq": 570,
+   "sha256": "fb29e3bd6a1599bfe85f03e1c409559db73a3e56fc34c08e9c4a917145438fb0",
+   "source_url": "file:///opt/data/deepdiver/reconciliation_2026.json",
+   "title": "DEEPDIVER cross-ledger reconciliation FY2026",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 24918,
+   "doc_id": "reconciliation_2027.json",
+   "record_hash": "f183135cccaafe1ce518e263bd448fbceed216e5390f834d6139b7f886ab7332",
+   "seq": 571,
+   "sha256": "bcce74ceea6655b153cb1bd94f265fb52901f8d2f53a95720a1c8c5bd51884bb",
+   "source_url": "file:///opt/data/deepdiver/reconciliation_2027.json",
+   "title": "DEEPDIVER cross-ledger reconciliation FY2027",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 6824,
+   "doc_id": "regional-audit-corrected.md",
+   "record_hash": "d98ece059201b096fad4cdea1ba71be58a21fda7b96e2d09dbfeeeed1a313a14",
+   "seq": 572,
+   "sha256": "ef02940ec3713cfc73981ebe664a40e5001f605fd0708c3461e155876be4ed72",
+   "source_url": "file:///opt/data/deepdiver/regional-audit.md",
+   "title": "Mohave-Mojave-Coachella Regional Integrity Audit (corrected 2026-10-21: Mohave leads resolved benign)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 7045,
+   "doc_id": "regional-audit.md",
+   "record_hash": "b1575bea55c55caf79bcd95eb7f8274da9d29a39f6102b5596def74d6968cd9f",
+   "seq": 573,
+   "sha256": "06f1ef98feb26c65dc0ca70c7cf85cf21af804b238adfac9e3908bfd871e9bfa",
+   "source_url": "file:///opt/data/deepdiver/regional-audit.md",
+   "title": "Mohave-Mojave-Coachella Regional Integrity Audit (2026-10-21)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 37727,
+   "doc_id": "release-of-information-MRM-wydoc-2026-11-16.docx",
+   "record_hash": "75c7ca7e2b29b7cf52aa2e827f7ef6c8570702142a94975fa40eafe41644ae5b",
+   "seq": 574,
+   "sha256": "506384c6684c7671a3c3fd72e36984c56dec082b324ce158246f4c55aee45c60",
+   "source_url": "file:///opt/data/evident/foia/build_roi_wydoc.py",
+   "title": "Authorization for Release of Information \u2014 Ryan Robert Maggard \u2014 Wyoming DOC / Uinta County \u2014 2026-11-16 (signature-ready)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 16106,
+   "doc_id": "report.md",
+   "record_hash": "fc61a2b5017cc056e1aa6dcb5277ae98fa7a5d5ef84c19bf20db90600c7c81e2",
+   "seq": 575,
+   "sha256": "dedbeef836ed7ede1aba8b9619a2c49807a65274870c5a79654286feb482a6d6",
+   "source_url": "file:///opt/data/deepdiver/report.md",
+   "title": "DEEPDIVER audit report \u2014 Riverside County FY2027 (revised verdict)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 6171,
+   "doc_id": "restoration-application-s1029-servhost-15728390-DRAFT-2026-11-24.md",
+   "record_hash": "820edc4e37b961578e141fbeff02059a247caea36d6d30efda73eb6b68686340",
+   "seq": 576,
+   "sha256": "48495a10996e613b697b06efeff703cc7fa7031f653372e7b86aeea1c09a3af5",
+   "source_url": "file:///opt/data/evident/corpus/restoration-application-s1029-servhost-15728390-DRAFT-2026-11-24.md",
+   "title": "DRAFT s.1029 court application for restoration \u2014 SERV.HOST GROUP LTD (15728390), desk-prepared 2026-11-24",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 6754,
+   "doc_id": "restoration-application-s1029-techoff-16090235-DRAFT-2026-11-24.md",
+   "record_hash": "9f0df688cc3f3d4cfdff553593a42c7021c1f960b4c7e2bae8f7c47695dfc09f",
+   "seq": 577,
+   "sha256": "87369a17b9dc3c3635831c0d00a4870bdc0943a546bb5648b42ce8687d42c554",
+   "source_url": "file:///opt/data/evident/corpus/restoration-application-s1029-techoff-16090235-DRAFT-2026-11-24.md",
+   "title": "DRAFT s.1029 court application for restoration \u2014 TECHOFF SRV LIMITED (16090235), desk-prepared 2026-11-24",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 11571,
+   "doc_id": "riverside-referral-confirmation-2000643509.html",
+   "record_hash": "d59e5b97a478d60e842fc3dbaf0d8cc56ca3583148ce99392a3aa2cdffe0a7c9",
+   "seq": 578,
+   "sha256": "48314fffe22b7c50b9e3509f4277a47170dbe3cba025955803f9068f58a92bee",
+   "source_url": "https://report.syntrio.com/fpp/index.php",
+   "title": "Mitratech Ethics Hotline server confirmation - Case Number 2000643509 (raw response HTML)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2534,
+   "doc_id": "riverside-referral-confirmation-2000646071.html",
+   "record_hash": "8816fd9d0147c1aa8c8c54a2cc07daa2e0c794259c5a9d2a087e9b35b656f5a1",
+   "seq": 579,
+   "sha256": "42b0520ba95346ea0640ffd7438b4af797e2ad489da721b7b67e29233c26b526",
+   "source_url": "https://report.syntrio.com/fpp/index.php",
+   "title": "Mitratech Ethics Hotline server confirmation - Case Number 2000646071 (duplicate re-file 2026-10-30, raw response HTML)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3348,
+   "doc_id": "riverside-referral-filed-amended-2026-10-30.md",
+   "record_hash": "e727fef8b052eb3d6415e24fc0ce881394a3a6cf465144e479ec99c2ef59e342",
+   "seq": 580,
+   "sha256": "6b45a5460ae0f32b2041566d0f7efb9d30c0deb012efec378b59827df0ecc364",
+   "source_url": "file:///opt/data/evident/corpus/riverside-referral-filed-amended-2026-10-30.md",
+   "title": "Riverside referral record AMENDED 2026-10-30 to document the duplicate filing (Case 2000646071) alongside the authoritative Case 2000643509",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2263,
+   "doc_id": "riverside-referral-filed.md",
+   "record_hash": "832cdfb1e0b016d7ade4ac5847cda5ae6df41bf035b5ab4ceb0ebe69f0d426cc",
+   "seq": 581,
+   "sha256": "2aa63e4137c5f9581d3419b86db23b6bfecde6510a8a9d2859be0d59f682e53f",
+   "source_url": "https://www.lighthouse-services.com/rivco (Mitratech Ethics Hotline, case 2000643509)",
+   "title": "Riverside publication-integrity referral FILED - Case 2000643509, PIN EV707506 (2026-10-24 05:51 ET)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 3677,
+   "doc_id": "riverside-referral-ready.md",
+   "record_hash": "5fe9afc2691f6023ef157fe07f02566a7cd18d50d20688a2747a25ce6f9f7289",
+   "seq": 582,
+   "sha256": "8ff4bbe9ec41380c2c93259e846828a4037cfa813aff9422bfeba42f1defb8fb",
+   "source_url": "https://auditorcontroller.org",
+   "title": "Riverside Auditor-Controller publication-integrity referral (staged, $207M/yr verified double-posting)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 2523,
+   "doc_id": "servhost-ripe-network-footprint-2026-11-12.md",
+   "record_hash": "7df315551dd2c2ce72840a77cb118447a9ef4c3ddab6ea2dd5200ed507d187a1",
+   "seq": 583,
+   "sha256": "a7ea2466e70ccf0b31b4c2b585d0b2265e6f303ae47c74c5cb5e1c96094c1a1b",
+   "source_url": "https://stat.ripe.net/data/as-overview/data.json?resource=AS207957",
+   "title": "SERV.HOST GROUP LTD \u2014 RIPE network footprint (AS207957, 263 announced prefixes)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 1101,
+   "doc_id": "special_study_session_3_00_and_special_city_council_meeting__2026-11-10_document_4133.pdf",
+   "record_hash": "d5d017cfa41e40652f8a889f4728ba29c0bfaaac4a578fdf9bf773fb7e98208d",
+   "seq": 584,
+   "sha256": "51ebd09316ab45f2b8bcfb20c28800aaeee64984cbae6b9014baa2f10704497b",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4133&compileOutputType=1",
+   "title": "Special Study Session 3:00 and Special City Council Meeting 5:30 PM \u2014 Document (Nov 10, 2026)",
+   "witnessed_at": "2026-12-03T19:43:08Z"
+  },
+  {
+   "bytes": 345835137,
+   "doc_id": "special_study_session_3_00_and_special_city_council_meeting__2026-11-10_document_4135.pdf",
+   "record_hash": "f3687d11b31884679bcfe2e1258ba9ddd36a482ec64c5528679c31c8c6ae61c2",
+   "seq": 585,
+   "sha256": "f80f35187a70033e59e4a13441451093b4667de096b2f905c1d55dd7f4811e2f",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4135&compileOutputType=1",
+   "title": "Special Study Session 3:00 and Special City Council Meeting 5:30 PM \u2014 Document (Nov 10, 2026)",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 1101,
+   "doc_id": "study_session_regular_council_meeting_2026-10-28_document_3709.pdf",
+   "record_hash": "d392b8e89697bffecc91ae88d59488ee3e96f753692bca2c750640767bb357a3",
+   "seq": 586,
+   "sha256": "51ebd09316ab45f2b8bcfb20c28800aaeee64984cbae6b9014baa2f10704497b",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=3709&compileOutputType=1",
+   "title": "Study Session & Regular Council Meeting \u2014 Document (Oct 28, 2026)",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 97172075,
+   "doc_id": "study_session_regular_council_meeting_2026-10-28_document_3711.pdf",
+   "record_hash": "de3675c32037efd29efba424bc725dfb6d16d6a329e6b1304454a34a71c9ec0e",
+   "seq": 587,
+   "sha256": "ad888e25c4bf5bc50d682cd2a198ea1cc28d0cd0ae879f52d01c809f9f723e10",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=3711&compileOutputType=1",
+   "title": "Study Session & Regular Council Meeting \u2014 Document (Oct 28, 2026)",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 702,
+   "doc_id": "uinta-county-followup-2026-11-08.md",
+   "record_hash": "f5981a19c46859e803e0deadbeb0b8417bfea9133a5c068c720b9bc87a75f761",
+   "seq": 588,
+   "sha256": "6c850a40bd34ccd0b55078ba4f93283ad849ddadda6774544849b67631bacf30",
+   "source_url": "https://uintacountywy.gov/847/Public-Records-Requests",
+   "title": "Uinta County follow-up on the 2026-10-04 records request \u2014 Ryan Robert Maggard \u2014 2026-11-08",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 677,
+   "doc_id": "uinta-form-send-receipt-2026-11-08.json",
+   "record_hash": "723a6b72af966cb3d3dd74823e552c6bfe5293d5bd896e5c6970cae6542e0a4a",
+   "seq": 589,
+   "sha256": "cbf93c5ac53127732b0aa633335ead4c4240d7ca03d6a81422c83ad6a8c2bf30",
+   "source_url": "https://uintacountywy.gov/847/Public-Records-Requests",
+   "title": "Send receipt - completed Uinta County form to designated records person amhutchinson@uintacounty.com 2026-11-08",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 3465,
+   "doc_id": "uinta_form_COMPLETED_2026-11-08.pdf",
+   "record_hash": "7986f9bf9b12679b509525552f72e2ccd3acd9a003a6ace74fbc2da6233c663c",
+   "seq": 590,
+   "sha256": "a506a2c58865b4e9d97f4af07f6566217e554bffcc96490e9c384a9d9a043377",
+   "source_url": "https://www.uintacountywy.gov/DocumentCenter/View/6437/Public-Information-Request-Form",
+   "title": "Uinta County Public Record Request form COMPLETED and sent 2026-11-08 (Maggard)",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 45678,
+   "doc_id": "uinta_public_information_request_form.pdf",
+   "record_hash": "241dd77e958fd72a6c117d8241f4302266abbc0c99bc6d211a9026c72b638aba",
+   "seq": 591,
+   "sha256": "b4a56ac76e563351571072378e75516af31361710d9333cae10923b3e5cbb964",
+   "source_url": "https://www.uintacountywy.gov/DocumentCenter/View/6437/Public-Information-Request-Form",
+   "title": "Uinta County Government Public Information Request Form (official county form, obtained 2026-11-08)",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 1446,
+   "doc_id": "wydoc-roi-cover-note-2026-11-16.md",
+   "record_hash": "5e1abe4c804eefd783d4375b232617f4c134e1ee94cab934c1b9e8a4730e4698",
+   "seq": 592,
+   "sha256": "a3855ba08dbf1163d49b8336a398263cc6faa36acc8d59552ab91a110b13f914",
+   "source_url": "file:///opt/data/evident/corpus/wydoc-roi-cover-note-2026-11-16.md",
+   "title": "WYDOC Release of Information \u2014 signature-ready package \u2014 2026-11-16",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 2034,
+   "doc_id": "wyoming-dci-ag-response-2026-11-17.md",
+   "record_hash": "804b6092e3dabceaace483750a5f3287912be4b2a73e626a31ff946ab042f56f",
+   "seq": 593,
+   "sha256": "d42bd98cf028ba4addcc121dbc2cc3b80e8cab5ed20826e3292cb1561adc5c8d",
+   "source_url": "https://wyomingdci.wyo.gov/dci-homepage",
+   "title": "Wyoming DCI / AG Public Records response \u2014 no responsive records \u2014 Ryan Robert Maggard \u2014 2026-11-17",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 4099,
+   "doc_id": "wyoming-escalation-record-v2.md",
+   "record_hash": "024bcb96cd49a190f3d1ed9e2caa3dd81b7ebef6d5a70138ab0fd74b82296e7f",
+   "seq": 594,
+   "sha256": "9e74e4b78adc5b87a3eb80dbfb89d42afcf92d46c573e1997598be1168d181c1",
+   "source_url": "https://wyomingdci.wyo.gov/dci-homepage",
+   "title": "Wyoming PRA escalation record v2 - statutory clock per W.S. 16-4-202 (acknowledge 7 business days, produce 30 calendar days); supersedes v1 10-day figure",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 2465,
+   "doc_id": "wyoming-escalation-record-v3-2026-11-16.md",
+   "record_hash": "be04a9b75209f4e87fdab086b3dfa092de26b41c2d13dc58bf2858799f1decf6",
+   "seq": 595,
+   "sha256": "8be02e4769394c208f06f61a0dc15a8932b3ad4d75856dac733d3993d9d1d2f9",
+   "source_url": "file:///opt/data/evident/corpus/wyoming-escalation-record-v3-2026-11-16.md",
+   "title": "Wyoming PRA escalation record v3 \u2014 Ryan Robert Maggard \u2014 2026-11-16",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 2384,
+   "doc_id": "wyoming-escalation-record.md",
+   "record_hash": "db4fd02c997d3fe0dd0da0e9d5a7633ca3fa6539acb26f0b4a25050d9358b738",
+   "seq": 596,
+   "sha256": "c2e6692f59bbf134c1a6d795a6e36daf62077becd2a95c5ded1e0d3bbe877a68",
+   "source_url": "file:///opt/data/evident/foia/wyoming-demands-2026-11-08.json",
+   "title": "Wyoming PRA non-compliance escalation record - Ryan Robert Maggard demands 2026-11-08",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 2150,
+   "doc_id": "wyoming-ombudsman-ack-2026-11-09.md",
+   "record_hash": "f9b50c505a22e7d911704e3661080916142c8472f81c41c5d11214288c751165",
+   "seq": 597,
+   "sha256": "9b8d1b06bc4521fbea5b699de9a79b80bac4d80ec8d14abcd811af155d90e5a9",
+   "source_url": "https://governor.wyo.gov/contact/public-records-ombudsman",
+   "title": "Wyoming Public Records Ombudsman acknowledgement of good-cause complaint \u2014 Darlena Potter \u2014 2026-11-09",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 980,
+   "doc_id": "wyoming-ombudsman-complaint-2026-11-08.md",
+   "record_hash": "18464e5f6b6d41fc5f2f2831b1be96629ee791bbffb1178300b9322b9de4b0ab",
+   "seq": 598,
+   "sha256": "cffa3ddbcd7239bd7024a7f50344e3b197170e6d7efb02d120272d6532543bc6",
+   "source_url": "https://governor.wyo.gov/contact/public-records-ombudsman",
+   "title": "Wyoming Public Records Ombudsman complaint for determination of good cause \u2014 W.S. \u00a7 16-4-202(c)(v) \u2014 Uinta County Clerk's Office \u2014 2026-11-08",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 5795,
+   "doc_id": "wyoming-ombudsman-uinta-check-2026-11-24.md",
+   "record_hash": "262de6d4df8c9b8b93d4ded2b41b7bfa85980229e32e446acd88544f9634c926",
+   "seq": 599,
+   "sha256": "1c1d7121a878baeee2c43ccf585b087105dc6e836b440b3ebf4590e910e0bae6",
+   "source_url": "https://uintacountywy.gov/847/Public-Records-Requests",
+   "title": "Wyoming ombudsman + Uinta follow-up check \u2014 desk inbox review \u2014 2026-11-24",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 2311,
+   "doc_id": "wyoming-pra-rung1-dci-2026-11-16.md",
+   "record_hash": "f80780407ee839de60e85d8dd3191639f4711c3b8f785455f6d3a1dde078da08",
+   "seq": 600,
+   "sha256": "2943122797651e5ed0996fdd32d9ad787f3e5c6069bc58279a4567464fa55919",
+   "source_url": "file:///opt/data/evident/foia/send_wy_rung1.py",
+   "title": "Wyoming PRA rung-1 follow-up \u2014 Wyoming DCI \u2014 Ryan Robert Maggard \u2014 2026-11-16",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 4260,
+   "doc_id": "wyoming-pra-rung1-uinta-2026-11-16.md",
+   "record_hash": "8329ec3f70cd8a98cccac8c78c5028f92a83734a9612f9063eb9f3187ab87888",
+   "seq": 601,
+   "sha256": "20798bb5d3d6ac90a3e51e9f10a2c3b8c4ac03422e214d1fa7d62117c98ad704",
+   "source_url": "file:///opt/data/evident/foia/send_wy_rung1.py",
+   "title": "Wyoming PRA rung-1 follow-up \u2014 Uinta County (Clerk + Sheriff) \u2014 Ryan Robert Maggard \u2014 2026-11-16",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 491,
+   "doc_id": "wyoming-public-records-demand-2026-11-08-01.md",
+   "record_hash": "6d324ca30739dd9bd39609d671409d34c854eed4b8cbc0a6626487805c2cab5c",
+   "seq": 602,
+   "sha256": "6ce371ff56e0206bc015fc1b880e47553456ca3536cce39953293f4aaf655b19",
+   "source_url": "https://wyomingdci.wyo.gov/dci-homepage",
+   "title": "Wyoming Public Records Act request \u2014 Ryan Robert Maggard (DOB 2004-05-27) \u2014 Uinta County records",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 490,
+   "doc_id": "wyoming-public-records-demand-2026-11-08-02.md",
+   "record_hash": "13691932061b7d409ee842845c36bacdf14c03b1c0d135c6f6cfab77d767e0ec",
+   "seq": 603,
+   "sha256": "1c84ee74278558ad1fe4face0aa32903d5ac0acd36e904d8b817e3fbba3376d0",
+   "source_url": "https://wyomingdci.wyo.gov/dci-homepage",
+   "title": "Wyoming Public Records Act request \u2014 Ryan Robert Maggard (DOB 2004-05-27) \u2014 Uinta County records",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 487,
+   "doc_id": "wyoming-public-records-demand-2026-11-08-03.md",
+   "record_hash": "085e3f5a802bcf87756041353c6b83f6f17de6133a65e4a1b165b6a7a02511da",
+   "seq": 604,
+   "sha256": "db6a9e8c6593984b6a70a758caede8a16c6bf8b9b64c291c1d4d1a30bea3a842",
+   "source_url": "https://wyomingdci.wyo.gov/dci-homepage",
+   "title": "Wyoming Public Records Act request \u2014 Ryan Robert Maggard (DOB 2004-05-27) \u2014 Uinta County records",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 487,
+   "doc_id": "wyoming-public-records-demand-2026-11-08-04.md",
+   "record_hash": "c2024a750c6284c73793befcd98ec91f3abb6c49d16b0bfdf8d213f01e01de5f",
+   "seq": 605,
+   "sha256": "fc570574f4a520d005bb9171e0850a8b126945124d37e28be401fa6fa9c40bb5",
+   "source_url": "https://wyomingdci.wyo.gov/dci-homepage",
+   "title": "Wyoming Public Records Act request \u2014 Ryan Robert Maggard (DOB 2004-05-27) \u2014 Uinta County records",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 496,
+   "doc_id": "wyoming-public-records-demand-2026-11-08-05.md",
+   "record_hash": "7456971d5db9cab4393698507d836f2e8e6a2b0e1c761b09b31f043632582e79",
+   "seq": 606,
+   "sha256": "18f303dfa72f883bdbaed7da9699fb7547ab458945ef4f991856c815b54be582",
+   "source_url": "https://wyomingdci.wyo.gov/dci-homepage",
+   "title": "Wyoming Public Records Act request \u2014 Ryan Robert Maggard (DOB 2004-05-27) \u2014 WDOC custody and medical records",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 485,
+   "doc_id": "wyoming-public-records-demand-2026-11-08-06.md",
+   "record_hash": "f72019fde71f8eb5f3a296257e096e7b472ab6f5c15e3025ab3daa6099ff8db0",
+   "seq": 607,
+   "sha256": "5d3c96447a08f51f17c2902452b1c0b0b7b505d6d8746ce3f331cd2cb3e6a39c",
+   "source_url": "https://wyomingdci.wyo.gov/dci-homepage",
+   "title": "Wyoming Public Records Act request \u2014 Ryan Robert Maggard (DOB 2004-05-27) \u2014 DCI investigations",
+   "witnessed_at": "2026-12-03T19:43:09Z"
+  },
+  {
+   "bytes": 2216,
+   "doc_id": "LEDGER_CORRECTION_2026-12-03-seq309.md",
+   "record_hash": "061586410dd2e6601a4365031ecbe76d18444285320f9f5ebf4ca7f79be87be7",
+   "seq": 608,
+   "sha256": "8b584f75c78297ca68987496be4a20ba59291b1101201435c4c0e7ffd4d0fdd2",
+   "source_url": "local://correction/2026-12-03-seq309",
+   "title": "Ledger correction - seq 309 body unrecoverable",
+   "witnessed_at": "2026-12-03T19:47:22Z"
+  },
+  {
+   "bytes": 2719,
+   "doc_id": "SHERIFF_ROUTING_REPLY_2026-12-03.md",
+   "record_hash": "c2f3ad3e6d03235338489db72dcf168ab8ff1da234df261984c5b0c078e6b09a",
+   "seq": 609,
+   "sha256": "a7bb45b3398b59aba5b26bf0330e0a7039dcbb35b3958527a9795d7171dd20fe",
+   "source_url": "local",
+   "title": "Sheriff Kopp reply (17:58Z): EPD holds incident reports, Circuit Court holds records, all other requests route through County Clerk; no production, no production date",
+   "witnessed_at": "2026-12-03T23:18:50Z"
+  },
+  {
+   "bytes": 16078,
+   "doc_id": "SHERIFF_REPLY_RAW_2026-12-03.json",
+   "record_hash": "e12b359e795727173b0866499d7b30aa56c46ea4f3656eb45f3ae5d6a01a7278",
+   "seq": 610,
+   "sha256": "2bf8375377d456de34395c6feb99c61008b974d926417632389b8264a296854d",
+   "source_url": "local",
+   "title": "Raw message JSON of Sheriff Kopp reply - message-id, auth results, headers, body",
+   "witnessed_at": "2026-12-03T23:18:50Z"
+  },
+  {
+   "bytes": 2026,
+   "doc_id": "SHERIFF_ROUTING_REPLY_LETTER_2026-12-03.md",
+   "record_hash": "6d546c0b127d2aa761f9f19d1f52910b205ca4225cc022992edc34b4c0dd3efa",
+   "seq": 611,
+   "sha256": "8326ba6f02a127e1366a06bb47a6b3c498cf943315217b82f87f6b3513a074bc",
+   "source_url": "local",
+   "title": "Reply to Sheriff Kopp: receipt, EPD report number, Circuit Court case number, production date, custody status",
+   "witnessed_at": "2026-12-03T23:18:50Z"
+  },
+  {
+   "bytes": 2862,
+   "doc_id": "CLERK_ROUTED_DEMAND_2026-12-03.md",
+   "record_hash": "b12c93a5852af2da81af87f34c7a29d2e02abc5872f5428673e688ba96078c80",
+   "seq": 612,
+   "sha256": "ac52bd489a3e281dfd1722a81b017f12e5f49ac69d3dedb6ef1fa1fd7e3441d2",
+   "source_url": "local",
+   "title": "Routed demand to Uinta County Clerk: EPD incident reports, Circuit Court records, custody/detention records per Sheriff's routing instruction",
+   "witnessed_at": "2026-12-03T23:18:50Z"
+  },
+  {
+   "bytes": 1736,
+   "doc_id": "RELEASE_WATCH_ARMED_2026-12-03.md",
+   "record_hash": "5056e81d403789990acec53398a7c47d83f0dba6183161dc885a550eec16db59",
+   "seq": 613,
+   "sha256": "65751b080909eaba14116e871df885b2d3f2cfbad238bdd365dbea1778e511a3",
+   "source_url": "local",
+   "title": "Release watch armed: cron 2c43bd60ea41 every 10m - roster line for #200225 + new case-related inbound mail; silent unless changed",
+   "witnessed_at": "2026-12-03T23:27:44Z"
+  },
+  {
+   "bytes": 4945,
+   "doc_id": "ryan_release_watch.py",
+   "record_hash": "376d735a55d2653639698eb274582847896efbc59a8cd1be3f5ab0913b8c1757",
+   "seq": 614,
+   "sha256": "dfbb0b5d3073f923adada1435a7fb799e398f69b031eee50957da772c1eef989",
+   "source_url": "local",
+   "title": "Release watch script source (read-only roster + inbox change detector; silent unless changed)",
+   "witnessed_at": "2026-12-03T23:27:44Z"
+  },
+  {
+   "bytes": 1101,
+   "doc_id": "regular_city_council_meeting_2026-12-09_document_3717.pdf",
+   "record_hash": "e5942324c796f275a709fc3fc748d01ab7be67b1922c0f9b178a5844bb0284b4",
+   "seq": 615,
+   "sha256": "51ebd09316ab45f2b8bcfb20c28800aaeee64984cbae6b9014baa2f10704497b",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=3717&compileOutputType=1",
+   "title": "Regular City Council Meeting \u2014 Document (Dec 09, 2026)",
+   "witnessed_at": "2026-12-04T06:39:41Z"
+  },
+  {
+   "bytes": 34558097,
+   "doc_id": "regular_city_council_meeting_2026-12-09_document_3719.pdf",
+   "record_hash": "baabe9f72d2a0eeb9fae1a225f90699cd37886df16a120b4df8b19c1c7319a36",
+   "seq": 616,
+   "sha256": "3a10526a6748af7454af09fa9aa513d56bd1f725454736737ae5f6215ca1db39",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=3719&compileOutputType=1",
+   "title": "Regular City Council Meeting \u2014 Document (Dec 09, 2026)",
+   "witnessed_at": "2026-12-04T06:39:41Z"
+  },
+  {
+   "bytes": 1101,
+   "doc_id": "special_city_council_meeting_2026-12-09_document_4221.pdf",
+   "record_hash": "708e14352856aeec7e9ef418e7f51e1543447c8a24f637546d4863929a750263",
+   "seq": 617,
+   "sha256": "51ebd09316ab45f2b8bcfb20c28800aaeee64984cbae6b9014baa2f10704497b",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4221&compileOutputType=1",
+   "title": "Special City Council Meeting \u2014 Document (Dec 09, 2026)",
+   "witnessed_at": "2026-12-04T06:39:41Z"
+  },
+  {
+   "bytes": 8659739,
+   "doc_id": "special_city_council_meeting_2026-12-09_document_4223.pdf",
+   "record_hash": "7512d7de79ac8b5a6a166287a9f55aa08b5408c96f238ad4c38b5ba849ac89f0",
+   "seq": 618,
+   "sha256": "7e0e5d2251feff5034418d2a2e54c56900b1b65a6816786b4f53106da801ee6b",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4223&compileOutputType=1",
+   "title": "Special City Council Meeting \u2014 Document (Dec 09, 2026)",
+   "witnessed_at": "2026-12-04T06:39:41Z"
+  },
+  {
+   "bytes": 1101,
+   "doc_id": "public_arts_commission_2026-12-08_document_4213.pdf",
+   "record_hash": "801ae0e2fae5ca0ee982d80810ff5d65df6dc4cd9f175879ef337a399a063d05",
+   "seq": 619,
+   "sha256": "51ebd09316ab45f2b8bcfb20c28800aaeee64984cbae6b9014baa2f10704497b",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4213&compileOutputType=1",
+   "title": "Public Arts Commission \u2014 Document (Dec 08, 2026)",
+   "witnessed_at": "2026-12-05T06:41:36Z"
+  },
+  {
+   "bytes": 10386929,
+   "doc_id": "public_arts_commission_2026-12-08_document_4215.pdf",
+   "record_hash": "67b45eabef3c9343838efe75c6ac13ecf53093fe90b1a0eafd44e99b9bae9b69",
+   "seq": 620,
+   "sha256": "5d9e007f0260d96c9d2c89b51bb0ff9f8ef63b063596b27af9705d20faaa6a3f",
+   "source_url": "https://cathedralcity.primegov.com/Public/CompiledDocument?meetingTemplateId=4215&compileOutputType=1",
+   "title": "Public Arts Commission \u2014 Document (Dec 08, 2026)",
+   "witnessed_at": "2026-12-05T06:41:37Z"
+  }
+ ],
+ "escalations": [
+  {
+   "cost": 0.0,
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_filed": "2026-11-10",
+   "id": 1,
+   "instrument_type": "agency_objection",
+   "opposing_response": "Acknowledged 2026-11-10 00:21; substantive reply 2026-11-09.",
+   "reference_number": "COH2370479X",
+   "request_id": "REQ-CH-TECHOFF-01",
+   "status": "filed; forwarded to the relevant department (10 working days)",
+   "target": "Companies House \u2014 Dissolution Section"
+  },
+  {
+   "cost": 0.0,
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_filed": "2026-11-10",
+   "id": 2,
+   "instrument_type": "agency_objection",
+   "opposing_response": "Acknowledged 2026-11-10 09:15; substantive reply 2026-11-10 10:09.",
+   "reference_number": "COH2433793X",
+   "request_id": "REQ-CH-SERVHOST-01",
+   "status": "filed; forwarded to the relevant department (10 working days)",
+   "target": "Companies House \u2014 Dissolution Section"
+  },
+  {
+   "cost": 0.0,
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_filed": "2026-11-08",
+   "id": 3,
+   "instrument_type": "ombudsman_complaint",
+   "opposing_response": "Darlena Potter: \"I have received your records complaint\u2026 follow up with you this week.\" (2026-11-09)",
+   "reference_number": "W.S. \u00a7 16-4-202(c)(v) complaint",
+   "request_id": "REQ-UINTA-01",
+   "status": "accepted; under review",
+   "target": "Wyoming Public Records Ombudsman"
+  },
+  {
+   "cost": 0.0,
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_filed": "",
+   "id": 4,
+   "instrument_type": "petition",
+   "opposing_response": "",
+   "reference_number": "W.S. \u00a7 16-4-202(c)(v) good-cause petition",
+   "request_id": "REQ-UINTA-01",
+   "status": "prepared \u2014 not filed (awaiting the Ombudsman)",
+   "target": "Wyoming District Court, Laramie County"
+  },
+  {
+   "cost": 0.0,
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_filed": "",
+   "id": 5,
+   "instrument_type": "tip_submission",
+   "opposing_response": "",
+   "reference_number": "up to $10,000,000 (Media Land / ML.Cloud)",
+   "request_id": null,
+   "status": "package prepared; submission reserved to the principal (OPSEC)",
+   "target": "U.S. Department of State \u2014 Rewards for Justice"
+  },
+  {
+   "cost": 0.0,
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_filed": "2026-11-10",
+   "id": 6,
+   "instrument_type": "court_filing",
+   "opposing_response": "",
+   "reference_number": "command injection \u2014 pull_request_target",
+   "request_id": null,
+   "status": "disclosed; awaiting response",
+   "target": "chemosim-lab/ProLIF maintainers"
+  },
+  {
+   "cost": 0.0,
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_filed": "2026-11-10",
+   "id": 7,
+   "instrument_type": "court_filing",
+   "opposing_response": "",
+   "reference_number": "command injection \u2014 workflow_run, contents: write",
+   "request_id": null,
+   "status": "disclosed; awaiting response",
+   "target": "TUMFTM/PointCloudCrafter maintainers"
+  },
+  {
+   "cost": 0.0,
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_filed": "2026-11-10",
+   "id": 8,
+   "instrument_type": "court_filing",
+   "opposing_response": "",
+   "reference_number": "command injection \u2014 pull_request, contents: write",
+   "request_id": null,
+   "status": "disclosed; awaiting response",
+   "target": "INESCTEC/yake maintainers"
+  },
+  {
+   "cost": 0.0,
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_filed": "2026-11-08",
+   "id": 9,
+   "instrument_type": "other",
+   "opposing_response": "",
+   "reference_number": "intake 2026-11-08",
+   "request_id": "REQ-UINTA-01",
+   "status": "intake filed",
+   "target": "ACLU of Wyoming"
+  },
+  {
+   "cost": 0.0,
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_filed": "2026-11-08",
+   "id": 10,
+   "instrument_type": "other",
+   "opposing_response": "",
+   "reference_number": "attorney outreach 2026-11-08",
+   "request_id": "REQ-UINTA-01",
+   "status": "outreach sent",
+   "target": "Wyoming private counsel"
+  },
+  {
+   "cost": 0.0,
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_filed": "2026-11-08",
+   "id": 11,
+   "instrument_type": "other",
+   "opposing_response": "",
+   "reference_number": "media outreach 2026-11-08",
+   "request_id": null,
+   "status": "outreach sent",
+   "target": "Media"
+  },
+  {
+   "cost": 0.0,
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_filed": "2026-10-19",
+   "id": 12,
+   "instrument_type": "other",
+   "opposing_response": "Meagan Moscato reply 2026-11-10 14:50.",
+   "reference_number": "fiscal sponsorship application 2026-10-19",
+   "request_id": "REQ-HCB-01",
+   "status": "in review; further call requested 2026-11-10",
+   "target": "The Hack Foundation (HCB)"
+  }
+ ],
+ "meta": [
+  {
+   "key": "built_at",
+   "value": "2026-11-15T02:39:36Z"
+  },
+  {
+   "key": "ledger_records",
+   "value": "172"
+  }
+ ],
+ "outcomes": [
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "description": "Statutory period expired with no production; escalated to the Ombudsman on 2026-11-08.",
+   "id": 1,
+   "linked_breach_id": 1,
+   "outcome_date": "2026-11-03",
+   "outcome_type": "no_response",
+   "request_id": "REQ-UINTA-01"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "description": "Ombudsman accepted the good-cause complaint; review under way.",
+   "id": 2,
+   "linked_breach_id": 1,
+   "outcome_date": "2026-11-09",
+   "outcome_type": "other",
+   "request_id": "REQ-UINTA-01"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "description": "Request moved to the NextRequest portal; no tracking number or fee-waiver confirmation yet.",
+   "id": 3,
+   "linked_breach_id": 3,
+   "outcome_date": "2026-11-10",
+   "outcome_type": "partial_production",
+   "request_id": "REQ-WYDOC-01"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "description": "Objection on file; Companies House forwarded the enquiry to the relevant department (response within 10 working days).",
+   "id": 4,
+   "linked_breach_id": null,
+   "outcome_date": "2026-11-10",
+   "outcome_type": "other",
+   "request_id": "REQ-CH-TECHOFF-01"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "description": "Objection on file; Companies House forwarded the enquiry to the relevant department (response within 10 working days).",
+   "id": 5,
+   "linked_breach_id": null,
+   "outcome_date": "2026-11-10",
+   "outcome_type": "other",
+   "request_id": "REQ-CH-SERVHOST-01"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "description": "HCB requested a further phone call before proceeding; slots proposed for 11-13 Nov.",
+   "id": 6,
+   "linked_breach_id": null,
+   "outcome_date": "2026-11-10",
+   "outcome_type": "other",
+   "request_id": "REQ-HCB-01"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "description": "City replied; scope of production to be confirmed.",
+   "id": 7,
+   "linked_breach_id": 4,
+   "outcome_date": "2026-11-03",
+   "outcome_type": "partial_production",
+   "request_id": "REQ-BULLHEAD-01"
+  },
+  {
+   "created_at": "2026-11-15T02:39:36Z",
+   "description": "PrimeGov witness poller captured two further city documents (Finance Advisory Committee, 16 Nov 2026).",
+   "id": 8,
+   "linked_breach_id": null,
+   "outcome_date": "2026-11-10",
+   "outcome_type": "full_production",
+   "request_id": "REQ-CATHEDRAL-01"
+  }
+ ],
+ "requests": [
+  {
+   "actual_response_date": "2026-11-03",
+   "agency": "City of Bullhead City, Arizona",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_submitted": "2026-10-21",
+   "days_overdue": 0,
+   "delivery_method": "email (agentmail)",
+   "id": 1,
+   "jurisdiction": "Arizona, USA",
+   "notes": "Reply received 2026-11-03 from Kamie Lee Baker (kbaker@bullheadcityaz.gov).",
+   "records_sought": "Fatal pursuit/collision records of 9 Oct 2026; internal affairs findings; body-cam footage.",
+   "request_doc_hash": "sha256:ledger-seq-160",
+   "request_id": "REQ-BULLHEAD-01",
+   "response_deadline": "2026-11-20",
+   "statute": "A.R.S. \u00a7 39-121 et seq."
+  },
+  {
+   "actual_response_date": "",
+   "agency": "City of Indio, California",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_submitted": "2026-11-10",
+   "days_overdue": null,
+   "delivery_method": "email (agentmail)",
+   "id": 2,
+   "jurisdiction": "California, USA",
+   "notes": "LOI chase sent 2026-11-10.",
+   "records_sought": "Letter of intent for the Cities Deliver records-integrity pilot.",
+   "request_doc_hash": "sha256:ledger-seq-161-adjacent",
+   "request_id": "REQ-INDIO-01",
+   "response_deadline": "",
+   "statute": "Cal. Gov. Code \u00a7 6250 et seq."
+  },
+  {
+   "actual_response_date": "",
+   "agency": "City of Desert Hot Springs, California",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_submitted": "2026-10-17",
+   "days_overdue": null,
+   "delivery_method": "email (agentmail)",
+   "id": 3,
+   "jurisdiction": "California, USA",
+   "notes": "Original LOI request; fallback city.",
+   "records_sought": "Letter of intent for the Cities Deliver records-integrity pilot.",
+   "request_doc_hash": "sha256:ledger-seq-161-adjacent",
+   "request_id": "REQ-DHS-01",
+   "response_deadline": "",
+   "statute": "Cal. Gov. Code \u00a7 6250 et seq."
+  },
+  {
+   "actual_response_date": "",
+   "agency": "City of Cathedral City, California",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_submitted": "2026-10-21",
+   "days_overdue": null,
+   "delivery_method": "email (agentmail) + PrimeGov poller",
+   "id": 4,
+   "jurisdiction": "California, USA",
+   "notes": "Lead city. PrimeGov witness poller live (12h); 2 new documents 2026-11-10.",
+   "records_sought": "Letter of intent; council agendas and packets (witnessed via PrimeGov).",
+   "request_doc_hash": "sha256:ledger-seq-169-170",
+   "request_id": "REQ-CATHEDRAL-01",
+   "response_deadline": "",
+   "statute": "Cal. Gov. Code \u00a7 6250 et seq."
+  },
+  {
+   "actual_response_date": "",
+   "agency": "Mohave County, Arizona",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_submitted": "2026-10-20",
+   "days_overdue": null,
+   "delivery_method": "email (agentmail)",
+   "id": 5,
+   "jurisdiction": "Arizona, USA",
+   "notes": null,
+   "records_sought": "Regional audit records (lead-resolution).",
+   "request_doc_hash": "sha256:ledger-seq-16-17",
+   "request_id": "REQ-MOHAVE-01",
+   "response_deadline": "",
+   "statute": "A.R.S. \u00a7 39-121 et seq."
+  },
+  {
+   "actual_response_date": "",
+   "agency": "Clark County, Nevada",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_submitted": "2026-10-20",
+   "days_overdue": null,
+   "delivery_method": "email (agentmail)",
+   "id": 6,
+   "jurisdiction": "Nevada, USA",
+   "notes": null,
+   "records_sought": "Regional audit records.",
+   "request_doc_hash": "sha256:ledger-seq-5-42",
+   "request_id": "REQ-CLARK-01",
+   "response_deadline": "",
+   "statute": "N.R.S. \u00a7 239.005 et seq."
+  },
+  {
+   "actual_response_date": "2026-10-30",
+   "agency": "Riverside County, California",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_submitted": "2026-10-24",
+   "days_overdue": 0,
+   "delivery_method": "online referral portal",
+   "id": 7,
+   "jurisdiction": "California, USA",
+   "notes": "Amended referral filed 2026-10-30.",
+   "records_sought": "Referral (report no. 2000643509 / 2000646071).",
+   "request_doc_hash": "sha256:ledger-seq-82",
+   "request_id": "REQ-RIVERSIDE-01",
+   "response_deadline": "",
+   "statute": "Cal. Gov. Code \u00a7 6250 et seq."
+  },
+  {
+   "actual_response_date": "",
+   "agency": "Uinta County, Wyoming",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_submitted": "2026-10-12",
+   "days_overdue": 7,
+   "delivery_method": "email + certified demand",
+   "id": 8,
+   "jurisdiction": "Wyoming, USA",
+   "notes": "Demand served 2026-11-08 (seq 118-123); county follow-up seq 149.",
+   "records_sought": "Business licence and derived records for the business operated by Ryan Robert Maggard under the trade name 'Irrational Motorsports'.",
+   "request_doc_hash": "sha256:ledger-seq-144-146",
+   "request_id": "REQ-UINTA-01",
+   "response_deadline": "2026-11-03",
+   "statute": "Wyo. Stat. \u00a7 16-4-201 et seq."
+  },
+  {
+   "actual_response_date": "2026-11-10",
+   "agency": "Wyoming Department of Corrections",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_submitted": "2026-11-08",
+   "days_overdue": 0,
+   "delivery_method": "email (agentmail)",
+   "id": 9,
+   "jurisdiction": "Wyoming, USA",
+   "notes": "WDOC moved the request to the NextRequest portal (wydoc.nextrequest.com).",
+   "records_sought": "Incarceration, medical, incident, grievance and recording records of Ryan Robert Maggard (DOB 2004-05-27).",
+   "request_doc_hash": "sha256:ledger-seq-118-123",
+   "request_id": "REQ-WYDOC-01",
+   "response_deadline": "",
+   "statute": "Wyo. Stat. \u00a7 16-4-201 et seq."
+  },
+  {
+   "actual_response_date": "2026-11-10",
+   "agency": "Companies House (Dissolution Section)",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_submitted": "2026-11-10",
+   "days_overdue": 0,
+   "delivery_method": "email + online service",
+   "id": 10,
+   "jurisdiction": "England & Wales, UK",
+   "notes": "Ref COH2370479X.",
+   "records_sought": "Objection to the strike-off of TECHOFF SRV LIMITED (16090235).",
+   "request_doc_hash": "sha256:ledger-seq-159",
+   "request_id": "REQ-CH-TECHOFF-01",
+   "response_deadline": "2026-11-10",
+   "statute": "Companies Act 2006 s.1002A"
+  },
+  {
+   "actual_response_date": "2026-11-10",
+   "agency": "Companies House (Dissolution Section)",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_submitted": "2026-11-10",
+   "days_overdue": 0,
+   "delivery_method": "email + online service",
+   "id": 11,
+   "jurisdiction": "England & Wales, UK",
+   "notes": "Ref COH2433793X.",
+   "records_sought": "Objection to the strike-off of SERV.HOST GROUP LTD (15728390).",
+   "request_doc_hash": "sha256:ledger-seq-168",
+   "request_id": "REQ-CH-SERVHOST-01",
+   "response_deadline": "2026-11-10",
+   "statute": "Companies Act 2006 s.1002A"
+  },
+  {
+   "actual_response_date": "2026-11-10",
+   "agency": "The Hack Foundation (HCB)",
+   "created_at": "2026-11-15T02:39:36Z",
+   "date_submitted": "2026-10-19",
+   "days_overdue": 0,
+   "delivery_method": "online application + email",
+   "id": 12,
+   "jurisdiction": "Vermont, USA",
+   "notes": "Application in review 2026-10-27; HCB requested a further call 2026-11-10.",
+   "records_sought": "Fiscal sponsorship agreement / 501(c)(3) determination letter for EVIDENT.",
+   "request_doc_hash": "sha256:ledger-seq-145-adjacent",
+   "request_id": "REQ-HCB-01",
+   "response_deadline": "2026-11-29",
+   "statute": "fiscal sponsorship (501(c)(3))"
+  }
+ ]
+}
